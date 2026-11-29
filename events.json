@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "types": [
     "Fashion week",
     "Runway show",
@@ -310,6 +310,18 @@
       "u": "https://paris.premierevision.com/content/visit-practical-information",
       "note": "Fabrics and materials for Spring/Summer 2028.",
       "added": "2026-11-23"
+    },
+    {
+      "s": "2027-01-28",
+      "e": "2027-01-28",
+      "n": "Barcelona Fashion Summit 2027",
+      "t": "Conference",
+      "w": "Palau de la Música Catalana, Barcelona",
+      "r": "Europe",
+      "src": "Modaes (organiser)",
+      "u": "https://www.modaes.com/global/back-stage/barcelona-fashion-summit-2027-gets-off-to-a-flying-start-with-its-first-confirmed-speakers",
+      "note": "15th edition. Organised by Modaes with the support of 080 Barcelona Fashion.",
+      "added": "2026-11-29"
     },
     {
       "s": "2027-01-29",
