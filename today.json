@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29T05:15+00:00",
+ "generated": "2026-11-29T05:35+00:00",
  "date": "2026-11-29",
  "hero": {
   "kind": "pin",
-  "id": "687573068155315163",
-  "d": "Christy Turlington / 1991 Gianni Versace Collezione Spring Summer / Lookbook",
+  "id": "687573068155315142",
+  "d": "",
   "b": "archivesolaire/runway-archives-90s-00s",
   "bn": "Runway Archives - 90s & 00s"
  },
@@ -12,7 +12,7 @@
   {
    "title": "Victoria Beckham Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/victoria-beckham",
-   "date": "2026-11-29T05:14:06+00:00",
+   "date": "2026-11-29T05:30:04+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,24 +23,13 @@
   {
    "title": "McQueen Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/alexander-mcqueen",
-   "date": "2026-11-29T05:14:06+00:00",
+   "date": "2026-11-29T05:30:04+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "b6fc9976ae"
-  },
-  {
-   "title": "Macy’s Is Selling a $60 Hermès Gift Set That Includes Four Luxury ‘Objets’ Inside the Iconic Orange Box",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE54UDVBeFFULW9naDVzUmRldXdBVlVqTTVuUHpKX1NxdEVPZ3dwendrVGE2RjZRWG1halhheFI2Y1RBd1JNdEExZTE1LXg3R255YnprZy1nSEQwRFRvR2ZlUTZzV1lBUGFJeER4bkltLVhhUnBBRGZMYzM4WGVYa1Z2R0ZrVUVPUE9HNm5kb082RzBxbmlzS0ZfWmxVM2xadjRpRnlCYw?oc=5",
-   "date": "2026-11-29T01:55:19+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "a1585d9780"
   },
   {
    "title": "Katy Perry and Justin Trudeau Are So in Sync on a Romantic European Getaway",
@@ -173,6 +162,17 @@
     "Culture"
    ],
    "id": "708cc083d5"
+  },
+  {
+   "title": "Macy’s Is Selling a $60 Hermès Gift Set That Includes Four Luxury ‘Objets’ Inside the Iconic Orange Box",
+   "url": "https://wwd.com/shop/shop-beauty/macys-hermes-perfume-fragrance-gift-set-collection-2026-buy-1239298354/",
+   "date": "2026-11-28T20:05:37+00:00",
+   "excerpt": "This Hermès Fragrance Miniatures Gift Set arrives just in time for the holidays.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f9bd6930cf"
   },
   {
    "title": "Dyson Black Friday Deals 2026: Save $150 Off Airwrap, Supersonic Hair Dryer and More All Weekend",
@@ -318,28 +318,6 @@
    "id": "0630a8f9e8"
   },
   {
-   "title": "Liya Hmara",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VU1FZRXBaWTZMd2VNZFJGM2FlRjdoOGVLblVtWWtJbTNqS2h1NTB2dmVUQ0xLdnB3dHIxSm9zUEhLa1B0UjFhWndwM2tHRlF4c2hpaHQ3WkRnMWRKcm10cnBJYXZUQ0p2WTdtQVJiR1YwVmJPTXNpQWxRRQ?oc=5",
-   "date": "2026-11-28T17:23:40+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork France",
-   "tags": [
-    "Culture"
-   ],
-   "id": "589af4f165"
-  },
-  {
-   "title": "Longchamp",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50c1A0ZzBOWmo4dzFuWWpsUlJiOGUxVmRlbnhLS2ttNXM1SmFEMjFoclJuaHh6WjhWc1ctNUVETDlBdlR5RTVHSHRtYUtGME1HMjlJMUpzWjZXS0FaaHdkanVKY29lZjkzSG5kTzZ4aldpUmxtdmpkNFJn?oc=5",
-   "date": "2026-11-28T17:23:40+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork France",
-   "tags": [
-    "Culture"
-   ],
-   "id": "5e2c837ad0"
-  },
-  {
    "title": "Queen Latifah Rides NBC Peacock Float in Slouchy 424 Menswear Dragon Rider Boots at Macy’s Thanksgiving Day Parade 2026",
    "url": "https://wwd.com/footwear-news/shoe-trends/queen-latifah-424-boots-macys-thanksgiving-day-parade-2026-1239468092/",
    "date": "2026-11-28T17:14:49+00:00",
@@ -382,17 +360,6 @@
     "Africa"
    ],
    "id": "6a9c42467f"
-  },
-  {
-   "title": "Oliver Oppermann",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXJSQjB3RVVaWlAzb0dkN25sNnlLa0I1TUFmQ3lUWmdtWktINXA3bExYdlFpU1JBaWFyWXB3VUtiR0x5cFRQLVVEMGRackFvb2JTbkR5ekVGOTBWQWxIbklJZVFybTRfdGR6bks4bEhhUWc4dWc4dFp5ZFRyY0s1OVdLTQ?oc=5",
-   "date": "2026-11-28T16:22:26+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork France",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8cc15aaa0e"
   },
   {
    "title": "Hailey Bieber Shares a Cute New Look at Son Jack Channeling Justin’s Signature Style",
@@ -538,6 +505,17 @@
    "id": "8cabd45aab"
   },
   {
+   "title": "Lagos Unveils Over 30 Events for December 2026 Festive Season",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaW5Ebno2aDBTcEF1SHc0cjAzSEhtVkdSLXpVQnhGUmJiVXdpNjR3OGxMM0ExWFBKaU9lT0RTU2EyWGxyLVNNbG05cWJQeG9hYkFYVWc3N24xSkZrcnE0eGNkbnZqamZVYUFwQk9YOWFSWHZEaW1kTHV3OWM3Q0NqVS11V3hSVFY1LWdZdkxBVTY?oc=5",
+   "date": "2026-11-28T09:35:32+00:00",
+   "excerpt": "",
+   "source": "The Guardian Nigeria News",
+   "tags": [
+    "Africa"
+   ],
+   "id": "a02aa20ccc"
+  },
+  {
    "title": "EXCLUSIVE: Blumarine and David Koma Part Ways",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQURhbUpjUnJaU002X0JWX0pUcTVvNU9iWlhPNHpMU0U2Qi1PWTNaR0FDTDZMdy1aemFRZTBOclRkWTctOU9VSDF1RTRoNVNDX2xuMWVPNUdSOWptVERTRGJZVDRrZUdTVnpBZTItbjN5cWx4VGNLQnpBOTFadmV0UHJVZGl1OS1WS2IxMjRtWHVjeE1tVkNSSk1oZTItTUNnZW5qeDlsS1JKQlFKQmgyZ0ZIZTBwUQ?oc=5",
    "date": "2026-11-28T09:18:43+00:00",
@@ -593,6 +571,17 @@
    "id": "b2b08431d5"
   },
   {
+   "title": "Thom Browne and Teyana Taylor: Designer and Muse",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6b2E2YjZJTEEzQkJMNU4xOEljRFF5SmdjQmF1NW5yRWlGeDg3RGEwamw3YXdJSFViemtNUFRFMUt4Ri0tR0JldGFCUWZvLTkxZUpZNjhFby1kcW1DdDJmaTBOY3IxVExJeWhnNGRsczdDaExrbWdXNFh3?oc=5",
+   "date": "2026-11-28T03:23:45+00:00",
+   "excerpt": "",
+   "source": "WWD",
+   "tags": [
+    "Designers"
+   ],
+   "id": "d8a6d6b6b7"
+  },
+  {
    "title": "The Best Beauty Tools on Sale for Black Friday 2026",
    "url": "https://www.elle.com/beauty/makeup-skin-care/a74506893/black-friday-beauty-tool-deals-2026/",
    "date": "2026-11-28T00:24:00+00:00",
@@ -613,17 +602,6 @@
     "Culture"
    ],
    "id": "f2ce2678fb"
-  },
-  {
-   "title": "Thom Browne and Teyana Taylor: Designer and Muse",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6b2E2YjZJTEEzQkJMNU4xOEljRFF5SmdjQmF1NW5yRWlGeDg3RGEwamw3YXdJSFViemtNUFRFMUt4Ri0tR0JldGFCUWZvLTkxZUpZNjhFby1kcW1DdDJmaTBOY3IxVExJeWhnNGRsczdDaExrbWdXNFh3?oc=5",
-   "date": "2026-11-27T22:05:02+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Designers"
-   ],
-   "id": "d8a6d6b6b7"
   },
   {
    "title": "The Black Friday Beauty Deals You Should Know",
@@ -668,6 +646,28 @@
     "Culture"
    ],
    "id": "460d909cca"
+  },
+  {
+   "title": "Of All the Black Friday Deals, These Are the Ones We’re Actually Shopping",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WcXJwcEFmdlRkWGQzTHNmMHJmZkcwQUJGdWJ1Nnhvc00zY0NCQTUtU19VdkVNVEpCRUNYZXlPUTA5blo2LVFGSDNYdGs0UFBxM1Y1NnZJNlpZdHVzdTZiZUFpSl9nbU04dWozZWNnbkdndw?oc=5",
+   "date": "2026-11-27T22:01:00+00:00",
+   "excerpt": "",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "27eb99da8f"
+  },
+  {
+   "title": "Vintage Patagonia Is Getting More Expensive. Blame Japan",
+   "url": "https://www.highsnobiety.com/p/patagonia-vintage-hype/",
+   "date": "2026-11-27T21:33:01+00:00",
+   "excerpt": "Vintage Patagonia has always been hyped but you can thank Japan for supercharging the demand for top-tier Patagonia fleeces.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2d7314363a"
   }
  ],
  "fabric": {
@@ -929,6 +929,18 @@
     "u": "https://paris.premierevision.com/content/visit-practical-information",
     "note": "Fabrics and materials for Spring/Summer 2028.",
     "added": "2026-11-23"
+   },
+   {
+    "s": "2027-01-28",
+    "e": "2027-01-28",
+    "n": "Barcelona Fashion Summit 2027",
+    "t": "Conference",
+    "w": "Palau de la Música Catalana, Barcelona",
+    "r": "Europe",
+    "src": "Modaes (organiser)",
+    "u": "https://www.modaes.com/global/back-stage/barcelona-fashion-summit-2027-gets-off-to-a-flying-start-with-its-first-confirmed-speakers",
+    "note": "15th edition. Organised by Modaes with the support of 080 Barcelona Fashion.",
+    "added": "2026-11-29"
    },
    {
     "s": "2027-01-29",
@@ -1231,7 +1243,7 @@
     "added": "2026-11-17"
    }
   ],
-  "checked": "2026-11-28"
+  "checked": "2026-11-29"
  },
  "log": {
   "ok": [
@@ -1259,7 +1271,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 629",
+   "met: scanned 70, pool 653",
    "pinterest:fabricistaa/90s-runway-archive",
    "pinterest:archivesolaire/runway-archives-90s-00s",
    "pinterest:ash_curates/runway-archival",
