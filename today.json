@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-28T05:39+00:00",
- "date": "2026-11-28",
+ "generated": "2026-11-29T05:15+00:00",
+ "date": "2026-11-29",
  "hero": {
   "kind": "pin",
-  "id": "164170348912074431",
-  "d": "Rabanne Spring 2025 Ready-to-Wear",
-  "b": "nosouvenirs/fashion-haute-couture-runway",
-  "bn": "Fashion - Haute Couture / Runway"
+  "id": "687573068155315163",
+  "d": "Christy Turlington / 1991 Gianni Versace Collezione Spring Summer / Lookbook",
+  "b": "archivesolaire/runway-archives-90s-00s",
+  "bn": "Runway Archives - 90s & 00s"
  },
  "news": [
   {
    "title": "Victoria Beckham Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/victoria-beckham",
-   "date": "2026-11-28T05:37:57+00:00",
+   "date": "2026-11-29T05:14:06+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,13 +23,574 @@
   {
    "title": "McQueen Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/alexander-mcqueen",
-   "date": "2026-11-28T05:37:57+00:00",
+   "date": "2026-11-29T05:14:06+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "b6fc9976ae"
+  },
+  {
+   "title": "Macy’s Is Selling a $60 Hermès Gift Set That Includes Four Luxury ‘Objets’ Inside the Iconic Orange Box",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE54UDVBeFFULW9naDVzUmRldXdBVlVqTTVuUHpKX1NxdEVPZ3dwendrVGE2RjZRWG1halhheFI2Y1RBd1JNdEExZTE1LXg3R255YnprZy1nSEQwRFRvR2ZlUTZzV1lBUGFJeER4bkltLVhhUnBBRGZMYzM4WGVYa1Z2R0ZrVUVPUE9HNm5kb082RzBxbmlzS0ZfWmxVM2xadjRpRnlCYw?oc=5",
+   "date": "2026-11-29T01:55:19+00:00",
+   "excerpt": "",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "a1585d9780"
+  },
+  {
+   "title": "Katy Perry and Justin Trudeau Are So in Sync on a Romantic European Getaway",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74554885/katy-perry-justin-trudeau-matching-couple-style-european-vacation-photos/",
+   "date": "2026-11-28T22:11:03+00:00",
+   "excerpt": "Matchy-matchy",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f9083dab4e"
+  },
+  {
+   "title": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25% Off",
+   "url": "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145/",
+   "date": "2026-11-28T22:04:00+00:00",
+   "excerpt": "The authentic Birkin and Kelly bags are part of Amazon's Luxury Stores collection of gently-owned designer pieces.",
+   "source": "WWD",
+   "tags": [
+    "Designers"
+   ],
+   "id": "caff4bd79e"
+  },
+  {
+   "title": "adidas' Most Stylish Military Sneaker Is Skate-able Now",
+   "url": "https://www.highsnobiety.com/p/adidas-bw-army-adv-skate-shoes/",
+   "date": "2026-11-28T21:25:30+00:00",
+   "excerpt": "adidas debuts a BW Army ADV skate shoe in two stylish colorways. Here's everything on the session-ready remix.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "dfc5eb4d25"
+  },
+  {
+   "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
+   "url": "https://www.highsnobiety.com/p/paisaboys-nike-sb-paul-rodriguez-zoom-air-low/",
+   "date": "2026-11-28T21:23:38+00:00",
+   "excerpt": "Paisaboys redesigns the Nike SB Paul Rodriguez Zoom Air Low into a ultra-textural, western-inspired masterpiece. Here's everything on the wildly good release.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "0ec8dbc0c7"
+  },
+  {
+   "title": "Nike Weaves Together Pretty Pink “Bottega” Jordans",
+   "url": "https://www.highsnobiety.com/p/jordan-1-low-mm-neo-pink/",
+   "date": "2026-11-28T21:20:19+00:00",
+   "excerpt": "The Air Jordan 1 Low \"Neo Pink\" is a new Method of Make sneaker with woven leather uppers. It's basically a \"Bottega\" purse for your feet.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "ac19c2e94f"
+  },
+  {
+   "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
+   "url": "https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/",
+   "date": "2026-11-28T21:18:46+00:00",
+   "excerpt": "Premier debuts its New Balance Numeric GORE-TEX 770 sneaker, complete with an ice-cold colorway & rugged winter-ready finishes.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "0b797386d4"
+  },
+  {
+   "title": "adidas Made a Beautiful Intrecciato Slip-on on Its Own",
+   "url": "https://www.highsnobiety.com/p/adidas-handball-slip-on-freizeit/",
+   "date": "2026-11-28T21:16:58+00:00",
+   "excerpt": "adidas drops a Bottega-style Handball Slip-on Freizeit sneaker dressed in luxe woven leather.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "53435d3c8a"
+  },
+  {
+   "title": "Dior in Dublin: inside the hype around Jonathan Anderson’s show",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3U4NUVpbkxTV0ZCTFJJNV95eHpEZnpOMlpLdEpDTTdJTXJ3X3c5Z2luZ2hiQXFxTGtJVk4xSzN3YjZuV1IxSS15MDdLUlh4N3ZjVEJ1SWhHUFFvcEhEbE1YN1Bnc3k5c1ppWDg4VmdjNl83RzYtWGJseXNjM0FydkpPWlk0elMwX0hhb3NOekI1ME9VSjV5WjhFNTE5a1VfN2I4TFBkNmdYTndjcnRJS0ZaZ1BNSTF2c1lLRVpR?oc=5",
+   "date": "2026-11-28T21:00:00+00:00",
+   "excerpt": "",
+   "source": "The Times",
+   "tags": [
+    "Designers"
+   ],
+   "id": "66931df913"
+  },
+  {
+   "title": "Claire Foy Hops on the Curved Heels Trend En Route to a Press Event for New Film “Ink”",
+   "url": "https://wwd.com/footwear-news/shoe-trends/claire-foy-curved-heels-london-ink-press-event-1239468156/",
+   "date": "2026-11-28T20:55:39+00:00",
+   "excerpt": "The actress walked through London’s Fleet Street wrapped in a large trench coat wearing a pair of curved heels.",
+   "source": "WWD",
+   "tags": [
+    "Trends"
+   ],
+   "id": "01d44f6708"
+  },
+  {
+   "title": "Jessica Chastain Sports Cute and Casual Winter Outfit Complete with Combat Boots in New York CIty",
+   "url": "https://wwd.com/footwear-news/shoe-trends/jessica-chastain-winter-outfit-combat-boots-new-york-city-1239468148/",
+   "date": "2026-11-28T20:39:06+00:00",
+   "excerpt": "The actress posed with Santa Claus as Macy’s famous Herald Square in a dark green coat and studded combat boots.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "0bac68e14a"
+  },
+  {
+   "title": "All About Elsie Hewitt, Pete Davidson’s Ex-Girlfriend and Mother of His Baby",
+   "url": "https://www.elle.com/culture/celebrities/a64253625/who-is-elsie-hewitt-pete-davidson-girlfriend/",
+   "date": "2026-11-28T20:19:00+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "adf7bfa594"
+  },
+  {
+   "title": "Jennifer Lopez Just Doesn’t Do Casual Holiday Dressing",
+   "url": "https://www.vogue.com/article/jennifer-lopez-doesnt-do-casual-holiday-dressing-2026-11-28",
+   "date": "2026-11-28T20:06:46+00:00",
+   "excerpt": "Fur-trimmed eveningwear, decadent diamonds, champagne slips: even a Thanksgiving night on the couch calls for a little old Hollywood glamour for Jennifer Lopez.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "708cc083d5"
+  },
+  {
+   "title": "Dyson Black Friday Deals 2026: Save $150 Off Airwrap, Supersonic Hair Dryer and More All Weekend",
+   "url": "https://wwd.com/shop/shop-beauty/best-dyson-black-friday-deals-1234995949/",
+   "date": "2026-11-28T19:51:28+00:00",
+   "excerpt": "Spoiler alert: The Airwrap is finally on sale for Black Friday.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "75e2e8a013"
+  },
+  {
+   "title": "Emma Corrin Updates Austenian Style With a 2026-Does-1938 Schiaparelli Jacket",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74554488/emma-corrin-schiaparelli-jacket-pride-and-prejudice-press-tour-photos/",
+   "date": "2026-11-28T19:51:25+00:00",
+   "excerpt": "The Pride and Prejudice press tour is underway",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "c67edf0571"
+  },
+  {
+   "title": "All the Best Black Friday 2026 Beauty Deals to Shop Now",
+   "url": "https://www.harpersbazaar.com/beauty/skin-care/a74423213/best-black-friday-beauty-skincare-deals-2026/",
+   "date": "2026-11-28T19:37:00+00:00",
+   "excerpt": "From Dyson to Prada Beauty, take up to 50 percent off on brand favorites for a limited-time",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "7964d46406"
+  },
+  {
+   "title": "These K-Beauty Deals Are Too Good to Pass Up This Cyber Monday",
+   "url": "https://www.elle.com/beauty/makeup-skin-care/a74509699/best-k-beauty-deals-black-friday-cyber-monday-2026/",
+   "date": "2026-11-28T19:08:00+00:00",
+   "excerpt": "These editor-vetted finds make radiant, glass-like winter skin an easy holiday gift.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "e8aced052b"
+  },
+  {
+   "title": "Even Meghan Markle Can’t Resist Winter’s Hottest Coat Trend",
+   "url": "https://www.vogue.com/article/even-meghan-markle-winters-hottest-coat-trend-2026-11-28",
+   "date": "2026-11-28T18:51:45+00:00",
+   "excerpt": "From sumptuous shearling to fireside cashmere, Meghan Markle is putting a considerably cozier spin on her signature style this holiday season.",
+   "source": "Vogue",
+   "tags": [
+    "Trends"
+   ],
+   "id": "ddd52aeba9"
+  },
+  {
+   "title": "How Ghanaian designer Kwame Adusei is shaping luxury fashion",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3BQNm1fRGJiaVIyemE3Z3FsdzZ6Z1d1QnJLemU5cnljNDMtRk1xMDBqc0IxS3lNOW1lSTUzRFE5bjZGdGNTMFczenp0Nnc3a3JmeGk2S29GclJuczdSdWNfOFJuUjZRaXY2RUhRMGJGb2NXdDhpZ3dHSHV2RndVZTlaS3BoMzN6aVh2SlN4b0NnZ0V4ZjgxSW5Ncw?oc=5",
+   "date": "2026-11-28T18:38:00+00:00",
+   "excerpt": "",
+   "source": "CNN",
+   "tags": [
+    "Designers"
+   ],
+   "id": "3f58ca3674"
+  },
+  {
+   "title": "Beauty Marks: The Best Beauty Looks of the Week",
+   "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-2026-11-28",
+   "date": "2026-11-28T18:21:20+00:00",
+   "excerpt": "From Gigi Hadid’s “high school curls” to Devon Lee Carlson’s gingersnap red and Julia Fox’s gravity-defying ponytail, this week was all about hair with character.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "dd89ae7aff"
+  },
+  {
+   "title": "Kate Middleton Gets Emotional Over Her Children’s Messages in New Documentary, Heal",
+   "url": "https://www.elle.com/culture/celebrities/a74554280/kate-middleton-children-messages-cancer-documentary-heal/",
+   "date": "2026-11-28T18:11:11+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "9a62e1eb02"
+  },
+  {
+   "title": "Amy Poehler Hangs with Pal Tina Fey in Adidas Stan Smith Sneakers on ‘Late Night With Seth Meyers’",
+   "url": "https://wwd.com/footwear-news/shoe-trends/amy-poehler-adidas-stan-smith-late-night-with-seth-meyers-1239468106/",
+   "date": "2026-11-28T18:09:53+00:00",
+   "excerpt": "The comedy duo sat down for an interview with Seth Meyers, which aired on Nov. 26.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "333f39954a"
+  },
+  {
+   "title": "The 50 Best Black Friday 2026 Fragrance Deals to Round Out Your Collection",
+   "url": "https://www.harpersbazaar.com/beauty/health/a74548976/best-black-friday-cyber-monday-fragrance-sales-deals-2026/",
+   "date": "2026-11-28T18:05:00+00:00",
+   "excerpt": "From Armani Beauty to YSL Beauty, we’ve found markdowns of up to 50 percent to shop all Cyber Week",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Designers"
+   ],
+   "id": "b66d5cfc86"
+  },
+  {
+   "title": "When Black Friday sales end: All the brand and retailer dates to know",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJ1STMzRE5RZnBfVXpFdzZScTdtLVdNa2pveERibjEybEJNMUVMRlRjeWdPZGVlMFdYVHozMHZNcTFVaHc5bjl4X29FSVJuUVNhZ3NqdXc3ek5mN1l0Qkd1UUliSHpDZngwbWR3UGg2Sm1PcmdoSV9WOHNPTTJiT1g4aDlrU3dvNFl2bkF4MlBHMUVSVlR3NmstdTYwLXFqd1Y5T3VR?oc=5",
+   "date": "2026-11-28T17:59:00+00:00",
+   "excerpt": "",
+   "source": "The Independent",
+   "tags": [
+    "Business"
+   ],
+   "id": "f2130f6545"
+  },
+  {
+   "title": "Mckenna Grace Wears Wintery White Ensemble While Performing at Macy’s 100th Thanksgiving Day Parade",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-white-ensemble-macys-thanksgiving-day-parade-1239468108/",
+   "date": "2026-11-28T17:53:18+00:00",
+   "excerpt": "The actress appeared in a fuzzy white mini-dress with a matching capelet as she waved to New Yorker’s from the Sherpa float.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "3f57fc153b"
+  },
+  {
+   "title": "Fresh Air Weekend: Filmmaker Ava DuVernay; Jefferson Airplane's Jorma Kaukonen",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0dpQVB2RE16ZHJ4Nk9OSWdyV0dudEhyclcwMWd0V0loZTdpSzVMMVhQUUV1aHZoeVp0OXVSZFFlR2szMHZTYlRodnN3WklDTnFhTU9VMG1DR2EzakJQQm44Rlh6YVhYYTdzV01NZ3k0MHlnTGpoZzlVTEEtN0l6cW5sTkliem9EYTd0T0FKYVg5TEd0bFFuTTBUNVpRb2c3ZWRDUnVuallsajV5SmN6RmVYcnNUc3BxSnlGcQ?oc=5",
+   "date": "2026-11-28T17:42:07+00:00",
+   "excerpt": "",
+   "source": "NPR",
+   "tags": [
+    "Culture"
+   ],
+   "id": "0630a8f9e8"
+  },
+  {
+   "title": "Liya Hmara",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VU1FZRXBaWTZMd2VNZFJGM2FlRjdoOGVLblVtWWtJbTNqS2h1NTB2dmVUQ0xLdnB3dHIxSm9zUEhLa1B0UjFhWndwM2tHRlF4c2hpaHQ3WkRnMWRKcm10cnBJYXZUQ0p2WTdtQVJiR1YwVmJPTXNpQWxRRQ?oc=5",
+   "date": "2026-11-28T17:23:40+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "589af4f165"
+  },
+  {
+   "title": "Longchamp",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50c1A0ZzBOWmo4dzFuWWpsUlJiOGUxVmRlbnhLS2ttNXM1SmFEMjFoclJuaHh6WjhWc1ctNUVETDlBdlR5RTVHSHRtYUtGME1HMjlJMUpzWjZXS0FaaHdkanVKY29lZjkzSG5kTzZ4aldpUmxtdmpkNFJn?oc=5",
+   "date": "2026-11-28T17:23:40+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "5e2c837ad0"
+  },
+  {
+   "title": "Queen Latifah Rides NBC Peacock Float in Slouchy 424 Menswear Dragon Rider Boots at Macy’s Thanksgiving Day Parade 2026",
+   "url": "https://wwd.com/footwear-news/shoe-trends/queen-latifah-424-boots-macys-thanksgiving-day-parade-2026-1239468092/",
+   "date": "2026-11-28T17:14:49+00:00",
+   "excerpt": "Latifah served as a commentator during the rescheduled parade.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "c7291ea636"
+  },
+  {
+   "title": "Duchess Meghan Is Wrapped in Taupe Fur for a Cozy Dose of Holiday Dressing",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74554260/meghan-markle-holiday-dressing-brown-fur-coat-affordable-white-slip-skirt/",
+   "date": "2026-11-28T16:58:59+00:00",
+   "excerpt": "As festive as ever",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "e5e8a64907"
+  },
+  {
+   "title": "Taylor Swift’s Black Lace Top Is on Sale Right Now",
+   "url": "https://www.elle.com/fashion/shopping/a74554293/taylor-swift-staud-top-black-friday-cyber-monday-sale-2026/",
+   "date": "2026-11-28T16:54:42+00:00",
+   "excerpt": "Shop it while you can.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "0088fe3b52"
+  },
+  {
+   "title": "Monica Bellucci Upgrades the LBD in Sparkling Slinky Off-The-Shoulder Fendi Gown at the 23rd Marrakech International Film Festival",
+   "url": "https://wwd.com/pop-culture/celebrity-news/monica-bellucci-fendi-gown-marrakech-film-festival-1239468079/",
+   "date": "2026-11-28T16:25:57+00:00",
+   "excerpt": "The film festival is an annual event set in Morocco.",
+   "source": "WWD",
+   "tags": [
+    "Africa"
+   ],
+   "id": "6a9c42467f"
+  },
+  {
+   "title": "Oliver Oppermann",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXJSQjB3RVVaWlAzb0dkN25sNnlLa0I1TUFmQ3lUWmdtWktINXA3bExYdlFpU1JBaWFyWXB3VUtiR0x5cFRQLVVEMGRackFvb2JTbkR5ekVGOTBWQWxIbklJZVFybTRfdGR6bks4bEhhUWc4dWc4dFp5ZFRyY0s1OVdLTQ?oc=5",
+   "date": "2026-11-28T16:22:26+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "8cc15aaa0e"
+  },
+  {
+   "title": "Hailey Bieber Shares a Cute New Look at Son Jack Channeling Justin’s Signature Style",
+   "url": "https://www.elle.com/culture/celebrities/a74554078/hailey-justin-bieber-son-jack-photo-golf-course-2026/",
+   "date": "2026-11-28T16:01:04+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Business"
+   ],
+   "id": "b0f0bc90db"
+  },
+  {
+   "title": "Princess Kate Offers a Glimpse Into Life With George, Charlotte, and Louis in Heal Documentary",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74554012/princess-kate-heal-documentary-emotional-rare-look-kids-george-charlotte-louis/",
+   "date": "2026-11-28T15:35:43+00:00",
+   "excerpt": "Including the sweet messages they left for her during the National Three Peaks Challenge",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "22332340a2"
+  },
+  {
+   "title": "Kate Middleton Masters Layering in Oversized Barbour x Alexa Chung Coat & Cozy Cashmere Sweater While Visiting Scotland",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-barbour-alexa-chung-cashmere-scotland-1239468073/",
+   "date": "2026-11-28T15:24:26+00:00",
+   "excerpt": "The Princess of Wales visited the Hugo Burge Foundation.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "a3ae9f6846"
+  },
+  {
+   "title": "Fashion and Interiors Have Never Been Closer",
+   "url": "https://www.elle.com/fashion/trend-reports/a74524150/interior-design-inspired-fashion-trend-2026/",
+   "date": "2026-11-28T15:00:00+00:00",
+   "excerpt": "Tassels, tapestries, and more: Your outfit looks like your couch, and it’s fabulous.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2bf3a11323"
+  },
+  {
+   "title": "Kendall Jenner’s Under-$200 Bag Is on Sale for Cyber Weekend",
+   "url": "https://www.elle.com/fashion/shopping/a74442193/kendall-jenner-kate-spade-mini-duo-bag-black-friday-cyber-monday-sale-2026/",
+   "date": "2026-11-28T14:57:00+00:00",
+   "excerpt": "Alix Earle, Camilla Cabello, and Becky G have also worn it.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "1bb71dcfa7"
+  },
+  {
+   "title": "The Best Thing to Buy This Cyber Weekend? Diamonds",
+   "url": "https://www.elle.com/fashion/shopping/a74509329/brilliant-earth-black-friday-cyber-monday-sale-2026/",
+   "date": "2026-11-28T14:44:00+00:00",
+   "excerpt": "Elizabeth Taylor would have loved this.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "fdf58e68a1"
+  },
+  {
+   "title": "ASICS Made a Mutant Runner With a Chocolate Center",
+   "url": "https://www.highsnobiety.com/p/somewhere-asics-gel-stratus-mc-chocolate-city/",
+   "date": "2026-11-28T13:20:01+00:00",
+   "excerpt": "Washington, D.C. boutique SOMEWHERE reunites with ASICS for the SOMEWHERE x ASICS GEL-Stratus MC Chocolate City.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "ed81a525ed"
+  },
+  {
+   "title": "Shannon Abloh Opens Up About Virgil Abloh’s Legacy, Five Years After His Death",
+   "url": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
+   "date": "2026-11-28T13:00:00+00:00",
+   "excerpt": "An exhibition, \"Virgil Abloh: The Codes,\" comes to New York's The Shed in December.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "8fc3abf371"
+  },
+  {
+   "title": "Why I’m Obsessed With Vintage Coats",
+   "url": "https://www.elle.com/fashion/personal-style/a74527760/vintage-coats-obsession-essay-2026/",
+   "date": "2026-11-28T13:00:00+00:00",
+   "excerpt": "My collection of vintage coats is key to my personal style.",
+   "source": "Elle",
+   "tags": [
+    "Designers"
+   ],
+   "id": "0f50eb484c"
+  },
+  {
+   "title": "SarahWyte promotes African heritage through contemporary fashion",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1ZRc181Y0pua0hYQzFTZElhVEh4YUtYTzFvbzdqbnVSMk04djBZNVltOU40eklwY3o3NHNxWkRzcEROZV9xQ3ZPRXg1ay1IbzhMa0JVTTFENXZtdnZkRmViVHh0eHY5eUkyb0JvYkdqa0JUUFhIc2NpZzhxUTdrNnEtblV5aGVXd2tnMFRBVTltYXUt?oc=5",
+   "date": "2026-11-28T12:33:55+00:00",
+   "excerpt": "",
+   "source": "The Guardian Nigeria News",
+   "tags": [
+    "Africa"
+   ],
+   "id": "2d416ba43c"
+  },
+  {
+   "title": "The Street Style Way to Do Sunday Night Football",
+   "url": "https://www.vogue.com/article/the-street-style-way-to-do-sunday-night-football",
+   "date": "2026-11-28T11:00:00+00:00",
+   "excerpt": "How to bring some fashion to the cheering section.",
+   "source": "Vogue",
+   "tags": [
+    "Trends"
+   ],
+   "id": "929a2fb59b"
+  },
+  {
+   "title": "Inside the Making of Dolly Alderton’s Lavish New ‘Pride and Prejudice’",
+   "url": "https://www.vogue.com/article/inside-the-making-of-dolly-aldertons-pride-and-prejudice",
+   "date": "2026-11-28T11:00:00+00:00",
+   "excerpt": "As a generation awaits its own adaptation of “Pride and Prejudice,” screenwriter Dolly Alderton shares her funny, intimate, and illuminating day-to-day diary of making the television event of the year.",
+   "source": "Vogue",
+   "tags": [
+    "Business"
+   ],
+   "id": "b205dde0d0"
+  },
+  {
+   "title": "David Koma Steps Down at Blumarine",
+   "url": "https://www.vogue.com/article/david-koma-steps-down-at-blumarine",
+   "date": "2026-11-28T10:52:49+00:00",
+   "excerpt": "The designer will exit the label after two years.",
+   "source": "Vogue",
+   "tags": [
+    "Designers"
+   ],
+   "id": "8cabd45aab"
+  },
+  {
+   "title": "EXCLUSIVE: Blumarine and David Koma Part Ways",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQURhbUpjUnJaU002X0JWX0pUcTVvNU9iWlhPNHpMU0U2Qi1PWTNaR0FDTDZMdy1aemFRZTBOclRkWTctOU9VSDF1RTRoNVNDX2xuMWVPNUdSOWptVERTRGJZVDRrZUdTVnpBZTItbjN5cWx4VGNLQnpBOTFadmV0UHJVZGl1OS1WS2IxMjRtWHVjeE1tVkNSSk1oZTItTUNnZW5qeDlsS1JKQlFKQmgyZ0ZIZTBwUQ?oc=5",
+   "date": "2026-11-28T09:18:43+00:00",
+   "excerpt": "",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f303c7482a"
+  },
+  {
+   "title": "Black Friday Turnout Picks Up As the Day Wears On",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmdoaDRZYWlRa042SkVjaVNZNlhzOHFSbi1wUnVXU2ZYQm5rX1M3NndRNXkxLXp3eHRFaGdSaFRzRDRYYVhIUnd5Y196SDItdnVUaVV1RlFiQVFoNDA4NC1sSUVNNjgxcG5aYWw3TUFKek8tRHp5MjdkY2JscS13Tkh4d0lSanUtY1Y2b0k2OEJCQWY5M1JFTWZFTC10N0NBNXc?oc=5",
+   "date": "2026-11-28T09:18:07+00:00",
+   "excerpt": "",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "3b45aef3db"
+  },
+  {
+   "title": "Pisces Daily Horoscope",
+   "url": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+   "date": "2026-11-28T07:00:08+00:00",
+   "excerpt": "(February 19 - March 20)",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4e51e484b2"
+  },
+  {
+   "title": "Lush Hair Steals The Spotlight At Lagos Fashion Week 2026",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmtKR1dHclVVaXo4eHRvYWh1c3F5N2szc3FDVTdlNm81WnV2cE1HcjE3M2VTaC1ablFZVG5OSktVMGE3TFNFbW94RHdVbjdyTGQwQ24wVWNvWFRleHBETEp2RnY4Tk53aU9pejhVYTVXaElJSTg1QjhzTDVsSlo4NVI3SGtadVZnSEtlWlVHY0ZNeFRVYzE2RTFtUU5BZw?oc=5",
+   "date": "2026-11-28T06:55:46+00:00",
+   "excerpt": "",
+   "source": "THISDAYLIVE",
+   "tags": [
+    "Africa"
+   ],
+   "id": "d8786edaf8"
+  },
+  {
+   "title": "Cos, Massimo Dutti, Asos and Arket: The fashion retailers discounting for Black Friday 2026",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFDT2lhZXBCRElxSGc3Y29yRnp2V3BKY05EbUhCUVNFVmJsblVWaTdfSHFVWk50d1ZKejhqTV9mRGN4SEMzaGVIemdFQnNlbjl4OG9oZUgwSXR1QXY1QmJVNjRPejctRzZwNHFST2I2R2RyNHhIQ2sydDZJM2otSE5xUjVWOTM3LXM4S3JIcUNBOWQ5N0d5bnA4cm9hRUtlV2FHTmJHQzRQTk5DQlRBNkFuUjc3SlBJVEZQNGNCOHI3X0ZBbFNBOUp2Tk54NlU0Wkh5MUI3d0w?oc=5",
+   "date": "2026-11-28T05:15:19+00:00",
+   "excerpt": "",
+   "source": "Drapers",
+   "tags": [
+    "Culture"
+   ],
+   "id": "b2b08431d5"
   },
   {
    "title": "The Best Beauty Tools on Sale for Black Friday 2026",
@@ -54,26 +615,15 @@
    "id": "f2ce2678fb"
   },
   {
-   "title": "The Best Black Friday Fashion Deals, According to My Most Stylish Colleagues",
-   "url": "https://wwd.com/shop/shop-fashion/black-friday-cyber-monday-2026-clothing-deals-editor-picks-1239467857/",
-   "date": "2026-11-27T23:06:53+00:00",
-   "excerpt": "From life-changing Uggs to perfectly fitting Levi's, my fellow commerce editors and I reveal the fashion finds worthy of our own Black Friday shopping carts.",
+   "title": "Thom Browne and Teyana Taylor: Designer and Muse",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6b2E2YjZJTEEzQkJMNU4xOEljRFF5SmdjQmF1NW5yRWlGeDg3RGEwamw3YXdJSFViemtNUFRFMUt4Ri0tR0JldGFCUWZvLTkxZUpZNjhFby1kcW1DdDJmaTBOY3IxVExJeWhnNGRsczdDaExrbWdXNFh3?oc=5",
+   "date": "2026-11-27T22:05:02+00:00",
+   "excerpt": "",
    "source": "WWD",
    "tags": [
-    "Culture"
+    "Designers"
    ],
-   "id": "6eebb5f0f5"
-  },
-  {
-   "title": "What to Know About Macy’s Viral Black Friday Diamonds Sale, With Bracelets, Rings & Earrings Up to 80% Off",
-   "url": "https://wwd.com/shop/shop-fashion/macys-diamond-tennis-bracelet-ring-jewelry-black-friday-sale-1239467774/",
-   "date": "2026-11-27T22:15:35+00:00",
-   "excerpt": "The promotion highlights Macy's customer-favorite line of lab-grown diamonds, which promise the same quality and clarity as natural diamonds, at a much more attractive price point.",
-   "source": "WWD",
-   "tags": [
-    "Trends"
-   ],
-   "id": "975676b1fb"
+   "id": "d8a6d6b6b7"
   },
   {
    "title": "The Black Friday Beauty Deals You Should Know",
@@ -109,17 +659,6 @@
    "id": "f5e7feee77"
   },
   {
-   "title": "Of All the Black Friday Deals, These Are the Ones We’re Actually Shopping",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WcXJwcEFmdlRkWGQzTHNmMHJmZkcwQUJGdWJ1Nnhvc00zY0NCQTUtU19VdkVNVEpCRUNYZXlPUTA5blo2LVFGSDNYdGs0UFBxM1Y1NnZJNlpZdHVzdTZiZUFpSl9nbU04dWozZWNnbkdndw?oc=5",
-   "date": "2026-11-27T22:01:00+00:00",
-   "excerpt": "",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "27eb99da8f"
-  },
-  {
    "title": "The Editors’ Edit of Black Friday Fashion Shopping",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekRjSnp5VUxFWnhRb2hEdU1kX3VXZkZQV3RZN3hmNnozZ3hWalFUVVZ4STlaUGhmMzB1MlktZXRFSUl0NVZkcDA3V2o1a21XLTNoNnBCdmMtV0FuUU90TUNiYWJaMjJLRmFmZ2Z3SmpaemxlUlJmWVJtSnhpSEtkUA?oc=5",
    "date": "2026-11-27T22:01:00+00:00",
@@ -129,569 +668,30 @@
     "Culture"
    ],
    "id": "460d909cca"
-  },
-  {
-   "title": "Vintage Patagonia Is Getting More Expensive. Blame Japan",
-   "url": "https://www.highsnobiety.com/p/patagonia-vintage-hype/",
-   "date": "2026-11-27T21:33:01+00:00",
-   "excerpt": "Vintage Patagonia has always been hyped but you can thank Japan for supercharging the demand for top-tier Patagonia fleeces.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "2d7314363a"
-  },
-  {
-   "title": "There’s More to Adidas Than the Samba, and Its Black Friday Sale Is Proof — With Shoes Up to 60% Off",
-   "url": "https://wwd.com/shop/shop-shoes/adidas-black-friday-sale-trending-sneaker-deals-1239467792/",
-   "date": "2026-11-27T21:19:39+00:00",
-   "excerpt": "From slim retro silhouettes to sneakers that double as Mary Janes, Adidas’ Black Friday sale is an excuse to diversify your footwear collection.",
-   "source": "WWD",
-   "tags": [
-    "Designers"
-   ],
-   "id": "1c11672303"
-  },
-  {
-   "title": "All About Brad Pitt’s Girlfriend, Ines de Ramon",
-   "url": "https://www.elle.com/culture/celebrities/a41983905/who-is-ines-de-ramon-brad-pitt-girlfriend/",
-   "date": "2026-11-27T21:03:00+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9b1caf0b7d"
-  },
-  {
-   "title": "JoJo Siwa and Chris Hughes’s Complete Relationship Timeline",
-   "url": "https://www.elle.com/culture/celebrities/a64957306/jojo-siwa-chris-hughes-relationship-timeline/",
-   "date": "2026-11-27T20:45:00+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8b6ee74689"
-  },
-  {
-   "title": "ELLE Escapes: London",
-   "url": "https://www.elle.com/culture/travel-food/a39841978/london-england-travel-review/",
-   "date": "2026-11-27T20:37:05+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "bc9a553bdf"
-  },
-  {
-   "title": "Katy Perry Shares Personal Photos of Her and Justin Trudeau’s Europe Trip",
-   "url": "https://www.elle.com/culture/celebrities/a74551222/katy-perry-justin-trudeau-europe-trip-photos-2026/",
-   "date": "2026-11-27T20:30:26+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Business"
-   ],
-   "id": "89f4aa2e31"
-  },
-  {
-   "title": "On’s Under-the-Radar Black Friday Sale Includes Some of Its Most Popular Sneakers (With Finds Under $100)",
-   "url": "https://wwd.com/shop/shop-shoes/on-black-friday-sale-best-sneaker-deals-1239467752/",
-   "date": "2026-11-27T20:27:17+00:00",
-   "excerpt": "The Swiss footwear brand that has won over runners and fashion insiders alike is quietly discounting some of its signature silhouettes.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "a9b0f961dc"
-  },
-  {
-   "title": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros",
-   "url": "https://wwd.com/beauty-industry-news/fragrance/puig-acquire-75-percent-parfums-de-marly-initio-1-2-billion-1239467775/",
-   "date": "2026-11-27T20:26:45+00:00",
-   "excerpt": "The move strengthens the Spanish company’s presence in niche perfumery.",
-   "source": "WWD",
-   "tags": [
-    "Business"
-   ],
-   "id": "0bcc9bd1f7"
-  },
-  {
-   "title": "Where to Watch ‘Holiday Ever After: A Disney World Wish Come True’ Streaming Online Free",
-   "url": "https://wwd.com/shop/shop-home/watch-holiday-ever-after-disney-world-wish-come-true-online-1239467704/",
-   "date": "2026-11-27T20:21:08+00:00",
-   "excerpt": "The new Christmas film chronicles a surprise reunion -- and unlikely romance -- that blossoms at the Most Magical Place on Earth.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "762809c4f3"
-  },
-  {
-   "title": "Stylish Winter Staples to Secure From Reformation’s Black Friday Sale",
-   "url": "https://www.vogue.com/article/reformation-black-friday-sale-11-27-2026",
-   "date": "2026-11-27T20:12:29+00:00",
-   "excerpt": "Reformation’s Black Friday sale is here. Vogue edits the standout dresses, jackets and skirts from the sale, which offers 25% off across the site.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "5adfa8496a"
-  },
-  {
-   "title": "Puig To Acquire Parfums de Marly and Initio",
-   "url": "https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio",
-   "date": "2026-11-27T20:07:50+00:00",
-   "excerpt": "The two French niche fragrance brands were sold by private equity firm Advent International to Spanish beauty giant Puig.",
-   "source": "Vogue",
-   "tags": [
-    "Business"
-   ],
-   "id": "2e0e00b035"
-  },
-  {
-   "title": "Every Black Friday Handbag Deal Worth Shopping Today",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74551130/best-black-friday-handbag-deals-2026/",
-   "date": "2026-11-27T20:02:46+00:00",
-   "excerpt": "We found the best styles on sale, from Toteme to Tory Burch",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "37b9b669ed"
-  },
-  {
-   "title": "Liffner Kicks Off Its Black Friday Sale",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74467622/liffner-black-friday-sale-2026/",
-   "date": "2026-11-27T20:01:31+00:00",
-   "excerpt": "Shop the brand’s signature belted totes and Pushlock bags",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "acb294d703"
-  },
-  {
-   "title": "Beyond Fashion’s Bleak Sustainability Headlines",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3VxbXJHZ0o3MGlXTmxPdkNsMmdPZDJBQXdXUnNXemw5NTZGWlF3dWlKYkJfLURsd25hZ0dZYU1sWkxUQmJlbVJna0ZXXzB6RDJ1b2FQVlNMMEh6V0QwTEZkSlc2YnF5WDlzZnZrWU9JRlExZ1NmcHBYRG9vYjZmWklVVnBYcEN2WGR0QTlYaF9iVVVXajNHb0FGTTF4RmhaTFNDaTJ3blVMZw?oc=5",
-   "date": "2026-11-27T20:00:00+00:00",
-   "excerpt": "",
-   "source": "The Business of Fashion",
-   "tags": [
-    "Sustainability"
-   ],
-   "id": "fcd57d15b0"
-  },
-  {
-   "title": "Deck the fashion halls! Designer decorations to adorn any style fan’s Christmas tree",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdE5GWHdacGJBcTFPakVTQUFRYTVvdGt2em1kUU02YWFXTGswdDRKdWg0bDVGM3RzOXc3OFRLeFFBcmlpV3RNdGZiOHlfakpjMkZSQnlEZGNnX1lYZmtBeXhVNHQ1VURYSEYzOWlIQXYtWUNCaXBTSGlNYUllbzVGc3lSRXM0NnpCc0xTRnJFdm01eTY4QS1Z?oc=5",
-   "date": "2026-11-27T20:00:00+00:00",
-   "excerpt": "",
-   "source": "Wallpaper*",
-   "tags": [
-    "Designers"
-   ],
-   "id": "3756ef32f7"
-  },
-  {
-   "title": "Black Friday Turnout Picks Up as Day Wears On",
-   "url": "https://wwd.com/business-news/retail/black-friday-turnout-picks-up-as-the-day-progresses-1239467491/",
-   "date": "2026-11-27T19:59:00+00:00",
-   "excerpt": "Early Black Friday deals since October have taken some of the wind out of the day itself, but industry sources remain confident the season overall is on track for mid-single sales gains.",
-   "source": "WWD",
-   "tags": [
-    "Business"
-   ],
-   "id": "5c48a48c1f"
-  },
-  {
-   "title": "The Most Stylish Sneakers to Shop This Black Friday",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74491705/black-friday-sneaker-deals-2026/",
-   "date": "2026-11-27T19:57:00+00:00",
-   "excerpt": "From Dries Van Noten to Toteme",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "e37c45ff41"
-  },
-  {
-   "title": "The 6 Best Places to Find Black Friday Handbag Deals",
-   "url": "https://www.elle.com/fashion/shopping/a74551162/black-friday-handbag-sales-2026/",
-   "date": "2026-11-27T19:47:34+00:00",
-   "excerpt": "Tory Burch, Balenciaga, and Chloé are up to 40 percent off.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "3c64887296"
-  },
-  {
-   "title": "How to Make It 20 Years In Menswear? Do It Yourself",
-   "url": "https://www.highsnobiety.com/p/haven-20th-anniversary-interview/",
-   "date": "2026-11-27T19:22:02+00:00",
-   "excerpt": "HAVEN spent two decades developing one of the most complete packages in all of Canadian — if not North American — menswear retail. Here's how.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "afa485ac62"
-  },
-  {
-   "title": "“Explore other passions that you’re excited about”: Travis Kelce’s future after NFL could be fashion – he",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTklHRENQYWtjWUtzUVN2SHBaS1VlVHFhNFZfbXFUOFRoaGZrU1hyYzRWQ2ppWEV5a25JRTZVQnZFS2RiR3g1eFV1VUxSUUFuODdJQ19Ick0xWFBNX3N6Z2E4aFAxX1FPa05CNU1wOFRoSk16TGRRNkp4dmlKTXpudnlVX3h6Qk9xdEFyYW5haXVIdURBM1ZsLUd3Qmc3WVdwM0hQa09zMGJnWERPLWQtaG1jOFNUX1VDeWZ5Z2hhclpZd1NzUU5QaVFsdDRjTkwtcjc1UnhkRTRGR1hRV1B1QjgzaXBjNWgzd05fc0ZXMjN6VXlPeUxXLXl5ejdOMUVvbEhETTFXR0Q2LXpRcWR5TTdTSHNqUdIBlgJBVV95cUxQTklHRENQYWtjWUtzUVN2SHBaS1VlVHFhNFZfbXFUOFRoaGZrU1hyYzRWQ2ppWEV5a25JRTZVQnZFS2RiR3g1eFV1VUxSUUFuODdJQ19Ick0xWFBNX3N6Z2E4aFAxX1FPa05CNU1wOFRoSk16TGRRNkp4dmlKTXpudnlVX3h6Qk9xdEFyYW5haXVIdURBM1ZsLUd3Qmc3WVdwM0hQa09zMGJnWERPLWQtaG1jOFNUX1VDeWZ5Z2hhclpZd1NzUU5QaVFsdDRjTkwtcjc1UnhkRTRGR1hRV1B1QjgzaXBjNWgzd05fc0ZXMjN6VXlPeUxXLXl5ejdOMUVvbEhETTFXR0Q2LXpRcWR5TTdTSHNqUQ?oc=5",
-   "date": "2026-11-27T19:20:00+00:00",
-   "excerpt": "",
-   "source": "The Times of India",
-   "tags": [
-    "Culture"
-   ],
-   "id": "6bad9be8d2"
-  },
-  {
-   "title": "Salomon’s Secret Black Friday Sale Includes the Sneakers That Defined Street Style This Year (Even Gore-Tex Models)",
-   "url": "https://wwd.com/shop/shop-shoes/salomon-black-friday-sale-gore-tex-sneakers-buy-deals-2026-1239467702/",
-   "date": "2026-11-27T19:14:35+00:00",
-   "excerpt": "Fashion’s fascination with technical footwear shows no signs of waning, and Salomon’s Black Friday sale presents an opportunity to shop the trend for less.",
-   "source": "WWD",
-   "tags": [
-    "Trends"
-   ],
-   "id": "5d97a5187d"
-  },
-  {
-   "title": "Everything to Know About DeMellier’s Black Friday Sale",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74455502/demellier-black-friday-sale-2026/",
-   "date": "2026-11-27T19:13:16+00:00",
-   "excerpt": "Shop the bags both royals and editors carry—at a fraction of the price",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "cd2e13b0d2"
-  },
-  {
-   "title": "Frame’s Black Friday Sale Is a Denim Lover’s Dream",
-   "url": "https://www.elle.com/fashion/shopping/a74492846/frame-black-friday-sale-2026/",
-   "date": "2026-11-27T19:06:00+00:00",
-   "excerpt": "Pairs worn by Selena Gomez, Bella Hadid, and Kendall Jenner are 30 percent off.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "aa24c7b15e"
-  },
-  {
-   "title": "EXCLUSIVE: Armani heirs consider buying small slice of fashion house in stake sale, sources say",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3lMcWZUUm9HMTVhSVZTZDRuUlBZaC1GQVlNNHZSVk1xOTdPNWJ1Ul9kVmtLMWZieEZMMGwzOU8wY3RwcmRxVGxVdkFkWnlxZVlFWGF5RjhMWUdRRWhYT2FhMkhWQ3Jqai15cDQxNmQ2NDNYTU5HR1RIY0d2cnJrWU45YXdieG16TEs3UHFkaUFfY0hjLVJmZTVqVldvUl9KRkE3RXJSVUREODN0RHdvMWt4UEtvTnVjQUFTQ3dNMUJ1ZHRFaDVMcXllY2xzdFltbHRqSg?oc=5",
-   "date": "2026-11-27T19:02:20+00:00",
-   "excerpt": "",
-   "source": "Reuters",
-   "tags": [
-    "Business"
-   ],
-   "id": "b089c00cca"
-  },
-  {
-   "title": "The Best Eye Makeup to Wear Over 40, From Cream Shadows to Soft Liners",
-   "url": "https://www.elle.com/beauty/a74523554/best-eye-makeup-for-women-over-40/",
-   "date": "2026-11-27T19:00:00+00:00",
-   "excerpt": "Soft browns and subtle shimmer can define eyes without emphasizing fine lines.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "ad04e5719c"
-  },
-  {
-   "title": "The Best Black Friday Sales to Shop Right Now",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74443888/best-black-friday-sales-deals-2026/",
-   "date": "2026-11-27T18:48:16+00:00",
-   "excerpt": "A one-stop shop for the best fashion and beauty sales on the web",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Business"
-   ],
-   "id": "b07d39633e"
-  },
-  {
-   "title": "Models Off-Duty Love a Salmon Sneaker—Black Friday 2026 Lets You Get a Pair for Less",
-   "url": "https://www.vogue.com/article/salomon-sneakers-black-friday-sale-2026",
-   "date": "2026-11-27T18:48:12+00:00",
-   "excerpt": "It’s no secret the model off-duty set loves a comfy shoe, with Salomon sneakers being one of their top choices—get a pair for less this Black Friday.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9f0daa4d68"
-  },
-  {
-   "title": "Jennifer Lopez’s ‘The JLo Show’ Performance Costumes, From Feathered Gowns to Beaded Bodysuits, in Photos",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZzBiYWhhTmh6aHFjSWF6emVteHZCaFFxcGRQSDlpWkRwdUh0T1MzMWQ0SkJrWlpxdmNOTDNKeDVtUlhSZ0VlZEZaVHlQM2FraHRKeDVYZ2xIbmVuMEp1MGdCUi1Jc1JMS1piT3BOYnB6UnBuYVJONmdjN2xvVFJoX0RabTJRU1JhWUNBT0w5akthUk82RGpBalRCUkpPY3FNMEFDWkt5SzJiQQ?oc=5",
-   "date": "2026-11-27T18:21:24+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Designers"
-   ],
-   "id": "66b1e03d47"
-  },
-  {
-   "title": "All the Best Black Friday 2026 Beauty Deals to Shop Now",
-   "url": "https://www.harpersbazaar.com/beauty/skin-care/a74423213/best-black-friday-beauty-skincare-deals-2026/",
-   "date": "2026-11-27T18:11:00+00:00",
-   "excerpt": "From Dyson to Prada Beauty, take up to 50 percent off on brand favorites for a limited-time",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "7964d46406"
-  },
-  {
-   "title": "State of the Art: What’s Left to Learn From Virgil Abloh?",
-   "url": "https://www.highsnobiety.com/p/virgil-abloh-legacy/",
-   "date": "2026-11-27T18:00:00+00:00",
-   "excerpt": "Five years after Virgil Abloh's death, a book conceived by the late designer and his collaborator Christina Paik brings an urgency missing from other projects.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Designers"
-   ],
-   "id": "b5f580a115"
-  },
-  {
-   "title": "Inside Meghan Markle and Prince Harry’s Plans for Their First Thanksgiving Back in the U.K.",
-   "url": "https://www.elle.com/culture/celebrities/a74549848/meghan-markle-prince-harry-thanksgiving-christmas-plans-2026/",
-   "date": "2026-11-27T17:58:40+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9f9c63f3a3"
-  },
-  {
-   "title": "How to Shop Amazon’s Black Friday Sale Like an Editor",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74453372/amazon-black-friday-sale-2026/",
-   "date": "2026-11-27T17:48:00+00:00",
-   "excerpt": "From fashion to beauty, these are the deals worth shopping",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "10bd0d0dc0"
-  },
-  {
-   "title": "adidas' Winter Tank Feels Like a Summer Runner",
-   "url": "https://www.highsnobiety.com/p/adidas-dreamcushion-climawarm/",
-   "date": "2026-11-27T17:40:00+00:00",
-   "excerpt": "The adidas Dreamcushion Climawarm Silver Pebble leads a three-pack that also includes Core Black and Sand Strata options.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "95b1d1a1b7"
-  },
-  {
-   "title": "Lululemon’s Black Friday Sale Is Here—Shop These Fan Favorites Before They Sell Out",
-   "url": "https://www.elle.com/fashion/shopping/a74550847/lululemon-black-friday-sales-2026/",
-   "date": "2026-11-27T17:37:56+00:00",
-   "excerpt": "The beloved activewear brand rarely offers deals like this.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "ddfba6fa76"
-  },
-  {
-   "title": "The Best Fashion Deals to Shop During Nordstrom’s Black Friday Sale",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74550554/nordstrom-black-friday-sale-2026/",
-   "date": "2026-11-27T17:28:22+00:00",
-   "excerpt": "Tory Burch, Veronica Beard, and Mulberry are up to 60 percent off",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "06d4b8042e"
-  },
-  {
-   "title": "The Best Amazon Black Friday Deals to Shop Before They Sell Out",
-   "url": "https://www.elle.com/fashion/shopping/a74479737/amazon-black-friday-deals-2026/",
-   "date": "2026-11-27T17:28:00+00:00",
-   "excerpt": "Dyson vacuums, Tory Burch bags, and Apple AirPods are up to 60 percent off.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9d2ada296e"
-  },
-  {
-   "title": "Lola Blankets’ Black Friday Sale Has Us Shopping for the Chicest Winter Home Essentials at 50% Off",
-   "url": "https://wwd.com/shop/shop-home/lola-blankets-black-friday-sale-discount-code-2026-1239467535/",
-   "date": "2026-11-27T17:25:42+00:00",
-   "excerpt": "Sumptuous textures, sophisticated neutrals, and playful prints are all on the shopping agenda.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "592f28b77a"
-  },
-  {
-   "title": "Where to Watch the (Postponed) 2026 Macy’s Thanksgiving Day Parade Online for Free",
-   "url": "https://wwd.com/shop/shop-fashion/how-to-watch-2026-macys-thanksgiving-day-parade-online-free-1239465042/",
-   "date": "2026-11-27T17:21:02+00:00",
-   "excerpt": "Plus: see a list of performers and celebrities who are helping to celebrate the parade's 100th anniversary this year.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "40897e223a"
-  },
-  {
-   "title": "The Best Apple Deals of the Year Are Here",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74550645/best-apple-black-friday-sales-deals-2026/",
-   "date": "2026-11-27T17:07:56+00:00",
-   "excerpt": "AirPods, Apple Watches, and AirTags are at their lowest prices ever",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "24d11e00ff"
-  },
-  {
-   "title": "The ’00s Black Ankle Boot Is Back—And It Goes With Everything",
-   "url": "https://www.vogue.com/article/2000s-black-ankle-boot-pairings",
-   "date": "2026-11-27T17:00:38+00:00",
-   "excerpt": "Five surprisingly “now” ways to wear the black ankle boots of “then”.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "982508ddbf"
-  },
-  {
-   "title": "This Charming Retro Runner is the Most JW Anderson Sneaker Ever",
-   "url": "https://www.highsnobiety.com/p/jw-andersons-anchor/",
-   "date": "2026-11-27T17:00:01+00:00",
-   "excerpt": "We talked to actor Conor Sánchez about Irish rugby connections and starring in the campaign for JW Anderson's first in-house Anchor sneaker.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "89f85d3765"
-  },
-  {
-   "title": "Glitter Makeup Is Taking Over Party Season—These Picks Make It Wearable",
-   "url": "https://www.elle.com/beauty/makeup-skin-care/a74511177/best-glitter-makeup-ideas/",
-   "date": "2026-11-27T17:00:00+00:00",
-   "excerpt": "From subtle shimmer to disco-ball glam, these formulas bring the sparkle.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "71782ee187"
-  },
-  {
-   "title": "The Black Friday Clothing Deals Are Here – Here’s What Team Vogue Is Shopping For 2026",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3dvR0U0NDBkdDQyWFhQRVYzM1ZFR2hfYzM2cjFVb1ZBYndxQkRZMmR0dHdNRVZ1ek1PNWlLZGVGS19NdmVVRE9lNVRjUGNPbHZZcVBMRTZBelZoVTFKTXBDYUdPRU5UQjJYbXRTSWNjdEh3cnlJVldZSG0zWG8xTVBjUGg?oc=5",
-   "date": "2026-11-27T17:00:00+00:00",
-   "excerpt": "",
-   "source": "British Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "06f9f64910"
-  },
-  {
-   "title": "The Best Black Friday Deals ELLE Editors Are Shopping, From Fashion and Beauty to Tech and Home",
-   "url": "https://www.elle.com/fashion/shopping/a74360754/elle-editors-picks-black-friday-cyber-monday-deals-2026/",
-   "date": "2026-11-27T16:55:41+00:00",
-   "excerpt": "Shop editor-approved picks from your favorite brands before prices go back up.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "cd02564b6d"
-  },
-  {
-   "title": "CurrentBody’s Black Friday Deals Are Here—Shop Our Favorite Picks",
-   "url": "https://www.harpersbazaar.com/beauty/skin-care/a74550448/currentbody-black-friday-2026/",
-   "date": "2026-11-27T16:55:29+00:00",
-   "excerpt": "Including up to 20 percent off on select LED masks, radio frequency tools, and more",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "0f41b3d6ae"
-  },
-  {
-   "title": "Solawave’s Black Friday BOGO Deal Lets You Gift an LED Mask—and Keep One",
-   "url": "https://www.elle.com/beauty/makeup-skin-care/a74324285/solawave-black-friday-sale-2026/",
-   "date": "2026-11-27T16:50:20+00:00",
-   "excerpt": "Save up to $400 on celebrity-loved, expert-vetted red light therapy devices.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "d690ed7298"
-  },
-  {
-   "title": "KITSCHKRIEG, Blumengarten & Shirin David Owned YouTube in 2026",
-   "url": "https://www.highsnobiety.com/p/shirin-david-kitschkrieg-and-blumengarten-owned-youtube-in-2026/",
-   "date": "2026-11-27T16:47:37+00:00",
-   "excerpt": "KITSCHKRIEG, Blumengarten, and Shirin David led YouTube Germany’s 2026 Music Awards as “GUT GENUG” became a record-breaking global hit.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "00d626565d"
-  },
-  {
-   "title": "The Best Black Friday Deals from Nordstrom’s Massive Sale, Curated by Editors",
-   "url": "https://www.elle.com/fashion/shopping/a74550007/nordstrom-black-friday-sale-2026/",
-   "date": "2026-11-27T16:33:51+00:00",
-   "excerpt": "We found Coach bags and Puma sneakers for 40 percent off.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8657426ec7"
-  },
-  {
-   "title": "“I Don’t Care About the Pointed Foot or the High Leg”— Celia Rowlson-Hall Looks for Authenticity in Movement",
-   "url": "https://www.harpersbazaar.com/culture/film-tv/a74550290/celia-rowlson-hall-spring-awakening/",
-   "date": "2026-11-27T16:32:17+00:00",
-   "excerpt": "The choreographer is taking on Spring Awakening’ s Off-Broadway Revival",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "b9b6593404"
   }
  ],
  "fabric": {
-  "title": "Rayon",
-  "text": "Rayon, also called viscose, is a semi-synthetic fiber made from natural sources of regenerated cellulose, such as wood and related agricultural products. It has the same molecular structure as cellulose. Many types and grades of rayon fibers and films exist. Some imitate the feel and texture of natural fibers such as silk, wool, cotton, and linen.",
-  "url": "https://en.wikipedia.org/wiki/Rayon",
+  "title": "Banarasi sari",
+  "text": "A Banarasi sari is a sari made in Varanasi, an ancient city in the Bhojpur-Purvanchal region, which is also called Benares (Banaras). The saris are among the finest saris in India and are known for their gold and silver brocade or zari, fine silk and opulent embroidery. The saris are made of finely woven silk and are decorated with intricate designs, and, because of these engravings, are relatively heavy. Their special characteristics include intricate intertwining floral and foliate motifs, kalga and bel, a string of upright leaves called jhallar at the outer, edge of border is a characteristic of these saris.",
+  "url": "https://en.wikipedia.org/wiki/Banarasi_sari",
   "textLicense": "Text from Wikipedia, CC BY-SA 4.0",
   "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rayon_synthesis.webm/1280px-Rayon_synthesis.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "page": "https://commons.wikimedia.org/wiki/File:Rayon_synthesis.webm",
-   "author": "Maxim Bilovitskiy",
-   "license": "CC BY-SA 4.0"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%27Sari%27_from_Varanasi_%28north-central_India%29%2C_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:%27Sari%27_from_Varanasi_(north-central_India),_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain"
   }
  },
  "term": {
-  "title": "Capsule wardrobe",
-  "text": "A capsule wardrobe is a minimalist collection of clothes that can be put together in different ways to cover a variety of outfits and occasions. The aim is to have an outfit suitable for any occasion without owning excessive items of clothing. This is usually achieved by buying what are considered to be \"key\" or \"staple\" items in coordinating colours. It has been the subject of several popular television series and appears widely in British and American fashion media.",
-  "url": "https://en.wikipedia.org/wiki/Capsule_wardrobe",
+  "title": "Visual merchandising",
+  "text": "Visual merchandising is the practice in the retail industry of optimizing the presentation of products and services to better highlight their features and benefits. The purpose of such visual merchandising is to attract, engage, and motivate the customer towards making a purchase. Visual merchandising traditionally occurs in brick and mortar stores using a blend of lighting, color combinations, and articles of decor to stimulate an observer and generate interest.",
+  "url": "https://en.wikipedia.org/wiki/Visual_merchandising",
   "textLicense": "Text from Wikipedia, CC BY-SA 4.0",
   "image": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Capsule_Travel_Wardrobe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Capsule_Travel_Wardrobe.png",
-   "author": "Geneva Vanderzeil apairandasparediy.com",
-   "license": "CC BY 2.0"
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/JPG_Farmers_Centre_Place_cosmetics_2013.jpg/1280px-JPG_Farmers_Centre_Place_cosmetics_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:JPG_Farmers_Centre_Place_cosmetics_2013.jpg",
+   "author": "Pear285 at English Wikipedia",
+   "license": "CC0"
   }
  },
  "events": {
@@ -1259,13 +1259,12 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 591",
-   "pinterest:infashion/haute-couture",
-   "pinterest:nosouvenirs/fashion-haute-couture-runway",
-   "pinterest:maryofthesoul/haute-couture-runway",
-   "pinterest:beareyes574/a-haute-couture-runway",
-   "wikipedia:Rayon",
-   "wikipedia:Capsule wardrobe"
+   "met: scanned 80, pool 629",
+   "pinterest:fabricistaa/90s-runway-archive",
+   "pinterest:archivesolaire/runway-archives-90s-00s",
+   "pinterest:ash_curates/runway-archival",
+   "wikipedia:Banarasi sari",
+   "wikipedia:Visual merchandising"
   ],
   "failed": [
    "feed:The Business of Fashion: HTTPError HTTP Error 403: Forbidden"
