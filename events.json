@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "types": [
     "Fashion week",
     "Runway show",
@@ -521,6 +521,18 @@
       "u": "https://globalfashionagenda.org/events/global-fashion-summit",
       "note": "Sustainability forum. Pre-Summit events on 25 May, main days 26–27 May.",
       "added": "2026-11-23"
+    },
+    {
+      "s": "2027-06-11",
+      "e": "2027-06-11",
+      "n": "Zegna Summer 2028",
+      "t": "Runway show",
+      "w": "Beijing",
+      "r": "Asia",
+      "src": "The Impression; Milano Finanza; FashionUnited",
+      "u": "https://theimpression.com/zegna-to-stage-summer-2028-fashion-show-in-beijing/",
+      "note": "Venue not yet announced. Villa Zegna private club opens the following day.",
+      "added": "2026-11-30"
     },
     {
       "s": "2027-06-22",
