@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "types": [
     "Fashion week",
     "Runway show",
@@ -346,6 +346,29 @@
       "added": "2026-11-17"
     },
     {
+      "s": "2027-02-02",
+      "e": "2027-02-04",
+      "n": "CIFF Copenhagen, AW27",
+      "t": "Trade fair",
+      "w": "Bella Center, Copenhagen",
+      "r": "Europe",
+      "src": "FashionUnited (only one source so far)",
+      "u": "https://fashionunited.com/news/fairs/ciff-previews-aw27-edition-with-expanded-brand-line-up-and-new-collaborations/2026110975623",
+      "prov": true,
+      "added": "2026-12-01"
+    },
+    {
+      "s": "2027-02-02",
+      "e": "2027-02-04",
+      "n": "Milano Unica, February 2027",
+      "t": "Trade fair",
+      "w": "Fiera Milano, Rho (Milan)",
+      "r": "Europe",
+      "src": "Milano Unica (organiser)",
+      "u": "https://www.milanounica.it/en/2027-and-2028-dates-confirmed",
+      "added": "2026-12-01"
+    },
+    {
       "s": "2027-02-09",
       "e": "2027-02-16",
       "n": "New York Fashion Week, Fall/Winter 2027",
@@ -555,6 +578,17 @@
       "src": "FHCM",
       "u": "https://www.fhcm.paris/en/next-dates",
       "added": "2026-11-17"
+    },
+    {
+      "s": "2027-07-06",
+      "e": "2027-07-08",
+      "n": "Milano Unica, July 2027",
+      "t": "Trade fair",
+      "w": "Milan (venue to be confirmed)",
+      "r": "Europe",
+      "src": "Milano Unica (organiser)",
+      "u": "https://www.milanounica.it/en/2027-and-2028-dates-confirmed",
+      "added": "2026-12-01"
     },
     {
       "s": "2027-09-27",
