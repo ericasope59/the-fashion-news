@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "types": [
     "Fashion week",
     "Runway show",
@@ -23,6 +23,17 @@
       "added": "2026-11-17"
     },
     {
+      "s": "2026-09-16",
+      "e": "2027-01-03",
+      "n": "Doll Dressing (exhibition)",
+      "t": "Exhibition",
+      "w": "The Museum at FIT, New York",
+      "r": "Americas",
+      "src": "The Museum at FIT (organiser); W Magazine",
+      "u": "https://www.fitnyc.edu/museum/exhibitions/doll-dressing/index.php",
+      "added": "2026-12-02"
+    },
+    {
       "s": "2026-09-21",
       "e": "2027-01-03",
       "n": "The Burberry Trench: Crafting an Icon (exhibition)",
@@ -33,6 +44,17 @@
       "u": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
       "note": "Free display.",
       "added": "2026-11-23"
+    },
+    {
+      "s": "2026-09-24",
+      "e": "2027-01-31",
+      "n": "Dalí and Fashion (exhibition)",
+      "t": "Exhibition",
+      "w": "Palazzo Reale, Milan",
+      "r": "Europe",
+      "src": "Finestre sull'Arte; W Magazine",
+      "u": "https://www.finestresullarte.info/en/exhibitions/dali-and-fashion-the-artist-s-relationship-with-clothing-the-body-and-identity-at-palazzo-reale",
+      "added": "2026-12-02"
     },
     {
       "s": "2026-09-26",
@@ -55,6 +77,17 @@
       "src": "Paris je t'aime (Paris tourist office)",
       "u": "https://parisjetaime.com/eng/article/exhibitions-and-fashion-events-in-paris-a1952",
       "added": "2026-11-23"
+    },
+    {
+      "s": "2026-10-02",
+      "e": "2027-05-02",
+      "n": "Rafael Pavarotti, Photographer (exhibition)",
+      "t": "Exhibition",
+      "w": "Musée des Arts Décoratifs, Paris",
+      "r": "Europe",
+      "src": "Ville de Paris (paris.fr); W Magazine",
+      "u": "https://www.paris.fr/evenements/rafael-pavarotti-photographe-116705",
+      "added": "2026-12-02"
     },
     {
       "s": "2026-10-08",
@@ -111,6 +144,17 @@
       "src": "Gauteng Tourism",
       "u": "https://www.gauteng.net/whats-on-g/?p=44021",
       "added": "2026-11-17"
+    },
+    {
+      "s": "2026-11-06",
+      "e": "2027-08-08",
+      "n": "The Nue Black Aesthetic (exhibition)",
+      "t": "Exhibition",
+      "w": "Design Museum, Kensington, London",
+      "r": "Europe",
+      "src": "Design Museum (organiser); W Magazine",
+      "u": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+      "added": "2026-12-02"
     },
     {
       "s": "2026-11-21",
@@ -278,17 +322,6 @@
     },
     {
       "s": "2027-01-25",
-      "e": "2027-01-28",
-      "n": "Paris Haute Couture Week, Spring/Summer 2027",
-      "t": "Fashion week",
-      "w": "Paris",
-      "r": "Europe",
-      "src": "FHCM",
-      "u": "https://www.fhcm.paris/en/next-dates",
-      "added": "2026-11-17"
-    },
-    {
-      "s": "2027-01-25",
       "e": "2027-01-27",
       "n": "Texworld Apparel Sourcing Paris",
       "t": "Trade fair",
@@ -298,6 +331,17 @@
       "u": "https://texworld-paris.fr.messefrankfurt.com/",
       "note": "Fabrics and apparel sourcing trade fair.",
       "added": "2026-11-24"
+    },
+    {
+      "s": "2027-01-25",
+      "e": "2027-01-28",
+      "n": "Paris Haute Couture Week, Spring/Summer 2027",
+      "t": "Fashion week",
+      "w": "Paris",
+      "r": "Europe",
+      "src": "FHCM",
+      "u": "https://www.fhcm.paris/en/next-dates",
+      "added": "2026-11-17"
     },
     {
       "s": "2027-01-26",
