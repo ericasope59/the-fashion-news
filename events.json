@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "types": [
     "Fashion week",
     "Runway show",
@@ -220,11 +220,11 @@
       "e": "2026-12-02",
       "n": "Chanel Métiers d'art 2027",
       "t": "Runway show",
-      "w": "Rome",
+      "w": "Palazzo Farnese, Rome",
       "r": "Europe",
-      "src": "The Impression; Jing Daily",
-      "u": "https://theimpression.com/chanel-to-present-metiers-dart-2027-collection-in-rome/",
-      "note": "Designed by Matthieu Blazy. Venue not yet announced.",
+      "src": "The Impression; Jing Daily; Hypebeast (venue)",
+      "u": "https://hypebeast.com/2026/12/chanel-tribute-eternal-city-metiers-dart-2027-show-rome-runway-collection",
+      "note": "Designed by Matthieu Blazy.",
       "added": "2026-11-23"
     },
     {
