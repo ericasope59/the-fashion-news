@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-04T05:23+00:00",
+ "generated": "2026-12-04T05:34+00:00",
  "date": "2026-12-04",
  "hero": {
   "kind": "pin",
-  "id": "164170348912074461",
-  "d": "Willie Norris for Outlier Spring 2023 Ready-to-Wear Fashion Show Collection: See the complete Willie Norris for Outlier Spring 2023 Ready-to",
+  "id": "164170348912074460",
+  "d": "Christian Siriano Spring 2020 Ready-to-Wear Fashion Show Collection: See the complete Christian Siriano Spring 2020 Ready-to-Wear collection",
   "b": "nosouvenirs/fashion-haute-couture-runway",
   "bn": "Fashion - Haute Couture / Runway"
  },
@@ -12,7 +12,7 @@
   {
    "title": "Roberto Cavalli Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/roberto-cavalli",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "Dolce & Gabbana Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/dolce-gabbana",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,7 +34,7 @@
   {
    "title": "LaPointe Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sally-lapointe",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -45,7 +45,7 @@
   {
    "title": "Frederick Anderson Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -56,7 +56,7 @@
   {
    "title": "Veronica Beard Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/veronica-beard",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -67,7 +67,7 @@
   {
    "title": "Cinq à Sept Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/cinq-a-sept",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -78,7 +78,7 @@
   {
    "title": "Lanvin Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/lanvin",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -89,7 +89,7 @@
   {
    "title": "Etro Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/etro",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -100,7 +100,7 @@
   {
    "title": "Erdem Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/erdem",
-   "date": "2026-12-04T05:20:04+00:00",
+   "date": "2026-12-04T05:30:18+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -552,17 +552,6 @@
    "id": "8cd6969e71"
   },
   {
-   "title": "12 Stunning Photos Of A Young Julianne Moore",
-   "url": "https://www.vogue.com/slideshow/photos-of-young-julianne-moore",
-   "date": "2026-12-03T20:00:00+00:00",
-   "excerpt": "As Hollywood legend Julianne Moore celebrates her 66th birthday, we revisit the best throwback shots from her earliest years in the business.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "daa7096eb4"
-  },
-  {
    "title": "Quality Time! Luxe Watches for a Cozy Game Night",
    "url": "https://www.vogue.com/article/quality-time-luxe-watches-for-a-cozy-game-night",
    "date": "2026-12-03T20:00:00+00:00",
@@ -572,6 +561,17 @@
     "Culture"
    ],
    "id": "ef40ebb2ae"
+  },
+  {
+   "title": "12 Stunning Photos Of A Young Julianne Moore",
+   "url": "https://www.vogue.com/slideshow/photos-of-young-julianne-moore",
+   "date": "2026-12-03T20:00:00+00:00",
+   "excerpt": "As Hollywood legend Julianne Moore celebrates her 66th birthday, we revisit the best throwback shots from her earliest years in the business.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "daa7096eb4"
   },
   {
    "title": "Major children’s clothing retailer to close all 495 stores after bankruptcy",
@@ -629,6 +629,17 @@
    "id": "c745e6aff3"
   },
   {
+   "title": "Emma Mulholland On Holiday - Fashion Week - Fashion shows - Womenswear - Cruise Collection 2025 - Sydney - FashionNetwork",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcl9QbGM1ejJOcmh0Z3RPN3d2d3h0d1h0cEk0T0xQTTJHcnRUNFFwUk5zY1pnRUpoU1RlbDhLNVpLa3dWTDRkUnF1NWIwUFpDWWFIMHgwWW8tSUxyaHpIMUhRT1QtaDBMOUV2ckpQVWF5cmx5dzAyX3FUQzNWM0FtQ0xFbENMcmlORUhoeFpodGo?oc=5",
+   "date": "2026-12-03T19:09:38+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork - The World's Fashion Business News",
+   "tags": [
+    "Designers"
+   ],
+   "id": "f774c0e183"
+  },
+  {
    "title": "From Milky Shimmer to Frosty French, These White Nail Designs Are Perfect for Your Next Mani",
    "url": "https://www.elle.com/beauty/makeup-skin-care/a74577879/white-nail-designs-ideas/",
    "date": "2026-12-03T19:00:00+00:00",
@@ -660,17 +671,6 @@
     "Culture"
    ],
    "id": "acd3f3ddd0"
-  },
-  {
-   "title": "The Launch: December’s Must-Know Fashion News",
-   "url": "https://www.elle.com/fashion/a74578401/best-fashion-launches-december-2026/",
-   "date": "2026-12-03T18:42:00+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "3a6541fae7"
   }
  ],
  "fabric": {
@@ -1336,7 +1336,7 @@
     "added": "2026-11-17"
    }
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "log": {
   "ok": [
@@ -1364,7 +1364,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 1049",
+   "met: scanned 80, pool 1070",
    "pinterest:infashion/haute-couture",
    "pinterest:nosouvenirs/fashion-haute-couture-runway",
    "pinterest:maryofthesoul/haute-couture-runway",
