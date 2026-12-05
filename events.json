@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "types": [
     "Fashion week",
     "Runway show",
@@ -322,6 +322,17 @@
     },
     {
       "s": "2027-01-25",
+      "e": "2027-01-28",
+      "n": "Paris Haute Couture Week, Spring/Summer 2027",
+      "t": "Fashion week",
+      "w": "Paris",
+      "r": "Europe",
+      "src": "FHCM",
+      "u": "https://www.fhcm.paris/en/next-dates",
+      "added": "2026-11-17"
+    },
+    {
+      "s": "2027-01-25",
       "e": "2027-01-27",
       "n": "Texworld Apparel Sourcing Paris",
       "t": "Trade fair",
@@ -331,17 +342,6 @@
       "u": "https://texworld-paris.fr.messefrankfurt.com/",
       "note": "Fabrics and apparel sourcing trade fair.",
       "added": "2026-11-24"
-    },
-    {
-      "s": "2027-01-25",
-      "e": "2027-01-28",
-      "n": "Paris Haute Couture Week, Spring/Summer 2027",
-      "t": "Fashion week",
-      "w": "Paris",
-      "r": "Europe",
-      "src": "FHCM",
-      "u": "https://www.fhcm.paris/en/next-dates",
-      "added": "2026-11-17"
     },
     {
       "s": "2027-01-26",
@@ -468,6 +468,18 @@
       "src": "FHCM",
       "u": "https://www.fhcm.paris/en/next-dates",
       "added": "2026-11-17"
+    },
+    {
+      "s": "2027-03-03",
+      "e": "2027-03-04",
+      "n": "LVMH Prize for Young Fashion Designers 2027, semi-final",
+      "t": "Awards",
+      "w": "Venue not yet announced",
+      "r": "Europe",
+      "src": "LVMH (organiser)",
+      "u": "https://www.lvmh.com/en/news-lvmh/lvmh-prize-opens-applications-for-its-14th-edition",
+      "note": "14th edition. Applications close 10 January 2027. Final date not yet announced.",
+      "added": "2026-12-05"
     },
     {
       "s": "2027-03-13",
