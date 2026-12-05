@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05T05:14+00:00",
+ "generated": "2026-12-05T05:35+00:00",
  "date": "2026-12-05",
  "hero": {
   "kind": "pin",
-  "id": "1048142513301525100",
-  "d": "Schiaparelli Fall 2022 Couture Collection",
+  "id": "1048142513301525155",
+  "d": "",
   "b": "ash_curates/runway-archival",
   "bn": "Runway Archival"
  },
@@ -12,7 +12,7 @@
   {
    "title": "Kallmeyer Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/kallmeyer",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "Jamie Haller Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/jamiehaller",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,7 +34,7 @@
   {
    "title": "Co Resort 2027",
    "url": "https://www.vogue.com/fashion-shows/resort-2027/co",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -45,7 +45,7 @@
   {
    "title": "Sea Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sea",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -56,7 +56,7 @@
   {
    "title": "Yigal Azrouël Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/yigal-azrouel",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -67,7 +67,7 @@
   {
    "title": "Christian Dior Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -78,7 +78,7 @@
   {
    "title": "Ulla Johnson Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -89,7 +89,7 @@
   {
    "title": "Partow Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -100,7 +100,7 @@
   {
    "title": "A.L.C. Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
-   "date": "2026-12-05T05:10:27+00:00",
+   "date": "2026-12-05T05:31:09+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -142,17 +142,6 @@
    "id": "47ae2d236e"
   },
   {
-   "title": "Boots Riley on ‘I Love Boosters’, shoplifters and his deep South African ties",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2trRGp1X1pzTWdBZDNnMXVIaFRLb1lHOFMtRWxtNWZLc3hvM3dpeUpNa0hjQjUtNTZBVGwwU1dyUThXYi1xS2pFVlNDWVRoMTdnWnY2VzVhV0VvNDJ2YmZ5UWQ0NThTMmRIMmRpd0QwblBmTTI4dHZaaUlBVGVqaVgtcHd5RHRESkU2eDktY0k0VElTMG84Y3hQR1V3cy1BMjZDb1VfSUVCMVZqaFF1LWkwSU5Ec3hiNy1fV0ZTMzd3MEZ0UzBz?oc=5",
-   "date": "2026-12-05T02:36:16+00:00",
-   "excerpt": "",
-   "source": "News24",
-   "tags": [
-    "Africa"
-   ],
-   "id": "4237f8c3af"
-  },
-  {
    "title": "H&M hands SA wardrobe decisions to local team after fashion failures",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0NXcl90SFBpQ2htbkZPWFVLaTAtTzdvY1F1TVFSRnFDMFRfMzhaLXpxTmtJUlcycGwyVTlwVWNYQ0cwVTlqdEUtZm1jakZZODFLV2owdEdFc2hEbXVLUUNOeFNrRE9iZjRHM04yMkNEUm9TcVNRaXl1WktNdmwzUzd4XzA4X1JsaTVRbS1BREozd2VXRXdfeHJxZVNDM3VvMlpJbnNYQk5teEpweWQxSjZkM2ZoMFpzVFJEdkpiRkQ?oc=5",
    "date": "2026-12-05T02:30:46+00:00",
@@ -162,6 +151,28 @@
     "Culture"
    ],
    "id": "70de0e14d3"
+  },
+  {
+   "title": "Boots Riley on ‘I Love Boosters’, shoplifters and his deep South African ties",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2trRGp1X1pzTWdBZDNnMXVIaFRLb1lHOFMtRWxtNWZLc3hvM3dpeUpNa0hjQjUtNTZBVGwwU1dyUThXYi1xS2pFVlNDWVRoMTdnWnY2VzVhV0VvNDJ2YmZ5UWQ0NThTMmRIMmRpd0QwblBmTTI4dHZaaUlBVGVqaVgtcHd5RHRESkU2eDktY0k0VElTMG84Y3hQR1V3cy1BMjZDb1VfSUVCMVZqaFF1LWkwSU5Ec3hiNy1fV0ZTMzd3MEZ0UzBz?oc=5",
+   "date": "2026-12-05T02:06:16+00:00",
+   "excerpt": "",
+   "source": "News24",
+   "tags": [
+    "Africa"
+   ],
+   "id": "4237f8c3af"
+  },
+  {
+   "title": "Etudes",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KaE9pRlJ6MFdIM05uc1JnSzJWSUY1bDZMQVJnWE9GZFZFR045ZEktQ1Y2WXZwajdneV9XUGdHQVI3bThCN1BMd0xka3F3U0llOUNOZGxWcTlsVHQ1aE8ybUJkVF93U21KTnhUcGNubFVXMlVDRUE?oc=5",
+   "date": "2026-12-05T01:32:52+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "edd1b2f1f7"
   },
   {
    "title": "The Best Celebrity Sightings at Art Basel Miami Beach 2026",
@@ -658,17 +669,6 @@
     "Designers"
    ],
    "id": "4379f8c2de"
-  },
-  {
-   "title": "Off Campus ’s Josh Heuston and Mika Abdalla’s Complete Relationship Timeline",
-   "url": "https://www.elle.com/culture/celebrities/a71683383/josh-heuston-mika-abdalla-relationship-timeline/",
-   "date": "2026-12-04T19:11:00+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "1557883ca2"
   }
  ],
  "fabric": {
@@ -894,6 +894,17 @@
    },
    {
     "s": "2027-01-25",
+    "e": "2027-01-28",
+    "n": "Paris Haute Couture Week, Spring/Summer 2027",
+    "t": "Fashion week",
+    "w": "Paris",
+    "r": "Europe",
+    "src": "FHCM",
+    "u": "https://www.fhcm.paris/en/next-dates",
+    "added": "2026-11-17"
+   },
+   {
+    "s": "2027-01-25",
     "e": "2027-01-27",
     "n": "Texworld Apparel Sourcing Paris",
     "t": "Trade fair",
@@ -903,17 +914,6 @@
     "u": "https://texworld-paris.fr.messefrankfurt.com/",
     "note": "Fabrics and apparel sourcing trade fair.",
     "added": "2026-11-24"
-   },
-   {
-    "s": "2027-01-25",
-    "e": "2027-01-28",
-    "n": "Paris Haute Couture Week, Spring/Summer 2027",
-    "t": "Fashion week",
-    "w": "Paris",
-    "r": "Europe",
-    "src": "FHCM",
-    "u": "https://www.fhcm.paris/en/next-dates",
-    "added": "2026-11-17"
    },
    {
     "s": "2027-01-26",
@@ -1040,6 +1040,18 @@
     "src": "FHCM",
     "u": "https://www.fhcm.paris/en/next-dates",
     "added": "2026-11-17"
+   },
+   {
+    "s": "2027-03-03",
+    "e": "2027-03-04",
+    "n": "LVMH Prize for Young Fashion Designers 2027, semi-final",
+    "t": "Awards",
+    "w": "Venue not yet announced",
+    "r": "Europe",
+    "src": "LVMH (organiser)",
+    "u": "https://www.lvmh.com/en/news-lvmh/lvmh-prize-opens-applications-for-its-14th-edition",
+    "note": "14th edition. Applications close 10 January 2027. Final date not yet announced.",
+    "added": "2026-12-05"
    },
    {
     "s": "2027-03-13",
@@ -1334,7 +1346,7 @@
     "added": "2026-11-17"
    }
   ],
-  "checked": "2026-12-04"
+  "checked": "2026-12-05"
  },
  "log": {
   "ok": [
@@ -1362,7 +1374,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 1096",
+   "met: scanned 80, pool 1107",
    "pinterest:fabricistaa/90s-runway-archive",
    "pinterest:archivesolaire/runway-archives-90s-00s",
    "pinterest:ash_curates/runway-archival",
