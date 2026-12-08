@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T05:16+00:00",
+ "generated": "2026-12-08T05:35+00:00",
  "date": "2026-12-08",
  "hero": {
   "kind": "pin",
-  "id": "164170348912074415",
-  "d": "",
+  "id": "164170348912074414",
+  "d": "Women's Raisa Vanessa Fall/winter 2022 Collection",
   "b": "nosouvenirs/fashion-haute-couture-runway",
   "bn": "Fashion - Haute Couture / Runway"
  },
@@ -12,7 +12,7 @@
   {
    "title": "Khaite Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/khaite",
-   "date": "2026-12-08T05:13:23+00:00",
+   "date": "2026-12-08T05:34:55+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "Simkhai Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/jonathan-simkhai",
-   "date": "2026-12-08T05:13:23+00:00",
+   "date": "2026-12-08T05:34:55+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,13 +34,24 @@
   {
    "title": "Fendi Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fendi",
-   "date": "2026-12-08T05:13:23+00:00",
+   "date": "2026-12-08T05:34:55+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "af6673b9b3"
+  },
+  {
+   "title": "‘Bedscaping’ Is the Latest Fashion Flex",
+   "url": "https://www.vogue.com/article/bedscaping-is-the-latest-fashion-flex",
+   "date": "2026-12-08T05:30:00+00:00",
+   "excerpt": "Seasonal collections, mix-and-match accessories, and designer collaborations: bedding is getting a makeover in fashion’s image.",
+   "source": "Vogue",
+   "tags": [
+    "Designers"
+   ],
+   "id": "0fe157f3dc"
   },
   {
    "title": "Carolina Herrera Pre-Fall 2027: A Celebration of Botanical Artistry",
@@ -657,17 +668,6 @@
     "Culture"
    ],
    "id": "7d4fccfa9d"
-  },
-  {
-   "title": "Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDRmTWhUVkVBTV84em4yd3F0YzNHZ1hMUHVrVXJ4RHFpOFVCcVFtUHcxWWJvQXNwTWNGcTF1dmQ3RVFzdVY5QVU1dks1ZERCS3RSMlFyMkZMZjdybHk3TEpKaGpKZjZESVd3WGg1emQtODZ4LVNKXzU0SXlSZDd1WHhfeGVVWkdfM0NpM2tZRGRVQmttZl93QTdKX1UwRm03NXp4VF9LYkoydFFxcVZHT05nVQ?oc=5",
-   "date": "2026-12-07T17:22:16+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "2433c77d73"
   }
  ],
  "fabric": {
@@ -972,6 +972,30 @@
     "added": "2026-12-01"
    },
    {
+    "s": "2027-02-04",
+    "e": "2027-02-06",
+    "n": "MOMAD Madrid, February 2027",
+    "t": "Trade fair",
+    "w": "IFEMA Madrid, Madrid",
+    "r": "Europe",
+    "src": "IFEMA Madrid (organiser); FashionUnited",
+    "u": "https://www.ifema.es/en/momad/press-releases/momad-and-bisutex-together-again-february-2027",
+    "note": "Fashion, footwear and accessories trade fair, held alongside Bisutex.",
+    "added": "2026-12-08"
+   },
+   {
+    "s": "2027-02-07",
+    "e": "2027-02-09",
+    "n": "Coterie New York, February 2027",
+    "t": "Trade fair",
+    "w": "Javits Center, New York",
+    "r": "Americas",
+    "src": "FashionUnited (only one source so far)",
+    "u": "https://fashionunited.com/news/fairs/trade-show-calendar-fw27-fashion-trade-fairs-for-fall-winter-2027-collections/2026110675610",
+    "prov": true,
+    "added": "2026-12-08"
+   },
+   {
     "s": "2027-02-09",
     "e": "2027-02-16",
     "n": "New York Fashion Week, Fall/Winter 2027",
@@ -1074,6 +1098,18 @@
     "src": "Barbican (organiser); Time Out",
     "u": "https://www.barbican.org.uk/our-story/press-room/barbican-announces-2027-visual-arts-programme-couture-returns-to-the-concrete",
     "added": "2026-12-07"
+   },
+   {
+    "s": "2027-04-21",
+    "e": "2027-04-25",
+    "n": "Week of Fashion South Africa, AW27",
+    "t": "Fashion week",
+    "w": "Cape Town (venue not yet announced)",
+    "r": "Africa",
+    "src": "Week of Fashion / SA Menswear Week (organiser)",
+    "u": "https://www.menswearweek.co.za/?page_id=60",
+    "note": "Formerly SA Menswear Week.",
+    "added": "2026-12-08"
    },
    {
     "s": "2027-04-24",
@@ -1226,6 +1262,18 @@
     "src": "FHCM",
     "u": "https://www.fhcm.paris/en/next-dates",
     "added": "2026-11-17"
+   },
+   {
+    "s": "2027-10-12",
+    "e": "2027-10-16",
+    "n": "Week of Fashion South Africa, SS28",
+    "t": "Fashion week",
+    "w": "Cape Town (venue not yet announced)",
+    "r": "Africa",
+    "src": "Week of Fashion / SA Menswear Week (organiser)",
+    "u": "https://www.menswearweek.co.za/?page_id=60",
+    "note": "Formerly SA Menswear Week. Includes the Global Fashion Graduate showcase and symposium.",
+    "added": "2026-12-08"
    }
   ],
   "recent": [
@@ -1356,7 +1404,7 @@
     "added": "2026-11-17"
    }
   ],
-  "checked": "2026-12-07"
+  "checked": "2026-12-08"
  },
  "log": {
   "ok": [
@@ -1384,7 +1432,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 1230",
+   "met: scanned 80, pool 1258",
    "pinterest:infashion/haute-couture",
    "pinterest:nosouvenirs/fashion-haute-couture-runway",
    "pinterest:maryofthesoul/haute-couture-runway",
