@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "types": [
     "Fashion week",
     "Runway show",
@@ -413,6 +413,30 @@
       "added": "2026-12-01"
     },
     {
+      "s": "2027-02-04",
+      "e": "2027-02-06",
+      "n": "MOMAD Madrid, February 2027",
+      "t": "Trade fair",
+      "w": "IFEMA Madrid, Madrid",
+      "r": "Europe",
+      "src": "IFEMA Madrid (organiser); FashionUnited",
+      "u": "https://www.ifema.es/en/momad/press-releases/momad-and-bisutex-together-again-february-2027",
+      "note": "Fashion, footwear and accessories trade fair, held alongside Bisutex.",
+      "added": "2026-12-08"
+    },
+    {
+      "s": "2027-02-07",
+      "e": "2027-02-09",
+      "n": "Coterie New York, February 2027",
+      "t": "Trade fair",
+      "w": "Javits Center, New York",
+      "r": "Americas",
+      "src": "FashionUnited (only one source so far)",
+      "u": "https://fashionunited.com/news/fairs/trade-show-calendar-fw27-fashion-trade-fairs-for-fall-winter-2027-collections/2026110675610",
+      "prov": true,
+      "added": "2026-12-08"
+    },
+    {
       "s": "2027-02-09",
       "e": "2027-02-16",
       "n": "New York Fashion Week, Fall/Winter 2027",
@@ -515,6 +539,18 @@
       "src": "Barbican (organiser); Time Out",
       "u": "https://www.barbican.org.uk/our-story/press-room/barbican-announces-2027-visual-arts-programme-couture-returns-to-the-concrete",
       "added": "2026-12-07"
+    },
+    {
+      "s": "2027-04-21",
+      "e": "2027-04-25",
+      "n": "Week of Fashion South Africa, AW27",
+      "t": "Fashion week",
+      "w": "Cape Town (venue not yet announced)",
+      "r": "Africa",
+      "src": "Week of Fashion / SA Menswear Week (organiser)",
+      "u": "https://www.menswearweek.co.za/?page_id=60",
+      "note": "Formerly SA Menswear Week.",
+      "added": "2026-12-08"
     },
     {
       "s": "2027-04-24",
@@ -667,6 +703,18 @@
       "src": "FHCM",
       "u": "https://www.fhcm.paris/en/next-dates",
       "added": "2026-11-17"
+    },
+    {
+      "s": "2027-10-12",
+      "e": "2027-10-16",
+      "n": "Week of Fashion South Africa, SS28",
+      "t": "Fashion week",
+      "w": "Cape Town (venue not yet announced)",
+      "r": "Africa",
+      "src": "Week of Fashion / SA Menswear Week (organiser)",
+      "u": "https://www.menswearweek.co.za/?page_id=60",
+      "note": "Formerly SA Menswear Week. Includes the Global Fashion Graduate showcase and symposium.",
+      "added": "2026-12-08"
     }
   ]
 }
