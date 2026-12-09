@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T05:34+00:00",
+ "generated": "2026-12-09T05:46+00:00",
  "date": "2026-12-09",
  "hero": {
   "kind": "pin",
-  "id": "946318940466758954",
+  "id": "946318940466758953",
   "d": "",
   "b": "fabricistaa/90s-runway-archive",
   "bn": "90s RUNWAY ARCHIVE"
@@ -12,7 +12,7 @@
   {
    "title": "Norma Kamali Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/norma-kamali",
-   "date": "2026-12-09T05:30:09+00:00",
+   "date": "2026-12-09T05:43:49+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "N.Hoolywood Test Product Exchange Service Spring 2027 Menswear",
    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/nhoolywood-test-product-exchange-service",
-   "date": "2026-12-09T05:30:09+00:00",
+   "date": "2026-12-09T05:43:49+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,7 +34,7 @@
   {
    "title": "Tanya Taylor Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/tanya-taylor",
-   "date": "2026-12-09T05:30:09+00:00",
+   "date": "2026-12-09T05:43:49+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -45,7 +45,7 @@
   {
    "title": "R13 Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/r13",
-   "date": "2026-12-09T05:30:09+00:00",
+   "date": "2026-12-09T05:43:49+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -56,7 +56,7 @@
   {
    "title": "Cong Tri Spring 2027 Ready-to-Wear",
    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/cong-tri",
-   "date": "2026-12-09T05:30:09+00:00",
+   "date": "2026-12-09T05:43:49+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -67,13 +67,57 @@
   {
    "title": "Carolina Herrera Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/carolina-herrera",
-   "date": "2026-12-09T05:30:09+00:00",
+   "date": "2026-12-09T05:43:49+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "60ff5c9c41"
+  },
+  {
+   "title": "The Menswear Brand That Charges a $12,000 Membership Fee",
+   "url": "https://www.vogue.com/article/the-menswear-brand-that-charges-a-dollar12000-membership-fee",
+   "date": "2026-12-09T05:30:00+00:00",
+   "excerpt": "NB44 has created a members’ club for high-end menswear, offering luxury designs only to those willing to pay to access its exclusive world. Can it still scale?",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2ebb6d1172"
+  },
+  {
+   "title": "Bourgeois Label Balzac Is Paris’s Next Affordable Luxury Export",
+   "url": "https://www.vogue.com/article/bourgeois-label-balzac-is-pariss-next-affordable-luxury-export",
+   "date": "2026-12-09T05:30:00+00:00",
+   "excerpt": "Contemporary brand Balzac has built a die-hard community in France, as luxury prices out the mid-tier shopper. Now, it’s eyeing the US and the UK for growth.",
+   "source": "Vogue",
+   "tags": [
+    "Trade"
+   ],
+   "id": "699e7485d8"
+  },
+  {
+   "title": "The Business of Zendaya",
+   "url": "https://www.vogue.com/article/the-business-of-zendaya",
+   "date": "2026-12-09T05:30:00+00:00",
+   "excerpt": "Amid her fifth and final press tour of the year, Vogue Business breaks down her impact.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f05b246ac2"
+  },
+  {
+   "title": "Is the Influencer-Executive Era Over or Just Beginning?",
+   "url": "https://www.vogue.com/article/is-the-influencer-executive-era-over-or-just-beginning",
+   "date": "2026-12-09T05:30:00+00:00",
+   "excerpt": "Entrepreneurs today are expected to be both CEOs and influencers. Can they realistically do both?",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "ac6cd97de1"
   },
   {
    "title": "London’s National Theatre Announces a Historic Gift in Honor of Christine Schwarzman",
@@ -626,50 +670,6 @@
     "Designers"
    ],
    "id": "e9077002d6"
-  },
-  {
-   "title": "Prince Harry Repeats His Desire to Reconcile With His British Royal Family",
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a74640119/prince-harry-wants-reconciliation-british-royal-family-quote/",
-   "date": "2026-12-08T19:11:18+00:00",
-   "excerpt": "“I would like—hopefully it’s not going to take 10 years—but peace with my family”",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "d3f9e2bc25"
-  },
-  {
-   "title": "10 Things That Inspired Hunter Schafer’s Blade Runner 2099 Press Tour Looks",
-   "url": "https://www.harpersbazaar.com/fashion/a74634221/hunter-schafer-blade-runner-stylist-dara-10-things-inspiration-interview/",
-   "date": "2026-12-08T19:07:34+00:00",
-   "excerpt": "Her stylist talks Flashdance, classical music, and Prada Fall 2004",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "40284f51ca"
-  },
-  {
-   "title": "Will Love Story Return for Season 2? What We Know",
-   "url": "https://www.elle.com/culture/movies-tv/a70780796/love-story-season-2-what-we-know/",
-   "date": "2026-12-08T19:01:27+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "313ab99de2"
-  },
-  {
-   "title": "The 18 Best Beauty Minis That Fit Right in the Palm of Your Hand",
-   "url": "https://www.harpersbazaar.com/beauty/skin-care/a74112616/best-beauty-minis-stocking-stuffers/",
-   "date": "2026-12-08T19:01:00+00:00",
-   "excerpt": "Fun-size favorites from Prada, Rare Beauty, and more make perfect holiday stocking stuffers",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "d5f3ebcff4"
   }
  ],
  "fabric": {
@@ -1429,7 +1429,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 76, pool 1273",
+   "met: scanned 80, pool 1298",
    "pinterest:fabricistaa/90s-runway-archive",
    "pinterest:archivesolaire/runway-archives-90s-00s",
    "pinterest:ash_curates/runway-archival",
