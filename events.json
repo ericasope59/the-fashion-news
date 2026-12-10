@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "types": [
     "Fashion week",
     "Runway show",
@@ -590,6 +590,18 @@
     },
     {
       "s": "2027-05-09",
+      "e": "2027-05-16",
+      "n": "Australian Fashion Week 2027",
+      "t": "Fashion week",
+      "w": "Museum of Contemporary Art Australia, Sydney",
+      "r": "Asia",
+      "src": "FashionUnited; Marie Claire Australia",
+      "u": "https://fashionunited.com/news/fashion/australian-fashion-week-expands-for-2027-with-inaugural-industry-conference/2026120776178",
+      "note": "Listed under Asia (Asia-Pacific). Opens with a Mother's Day consumer runway on 9 May.",
+      "added": "2026-12-10"
+    },
+    {
+      "s": "2027-05-09",
       "e": "2028-01-09",
       "n": "extraORDINARY: Fashion and the Poetics of the Everyday (exhibition)",
       "t": "Exhibition",
@@ -599,6 +611,19 @@
       "u": "https://www.metmuseum.org/press-releases/extraordinary",
       "note": "The Costume Institute's spring 2027 exhibition. It replaces the cancelled John Galliano exhibition.",
       "added": "2026-11-23"
+    },
+    {
+      "s": "2027-05-14",
+      "e": "2027-05-14",
+      "n": "AFC Australian Fashion Conference (inaugural)",
+      "t": "Conference",
+      "w": "Sydney (venue not yet announced)",
+      "r": "Asia",
+      "src": "FashionUnited (only one source so far)",
+      "u": "https://fashionunited.com/news/fashion/australian-fashion-week-expands-for-2027-with-inaugural-industry-conference/2026120776178",
+      "note": "Held during Australian Fashion Week. Listed under Asia (Asia-Pacific).",
+      "prov": true,
+      "added": "2026-12-10"
     },
     {
       "s": "2027-05-14",
