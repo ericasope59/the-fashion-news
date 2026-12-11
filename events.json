@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "types": [
     "Fashion week",
     "Runway show",
@@ -740,6 +740,30 @@
       "u": "https://www.menswearweek.co.za/?page_id=60",
       "note": "Formerly SA Menswear Week. Includes the Global Fashion Graduate showcase and symposium.",
       "added": "2026-12-08"
+    },
+    {
+      "s": "2026-12-09",
+      "e": "2027-03-21",
+      "n": "Girls. Adolescence, Fashion, Rebellion (exhibition)",
+      "t": "Exhibition",
+      "w": "Grand Palais, Galeries 8, Paris",
+      "r": "Europe",
+      "src": "MoMu (organiser); Paris Region tourist board",
+      "u": "https://www.momu.be/en/magazine/girls-travels-to-grand-palais-paris",
+      "note": "MoMu Antwerp exhibition travelling to Paris.",
+      "added": "2026-12-11"
+    },
+    {
+      "s": "2027-03-10",
+      "e": "2027-03-12",
+      "n": "AAFA Executive Summit 2027",
+      "t": "Conference",
+      "w": "The Willard InterContinental, Washington, DC",
+      "r": "Americas",
+      "src": "American Apparel & Footwear Association (organiser)",
+      "u": "https://www.aafaglobal.org/AAFA/Events/2027_Landing_Pages/03_AESUM/AESUM2027.aspx",
+      "note": "Theme: Reinvention Readiness & The Road Ahead.",
+      "added": "2026-12-11"
     }
   ]
 }
