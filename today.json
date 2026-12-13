@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-13T05:35+00:00",
+ "generated": "2026-12-13T06:13+00:00",
  "date": "2026-12-13",
  "hero": {
   "kind": "pin",
-  "id": "1048142513301525133",
-  "d": "Gabriela Hearst Fall 2026 Ready-to-Wear Collection",
+  "id": "1048142513301525135",
+  "d": "Mugler Spring 2026 Ready-to-Wear",
   "b": "ash_curates/runway-archival",
   "bn": "Runway Archival"
  },
@@ -12,7 +12,7 @@
   {
    "title": "Heirlome Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
-   "date": "2026-12-13T05:33:57+00:00",
+   "date": "2026-12-13T06:12:46+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "Ashlyn Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
-   "date": "2026-12-13T05:33:57+00:00",
+   "date": "2026-12-13T06:12:46+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,7 +34,7 @@
   {
    "title": "LoveShackFancy Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
-   "date": "2026-12-13T05:33:57+00:00",
+   "date": "2026-12-13T06:12:46+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -45,13 +45,24 @@
   {
    "title": "Fforme Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fforme",
-   "date": "2026-12-13T05:33:57+00:00",
+   "date": "2026-12-13T06:12:46+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "d4c1c35138"
+  },
+  {
+   "title": "How Elle Fanning Grew Up on the Red Carpet, One Pair of Shoes at a Time",
+   "url": "https://wwd.com/footwear-news/shoe-trends/elle-fanning-red-carpet-shoe-style-evolution-1239491469/",
+   "date": "2026-12-13T06:00:00+00:00",
+   "excerpt": "The Golden Globes nominee went from bold silhouettes to more refined styles.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "3a44397f6c"
   },
   {
    "title": "Major children’s clothing retailer to close all 495 stores after bankruptcy",
@@ -580,17 +591,6 @@
     "Africa"
    ],
    "id": "3b1242c368"
-  },
-  {
-   "title": "Aisling Camps Wins 2026 Empowered Vision Award, Receives $100,000 Financial Grant and Mentoring",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEl4cXhuT1h3ZXpPREUyMUFrZ05aMW9GdkZ1X21lMGl3N2JYZkxlYWYxdC1RQTNoMjloeG1sdkV6MTNWUEFmVExOMGFRdEc5RksxWXJrV0VpU1RYSDdSU05seFFpVk1NYjRjVi0ycV8ydjdPNUdGTFJleGdkbHA3MnAzbHJ6Zkd4UFhaOVVvNGlHM1ZZeGI5RHJpSHVqU3pCQVZjdlhXX0hDaDFzSFo1SHhKVzduSzhkY0VTR0VYT2VVcDFnc180dmpsMjRCS0Z6SGEyTmd1TQ?oc=5",
-   "date": "2026-12-12T02:31:24+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "18d0b7aadd"
   },
   {
    "title": "Thom Browne and Teyana Taylor: Designer and Muse",
@@ -1540,7 +1540,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 1555",
+   "met: scanned 80, pool 1594",
    "pinterest:fabricistaa/90s-runway-archive",
    "pinterest:archivesolaire/runway-archives-90s-00s",
    "pinterest:ash_curates/runway-archival",
