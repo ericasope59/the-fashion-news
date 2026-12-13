@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "types": [
     "Fashion week",
     "Runway show",
@@ -431,9 +431,8 @@
       "t": "Trade fair",
       "w": "Javits Center, New York",
       "r": "Americas",
-      "src": "FashionUnited (only one source so far)",
-      "u": "https://fashionunited.com/news/fairs/trade-show-calendar-fw27-fashion-trade-fairs-for-fall-winter-2027-collections/2026110675610",
-      "prov": true,
+      "src": "FASHION by Informa (organiser), press release 9 Dec 2026; FashionUnited",
+      "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
       "added": "2026-12-08"
     },
     {
@@ -764,6 +763,66 @@
       "u": "https://www.aafaglobal.org/AAFA/Events/2027_Landing_Pages/03_AESUM/AESUM2027.aspx",
       "note": "Theme: Reinvention Readiness & The Road Ahead.",
       "added": "2026-12-11"
+    },
+    {
+      "s": "2027-02-06",
+      "e": "2027-02-06",
+      "n": "The Fashion Innovation Summit (inaugural)",
+      "t": "Conference",
+      "w": "Convene 30 Hudson Yards, New York",
+      "r": "Americas",
+      "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+      "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+      "note": "New summit by FASHION by Informa with Fashionology.",
+      "added": "2026-12-13"
+    },
+    {
+      "s": "2027-02-18",
+      "e": "2027-02-18",
+      "n": "MAGIC x Entreprenista Experience (inaugural)",
+      "t": "Conference",
+      "w": "Las Vegas Convention Center, Las Vegas",
+      "r": "Americas",
+      "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+      "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+      "note": "New summit with Entreprenista, held during MAGIC Las Vegas.",
+      "added": "2026-12-13"
+    },
+    {
+      "s": "2027-05-11",
+      "e": "2027-05-12",
+      "n": "MAGIC Nashville, May 2027",
+      "t": "Trade fair",
+      "w": "Music City Center, Nashville",
+      "r": "Americas",
+      "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+      "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+      "note": "Women's modern sportswear, young contemporary and trend.",
+      "added": "2026-12-13"
+    },
+    {
+      "s": "2027-08-16",
+      "e": "2027-08-18",
+      "n": "MAGIC Las Vegas, August 2027",
+      "t": "Trade fair",
+      "w": "Las Vegas Convention Center, Las Vegas",
+      "r": "Americas",
+      "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+      "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+      "note": "Las Vegas Marketplace: MAGIC, PROJECT, SOURCING and OFFPRICE.",
+      "added": "2026-12-13"
+    },
+    {
+      "s": "2027-09-12",
+      "e": "2027-09-14",
+      "n": "Coterie & MAGIC New York, September 2027",
+      "t": "Trade fair",
+      "w": "Javits Center, New York",
+      "r": "Americas",
+      "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+      "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+      "note": "New York Marketplace: COTERIE, MAGIC and SOURCING.",
+      "added": "2026-12-13"
     }
   ]
 }
