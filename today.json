@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-12T05:41+00:00",
- "date": "2026-12-12",
+ "generated": "2026-12-13T05:35+00:00",
+ "date": "2026-12-13",
  "hero": {
   "kind": "pin",
-  "id": "548172585918591320",
-  "d": "",
-  "b": "beareyes574/a-haute-couture-runway",
-  "bn": "A - Haute couture & runway"
+  "id": "1048142513301525133",
+  "d": "Gabriela Hearst Fall 2026 Ready-to-Wear Collection",
+  "b": "ash_curates/runway-archival",
+  "bn": "Runway Archival"
  },
  "news": [
   {
    "title": "Heirlome Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
-   "date": "2026-12-12T05:37:56+00:00",
+   "date": "2026-12-13T05:33:57+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "Ashlyn Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
-   "date": "2026-12-12T05:37:56+00:00",
+   "date": "2026-12-13T05:33:57+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,7 +34,7 @@
   {
    "title": "LoveShackFancy Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
-   "date": "2026-12-12T05:37:56+00:00",
+   "date": "2026-12-13T05:33:57+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -45,13 +45,497 @@
   {
    "title": "Fforme Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fforme",
-   "date": "2026-12-12T05:37:56+00:00",
+   "date": "2026-12-13T05:33:57+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "d4c1c35138"
+  },
+  {
+   "title": "Major children’s clothing retailer to close all 495 stores after bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTFGODJvNHY3djJHTVJEeHBHRW9BeERQTXBmNHJsMjh2T0pRSFdiYzhscmZsRlhtUjlmcnQxZVRrMmx3MDRQdmRLVmFZdnJrQUFPQTMyLUE5aVdnT1R3T0ppZDFkWDVGRnJVcjZNMGk4b3dvbjNsZ0hDSWR6Rk5TMFBRX0NFVnVhWjdhQVRZMVRPUHBQbWw2WTdjZERQcGVzYm12aWthZGlCUDZvek1PWQ?oc=5",
+   "date": "2026-12-13T05:18:17+00:00",
+   "excerpt": "",
+   "source": "The Independent",
+   "tags": [
+    "Business"
+   ],
+   "id": "f0818bc1f8"
+  },
+  {
+   "title": "How Amal and George Clooney Got Ready to Meet the Pope",
+   "url": "https://www.vogue.com/article/how-amal-and-george-clooney-got-ready-to-meet-the-pope-2026-12-12",
+   "date": "2026-12-12T23:36:13+00:00",
+   "excerpt": "From a papal audience to a Christmas concert at the Vatican, the couple’s longtime hairstylist and makeup artist Dimitris Giannetos breaks down a special trip to Rome.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "211d617445"
+  },
+  {
+   "title": "Goodbye, Blonde! How Bella Hadid Went Chocolate Suede Brunette",
+   "url": "https://www.vogue.com/article/bella-hadid-chocolate-suede-brunette",
+   "date": "2026-12-12T22:58:14+00:00",
+   "excerpt": "Bella Hadid says goodbye to her golden blonde hair and opts for something darker this fall: chocolate suede. Colorist Jacob Schwartz shares the breakdown.",
+   "source": "Vogue",
+   "tags": [
+    "Business"
+   ],
+   "id": "0b3799f263"
+  },
+  {
+   "title": "adidas’ Suave “Jeans” Shoe Isn’t What You’d Expect",
+   "url": "https://www.highsnobiety.com/p/adidas-jeans-shoes/",
+   "date": "2026-12-12T22:27:36+00:00",
+   "excerpt": "adidas brings back the Jeans model, a 1980s casual sneaker wrapped in...suede? That's right.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "20990e6a49"
+  },
+  {
+   "title": "adidas’ Luxe Military Sneaker Fell Flat (Complimentary)",
+   "url": "https://www.highsnobiety.com/p/adidas-bw-lo-pro-shoes/",
+   "date": "2026-12-12T22:22:12+00:00",
+   "excerpt": "The adidas BW Army went Lo Pro, becoming a luxe flat-soled sneaker for the latest release.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "fd555d0333"
+  },
+  {
+   "title": "Nike’s Most Underrated Dad Shoe Got a Mean Upgrade",
+   "url": "https://www.highsnobiety.com/p/nike-p-9000-sneakers/",
+   "date": "2026-12-12T22:17:30+00:00",
+   "excerpt": "Nike reveals the P-9000, a follow-up to the P-6000 dad sneaker with even more retro runner sauce.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "d945031220"
+  },
+  {
+   "title": "Nike’s Ruggedized Air Forces Have the Mind of a Winter Hiker",
+   "url": "https://www.highsnobiety.com/p/nike-air-force-1-carbon-green/",
+   "date": "2026-12-12T22:16:14+00:00",
+   "excerpt": "Nike's Air Force 1 Low \"Carbon Green\" is a rugged remix featuring ripstop uppers & hiker-coded details.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "56b9a1ec35"
+  },
+  {
+   "title": "Nike's Swaggy Dunk-Flavored Skate Shoe Knows Ball",
+   "url": "https://www.highsnobiety.com/p/nike-sb-code-58-black-deep-royal-blue/",
+   "date": "2026-12-12T22:05:39+00:00",
+   "excerpt": "Nike SB's Code 58 sneaker gets a new clean \"Black/Deep Royal Blue\" colorway, calling back to the model's basketball influences.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "ed8a7aed4c"
+  },
+  {
+   "title": "Inside OBB’s Star-Studded Holiday Party, Featuring a Surprise Set by Justin Bieber",
+   "url": "https://www.vogue.com/slideshow/obb-10th-anniversary-holiday-party-justin-bieber-performance",
+   "date": "2026-12-12T21:16:13+00:00",
+   "excerpt": "Michael and Lauren Ratner welcomed Hollywood’s finest—including Hailey Bieber, Kendall Jenner, and Tate McRae—to their Beverly Hills home turned winter wonderland with a Rhode storefront and acoustic performance by Justin Bieber.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "87fc23eaa1"
+  },
+  {
+   "title": "Blake Lively Matches Her Coat to Her Bag for a Suede-on-Suede Look",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74684621/blake-lively-winter-naked-dressing-suede-staples-new-york-city-street-style-photos/",
+   "date": "2026-12-12T20:34:49+00:00",
+   "excerpt": "She stepped out in NYC for a rare appearance",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "9b7bb0eff7"
+  },
+  {
+   "title": "Diana Eneje Asked Her Bridesmaids “Ị Ga-eso M?” and Made It a Celebration to Remember | See Photos",
+   "url": "https://www.bellanaija.com/2026/12/diana-eneje-i-ga-eso-m-bridesmaid-proposal-looks/",
+   "date": "2026-12-12T20:31:02+00:00",
+   "excerpt": "Diana Eneje hosts her Igbo bridesmaid proposal, “Ị Ga-eso M?”, wearing crimson lace and ichafu alongside Priscilla Ojo in purple and her colourful bridal squad. The post Diana Eneje Asked Her Bridesmaids “Ị Ga-eso M?” and Made It…",
+   "source": "BellaNaija",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2db8565110"
+  },
+  {
+   "title": "ModaPortugal Links holds 2026 gala, showcases collections by 18 young European designers - FashionNetwork",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmUyS05hOWZEcEJKTk9wY0M3YjBqTE5Qd0ZOSmxGN0d4UGF5U3U5OXZ4ZFJaOEtvT2FBQmdod1V4UjE2a09lTFhuTC1XQy1tVnByRmJNRFp6VDlpQnBBWGhEZC1XbmdFMEozSTNDRTRVdWxjLUFMVS10MTdvdUZEaDRXLXJtRkFqcGRYZFFDLVZDOG51dGNGZmRtdnMyemVIdEJZc1pLbENZNGd6Q0pTMXFYZk1hdFA5QkFWejc0WWdnZ0hCVkFBcHhmZ1hWMzN0?oc=5",
+   "date": "2026-12-12T19:42:48+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork - The World's Fashion Business News",
+   "tags": [
+    "Culture"
+   ],
+   "id": "33916bf73f"
+  },
+  {
+   "title": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
+   "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/",
+   "date": "2026-12-12T19:15:50+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "6f698fe99e"
+  },
+  {
+   "title": "The Biebers Match in Sporty Neon Statements for a Los Angeles Coffee Date",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74684485/justin-hailey-bieber-matching-sporty-90s-neon-looks-coffee-date-photos/",
+   "date": "2026-12-12T19:04:19+00:00",
+   "excerpt": "So ’90s",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "8b0a5709c6"
+  },
+  {
+   "title": "The Perfect Couple Season 2: Everything We Know",
+   "url": "https://www.elle.com/culture/movies-tv/a64177866/the-perfect-couple-season-2-news-date-cast/",
+   "date": "2026-12-12T18:43:00+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "aa539636af"
+  },
+  {
+   "title": "Ariana Grande Opens Up About Feeling ‘Broken’ During Her Eternal Sunshine Tour Rehearsals",
+   "url": "https://www.elle.com/culture/celebrities/a74684376/ariana-grande-documentary-comments-broken-during-tour-rehearsals/",
+   "date": "2026-12-12T18:39:20+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2d3105898a"
+  },
+  {
+   "title": "Zendaya and Timothée Chalamet’s Matching Dune Looks Prove Double the Leather, Double the Fun",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74684155/zendaya-timothee-chalamet-matching-black-leather-looks-photos/",
+   "date": "2026-12-12T17:32:06+00:00",
+   "excerpt": "Their BFF style strikes again",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "9ea6581e9c"
+  },
+  {
+   "title": "Zendaya and Timothée Chalamet Leave Arrakis and Enter The Matrix",
+   "url": "https://www.vogue.com/article/zendaya-and-timothee-chalamet-leave-arrakis-and-enter-the-matrix-2026-12-12",
+   "date": "2026-12-12T17:08:38+00:00",
+   "excerpt": "Is that Paul and Chani or Neo and Trinity? The “Dune: Part Three” costars appear to be method dressing for another sci-fi franchise.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f56ccd916e"
+  },
+  {
+   "title": "2026 Was the Year of the Personality Coat",
+   "url": "https://www.elle.com/fashion/trend-reports/a74651995/personality-coats-trend-2026/",
+   "date": "2026-12-12T17:00:00+00:00",
+   "excerpt": "Statement coats defined the year.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "c1f3d2343a"
+  },
+  {
+   "title": "See the Cast of The Murder of JonBenét Ramsey vs. the People They Play in Real Life",
+   "url": "https://www.elle.com/culture/movies-tv/a74681612/murder-jonbenet-ramsey-cast-vs-real-life/",
+   "date": "2026-12-12T16:09:54+00:00",
+   "excerpt": "",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "e66289c3f0"
+  },
+  {
+   "title": "Taylor Swift Continues Her Streak of Little Black Dresses With a Festive McQueen Mini",
+   "url": "https://www.harpersbazaar.com/celebrity/latest/a74683947/taylor-swift-little-black-dress-streak-mcqueen-minidress-holiday-party-photos/",
+   "date": "2026-12-12T15:45:30+00:00",
+   "excerpt": "That’s four this week",
+   "source": "Harper's Bazaar",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2814dbfaba"
+  },
+  {
+   "title": "AVIREX Made a Leather Jacket for Your Feet",
+   "url": "https://www.highsnobiety.com/p/avirex-adidas-bw-army/",
+   "date": "2026-12-12T15:29:00+00:00",
+   "excerpt": "Stepping outside its usual terrace-based remit, adidas teams up with legendary flight-jacket outfitter AVIREX for the AVIREX x adidas BW Army.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "c3960f5ccd"
+  },
+  {
+   "title": "The Place We Carry by Mehrdad Mosaferi",
+   "url": "https://www.vogue.com/article/the-place-we-carry-by-mehrdad-mosaferi",
+   "date": "2026-12-12T14:00:00+00:00",
+   "excerpt": "Iranian photographer Mehrdad Mosaferi turns his analogue camera toward his own family in Bandar Abbas, offering a personal and intimate perspective on life in a region often seen through the lens of conflict.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "5c8cdc2c2b"
+  },
+  {
+   "title": "Foot Lingerie Is the New Side Boob",
+   "url": "https://www.elle.com/fashion/trend-reports/a74643209/foot-lingerie-trend-2026/",
+   "date": "2026-12-12T14:00:00+00:00",
+   "excerpt": "Lingerie-inspired shoes are everywhere you look.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "efeff5b8d5"
+  },
+  {
+   "title": "How to Pull Off Sweatpant Jeans Like a Style Pro",
+   "url": "https://www.elle.com/fashion/shopping/a74534310/how-to-style-sweatpant-jeans-outfits/",
+   "date": "2026-12-12T14:00:00+00:00",
+   "excerpt": "Refined takes you’ll want to wear 24/7.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "676ff9f4f4"
+  },
+  {
+   "title": "The Top-Rated Clarifying Shampoos That Will Give Limp, Greasy Hair a Fresh Start",
+   "url": "https://www.elle.com/beauty/hair/a74603175/best-clarifying-shampoos/",
+   "date": "2026-12-12T14:00:00+00:00",
+   "excerpt": "So fresh and so clean.",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2df6c4b951"
+  },
+  {
+   "title": "Jordan Brings Back Its Most Iconic Space Jam Look",
+   "url": "https://www.highsnobiety.com/p/nike-air-jordan-11-retro-og-space-jam/",
+   "date": "2026-12-12T13:14:01+00:00",
+   "excerpt": "The Air Jordan 11 Retro OG Space Jam is back, bringing its iconic black and Varsity Royal colorway back into rotation.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "cfb22fa260"
+  },
+  {
+   "title": "ICYMI: 'Zombie Cells' Are Longevity Skin Care's Latest Frontier, Dr. Deepak Dugar On Cosmetic Treatments & Sam Fine's Approach to Celebrity Makeup",
+   "url": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-12",
+   "date": "2026-12-12T13:00:00+00:00",
+   "excerpt": "A must-read roundup of our most popular stories of the week.",
+   "source": "Fashionista",
+   "tags": [
+    "Culture"
+   ],
+   "id": "985c90daad"
+  },
+  {
+   "title": "Lagbaja, Osas Ighodaro, Ebuka Obi-Uchendu, and More Light Up The Glenlivet Experience in Lagos",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybjdLLXdRdU9UcEI4eE81V2RtUmdlYUN0eVQwSEpqSUpZbnpXMWMxeHNDcFlCXy1jMlZWTS1McFJjOFdDTE54QldiTkZpOHlCY0NhNHNmamZEb1BrR0M5Y1h6cjFwbEM4cjRRRg?oc=5",
+   "date": "2026-12-12T12:49:01+00:00",
+   "excerpt": "",
+   "source": "BellaNaija",
+   "tags": [
+    "Africa"
+   ],
+   "id": "1b96674dbb"
+  },
+  {
+   "title": "Skip Cherry or Burgundy, This Is the Perfect Holiday Red Nail Polish",
+   "url": "https://www.vogue.com/article/brickhouse-red-nails-trend",
+   "date": "2026-12-12T12:18:09+00:00",
+   "excerpt": "A vampy red is a Christmas go-to at the nail salon—consider the understated and chic shade in town for the holidays, which Selena Gomez has down. Enter: brick red nails.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "d1c3432b5c"
+  },
+  {
+   "title": "The Bride Wore The Row and Phoebe Philo for Her Intimate Roman Wedding in a 16th-Century Cloister",
+   "url": "https://www.vogue.com/slideshow/olivia-lugarini-and-alexander-shoukas-wedding",
+   "date": "2026-12-12T12:14:30+00:00",
+   "excerpt": "Olivia Lugarini and Alexander Shoukas chose Rome for their wedding weekend, which included a welcome lunch at an authentic trattoria and a ceremony within an old convent overlooking the Eternal City’s skyline.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4fa2039e92"
+  },
+  {
+   "title": "Meghan Markle Puts a Royal Spin on Pumpkin Spice Latte Dressing",
+   "url": "https://www.vogue.com/article/meghan-markle-puts-a-royal-spin-on-pumpkin-spice-latte-dressing-2026-12-12",
+   "date": "2026-12-12T12:00:00+00:00",
+   "excerpt": "For an Invictus Games event with Prince Harry in England, the Duchess of Sussex added a little cinnamon to her winter wardrobe.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "cc5acd8159"
+  },
+  {
+   "title": "Nobody Does High-Low Dressing Quite Like Crown Princess Victoria of Sweden",
+   "url": "https://www.vogue.com/article/high-low-dressing-crown-princess-victoria-of-sweden-2026-12-12",
+   "date": "2026-12-12T11:53:50+00:00",
+   "excerpt": "For the Nobel Prize ceremony in Stockholm, Swedish royal Princess Victoria paired recycled sequins from the high street with a tiara of Napoleonic provenance.",
+   "source": "Vogue",
+   "tags": [
+    "Sustainability"
+   ],
+   "id": "671efe9948"
+  },
+  {
+   "title": "A Chaotic Host’s Crash Course in Holiday Party Etiquette",
+   "url": "https://www.vogue.com/article/a-chaotic-hosts-crash-course-in-holiday-party-etiquette",
+   "date": "2026-12-12T11:31:40+00:00",
+   "excerpt": "“When Vogue asked me to weigh in on seasonal manners, I figured it was a prank,” writes Zoe Dubno. “So I outsourced the assignment to my grandmother and my chicest friends.”",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "fc7d816f92"
+  },
+  {
+   "title": "Beauty Marks: The Best Beauty Looks of the Week",
+   "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-12",
+   "date": "2026-12-12T11:22:26+00:00",
+   "excerpt": "From Florence Pugh’s crystal-studded eyes to star-dyed hair and the gilded manicures at Dior, this week’s beauty looks had us seeing stars.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "de6eae4a9d"
+  },
+  {
+   "title": "The Sanmari Collection might be the last collection I review in 2026",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHpjX3N5Skw0Q1VMZkZCd0ZhMFJqZzl5SDl1cFRrdlBXam1hbzdqd0FsRmVvVERzOHJERWNyZkVwT29Qb1hpbDJub3ZGQUZGMXNNeFhOMUZMRXppemxycUFDbS1tWnFZNzVtQTFpT01aMVFZbV9iSFQzXzNja0UweTZiMVJfLTZ1YlFrV0daYmFwX25XWVYtQTkwamZiNUpQdDdmdkJQM1BHOTJ6bnVQMDVBSHNRZw?oc=5",
+   "date": "2026-12-12T11:01:16+00:00",
+   "excerpt": "",
+   "source": "The Guardian Nigeria News",
+   "tags": [
+    "Designers"
+   ],
+   "id": "21cd3cdd4f"
+  },
+  {
+   "title": "It’s Sweater Weather! Get Cozy the Street Style Way",
+   "url": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
+   "date": "2026-12-12T11:00:00+00:00",
+   "excerpt": "See how street stylers make knits the foundation of a winter wardrobe.",
+   "source": "Vogue",
+   "tags": [
+    "Trends"
+   ],
+   "id": "fc984047f2"
+  },
+  {
+   "title": "The 16 Best Airbnbs in Miami, From South Beach to Coconut Grove",
+   "url": "https://www.vogue.com/article/best-airbnbs-in-miami",
+   "date": "2026-12-12T11:00:00+00:00",
+   "excerpt": "I need of a warm weather getaway? Here are the best Airbnbs in Miami to book, from luxe condos to expansive villas.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "9e2398da8a"
+  },
+  {
+   "title": "How Taylor Swift’s Boot Style Evolved From Western to Urban Glamour",
+   "url": "https://wwd.com/footwear-news/shoe-trends/taylor-swift-boot-style-cowboy-country-christian-louboutin-1239491705/",
+   "date": "2026-12-12T11:00:00+00:00",
+   "excerpt": "FN looks back at Taylor Swift's boot style evolution on and off the stage, ranging from cowboy boots to custom Louboutins, ahead of her Dec. 13 birthday.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "ae590da3eb"
+  },
+  {
+   "title": "Blake Lively Wears Every Shade of Chocolate in the Box",
+   "url": "https://www.vogue.com/article/blake-lively-wears-every-shade-of-chocolate-in-the-box-2026-12-12",
+   "date": "2026-12-12T10:41:22+00:00",
+   "excerpt": "Even in head-to-toe neutrals, Blake Lively is ever the maximalist, stepping out in stompy boots and all the textures for a New York winter’s day.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4aa3c0d3b1"
+  },
+  {
+   "title": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up",
+   "url": "https://www.highsnobiety.com/p/adidas-f50-sala/",
+   "date": "2026-12-12T08:09:00+00:00",
+   "excerpt": "Meet adidas' F50 Sala, an indoor soccer sneaker that brings a fresh dose of style to the court with its sleek leather upper and retro-inspired design.",
+   "source": "Highsnobiety",
+   "tags": [
+    "Culture"
+   ],
+   "id": "8aa999af3c"
+  },
+  {
+   "title": "Dior: Jonathan Anderson's show brought Irish fashion global attention",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wV2Zoa0FhaWF5NzdIMXVFZ1pCMzY3dXR6MW1mMXRUUURDN1RKaDB1VTBSTGFOU3JwbEhqX3FRdVlmZ2dKMkd4cDV6Xzl0Zm9NTzktY2lCNUNfRFk?oc=5",
+   "date": "2026-12-12T07:09:19+00:00",
+   "excerpt": "",
+   "source": "BBC",
+   "tags": [
+    "Designers"
+   ],
+   "id": "77c6976315"
+  },
+  {
+   "title": "Pisces Daily Horoscope",
+   "url": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+   "date": "2026-12-12T07:00:03+00:00",
+   "excerpt": "(February 19 - March 20)",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4e51e484b2"
+  },
+  {
+   "title": "Michelle Pfeiffer’s 2026 Style Has Included Romantic Dresses, Sharp Jackets, Classic Heels and More",
+   "url": "https://wwd.com/footwear-news/fashion-features/michelle-pfeiffer-fashion-shoe-style-2026-1239490236/",
+   "date": "2026-12-12T07:00:00+00:00",
+   "excerpt": "Pfeiffer is nominated for two Golden Globes for \"The Madison\" and \"Margo's Got Money Troubles.\"",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "7e09ba654f"
   },
   {
    "title": "Nigeria’s fashion boom and the struggle for local fabrics",
@@ -65,7 +549,7 @@
    "id": "c94a415805"
   },
   {
-   "title": "A night out at the premiere of Children of Blood and Bone",
+   "title": "A night out at the premiere of ‘Children of Blood and Bone’",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG9YblgxeUN5ZWFfS2U5eVFyV28weDB2Q3VTMVdSQl95UzFTMU5wWXg5NmxDRlJRRTN2RVZCaVFEU0pieXBXNTAxYzkwVzBJbWhJYk1NNlEtQTNfVWRMdlgxWUQxZENIQjhkWmw4aVNoY2laVmY0UnlCQ0FQTElZV0VhcGFSN1h5Y1RrVGdkU0NwQQ?oc=5",
    "date": "2026-12-12T05:01:57+00:00",
    "excerpt": "",
@@ -98,26 +582,37 @@
    "id": "3b1242c368"
   },
   {
-   "title": "Sixone Secures Funding to Scale Blended Textile Recycling",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeV9GQWc2a2dHR2ctbXg5SEtDRHNiajFEaDlpeU14em5FdkwyT3EySzFoVkl3NmIySzJPVWFtaUpiMk5YX3ZqVmxWWktYSGpxTHZwTnFDUHBETGJFbFhibXVIV1ZHX0JncmFlRHJIOWRqUFQzbjB5Z1BXMWM2Nmw2a1lobV8ya25Fdmg4dWtKSk1aZk1oWU9PNGpyaFNBbUU0VVJ2TVM2ZUJ0WERlVlNCS3VR?oc=5",
-   "date": "2026-12-12T02:05:16+00:00",
+   "title": "Aisling Camps Wins 2026 Empowered Vision Award, Receives $100,000 Financial Grant and Mentoring",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEl4cXhuT1h3ZXpPREUyMUFrZ05aMW9GdkZ1X21lMGl3N2JYZkxlYWYxdC1RQTNoMjloeG1sdkV6MTNWUEFmVExOMGFRdEc5RksxWXJrV0VpU1RYSDdSU05seFFpVk1NYjRjVi0ycV8ydjdPNUdGTFJleGdkbHA3MnAzbHJ6Zkd4UFhaOVVvNGlHM1ZZeGI5RHJpSHVqU3pCQVZjdlhXX0hDaDFzSFo1SHhKVzduSzhkY0VTR0VYT2VVcDFnc180dmpsMjRCS0Z6SGEyTmd1TQ?oc=5",
+   "date": "2026-12-12T02:31:24+00:00",
    "excerpt": "",
    "source": "WWD",
    "tags": [
-    "Sustainability"
+    "Culture"
    ],
-   "id": "c6b98c7a2b"
+   "id": "18d0b7aadd"
   },
   {
-   "title": "AFWN Holds 2026 Showcase, Unveils ‘Africa Now’ Theme",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXN4ZjRxc1JqblhHbU94YmxDWnV4U3FzODF1UlVIUndUbXBzZTBmU0tobjAwQlhRZU1FOUhKS1U2aFRtcXYtTF91S25FTHhpNnFDZUttN0c2NFEwZ3dQeGhxWXJYS3M0cTYzSk11dy1EZEY5aFZpT0FSZURjZ3dFVlQtSG53NXVFR2lGMmh1TlRscGc?oc=5",
-   "date": "2026-12-12T01:05:05+00:00",
+   "title": "Thom Browne and Teyana Taylor: Designer and Muse",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6b2E2YjZJTEEzQkJMNU4xOEljRFF5SmdjQmF1NW5yRWlGeDg3RGEwamw3YXdJSFViemtNUFRFMUt4Ri0tR0JldGFCUWZvLTkxZUpZNjhFby1kcW1DdDJmaTBOY3IxVExJeWhnNGRsczdDaExrbWdXNFh3?oc=5",
+   "date": "2026-12-12T02:23:37+00:00",
    "excerpt": "",
-   "source": "THISDAYLIVE",
+   "source": "WWD",
    "tags": [
-    "Africa"
+    "Designers"
    ],
-   "id": "20c063d489"
+   "id": "d8a6d6b6b7"
+  },
+  {
+   "title": "Istituto Marangoni Milano Hosts 2026 Best Designers Fashion Show",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmJOSDEtSGZsRTBra2plTzRad3JBRm1heTU2SHBjVFZRd0dpWE5maDI2Tk54X3kxYktRT0xDU3J0ZnFwZjA2TGxjTUVRbENqWGlHNmpYUjNDR0ZnVFZubWhWQTM1Wk8zeXRuY0JlYXN6T3ZQUWpEaXhneGVSMGstaUZHcHFEQXYtY2RteVJnQjRQR3FWUjlFeE1WcHZfN29XNjI1M0pn?oc=5",
+   "date": "2026-12-12T02:11:30+00:00",
+   "excerpt": "",
+   "source": "WWD",
+   "tags": [
+    "Designers"
+   ],
+   "id": "54374a2683"
   },
   {
    "title": "adidas' New Flashy Samba Is Kicking Up a Little Skatepark Dust",
@@ -129,6 +624,28 @@
     "Culture"
    ],
    "id": "77d4fbd6c4"
+  },
+  {
+   "title": "UBA Locale Targets 100,000 Visitors as Lagos Prepares for Detty December",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2hJRU1aQ3ZobGNvWWlSYU94ZExQUUI5NGdmN2JHSDRGR2FjdUI2UGNRUzhrRFZGekJKRElMaXJrNTlXTE5rZklZaVVWdjZpaU5HcEJaX09iWS1RYjdobl84U2ZQZkQzOGF6eXBQUG5Rd0k5dFUxbHdBMXlUUHZBYndTSmRlcnc0MHIxM2RTcndLWUxXcU5OTzN3dEExakpKd3psUXYxc2pDMjdiM0Q4Qw?oc=5",
+   "date": "2026-12-12T01:04:37+00:00",
+   "excerpt": "",
+   "source": "THISDAYLIVE",
+   "tags": [
+    "Africa"
+   ],
+   "id": "659bf2069c"
+  },
+  {
+   "title": "AFWN Holds 2026 Showcase, Unveils ‘Africa Now’ Theme",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXN4ZjRxc1JqblhHbU94YmxDWnV4U3FzODF1UlVIUndUbXBzZTBmU0tobjAwQlhRZU1FOUhKS1U2aFRtcXYtTF91S25FTHhpNnFDZUttN0c2NFEwZ3dQeGhxWXJYS3M0cTYzSk11dy1EZEY5aFZpT0FSZURjZ3dFVlQtSG53NXVFR2lGMmh1TlRscGc?oc=5",
+   "date": "2026-12-12T00:35:41+00:00",
+   "excerpt": "",
+   "source": "THISDAYLIVE",
+   "tags": [
+    "Africa"
+   ],
+   "id": "20c063d489"
   },
   {
    "title": "8 Best Brightening Serums of 2026 to Deliver Radiant Skin",
@@ -151,546 +668,29 @@
     "Culture"
    ],
    "id": "11fab55068"
-  },
-  {
-   "title": "The Ultimate Guide to Elevated, Thoughtful Gifts for Women in Their 40s",
-   "url": "https://www.elle.com/fashion/shopping/a74665319/best-gifts-women-40s/",
-   "date": "2026-12-11T22:49:38+00:00",
-   "excerpt": "She deserves to be treated to something as fabulous as she is.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8a005f7e14"
-  },
-  {
-   "title": "Statement Earrings, Little Silk Pouches and Shimmer! What Vogue Editors Are Wearing to Their Holiday Parties",
-   "url": "https://www.vogue.com/article/vogue-editors-holiday-party-dressing",
-   "date": "2026-12-11T22:42:47+00:00",
-   "excerpt": "What do Vogue editors wear to a holiday party? 16 editors share their go-to outfits for the festive season.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "01bf7d937f"
-  },
-  {
-   "title": "News Flash: Sweatshirts Are Out, Fleeces Are In",
-   "url": "https://www.elle.com/fashion/shopping/a70966616/fleece-jacket-trend/",
-   "date": "2026-12-11T22:42:23+00:00",
-   "excerpt": "Cozy girls, I’m talking to you.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "048cecd134"
-  },
-  {
-   "title": "Brooks Nader Gets Sharp in Versace Slice Pumps for ‘Baywatch’ Premiere",
-   "url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-versace-pumps-baywatch-premiere-1239491706/",
-   "date": "2026-12-11T22:36:16+00:00",
-   "excerpt": "The model and actress' shoes stood out against a black dress at the Los Angeles event.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "e1fbf923fb"
-  },
-  {
-   "title": "We Shopped the Barneys New York Costco Partnership",
-   "url": "https://www.vogue.com/article/barneys-new-york-costco",
-   "date": "2026-12-11T22:28:02+00:00",
-   "excerpt": "When rumors of a Barney New York rack at Costco began been circulating, we decided to check it out for ourselves.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "2310c94456"
-  },
-  {
-   "title": "The 41 Best Beauty Gifts to Surprise and Delight",
-   "url": "https://www.harpersbazaar.com/beauty/makeup/a74480276/best-beauty-gifts-2026/",
-   "date": "2026-12-11T22:28:00+00:00",
-   "excerpt": "Including must-have fragrances, top skincare sets, and high-powered hair tools they’re sure to love",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "e8b10acde2"
-  },
-  {
-   "title": "24 Best Bluemercury Gifts for Any Beauty Lover on Your List",
-   "url": "https://www.vogue.com/article/best-bluemercury-gifts-2026",
-   "date": "2026-12-11T22:27:19+00:00",
-   "excerpt": "Shop luxury skin-care sets, fragrances, and expert-backed beauty tools by Dyson, Hourglass, Oribe, and more of the best Bluemercury gifts this season.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "374eb85a83"
-  },
-  {
-   "title": "Is La Bola Negra Based on a True Story?",
-   "url": "https://www.elle.com/culture/movies-tv/a74663361/la-bola-negra-true-story-explained/",
-   "date": "2026-12-11T22:20:46+00:00",
-   "excerpt": "What’s real and what’s fictional in the Javier Ambrossi and Javier Calvo’s Netflix epic.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "d324b1714b"
-  },
-  {
-   "title": "The Only Holiday Gifts You Really Need to Buy, According to Esquire’s Creative Director",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkpZV0p1YnBHcGdZM01oeXkyMHZzSXYtOGJWLU05RjNvTTd2ZTVuMm5OT05xcVZyc2hMRHNKeGptNnFFNzR2dUhZZm9mSkhxNTdJNWpmOWl5RXo1S1JROTlwRUJQWXdRMUVYbUZfMHFQOUQ4SlhrRFNPR0pyTDMwcW9qczNHQ2pBTmF6akxIVTRudlU?oc=5",
-   "date": "2026-12-11T22:11:05+00:00",
-   "excerpt": "",
-   "source": "Esquire",
-   "tags": [
-    "Designers"
-   ],
-   "id": "f4f0abd97f"
-  },
-  {
-   "title": "The Best of Lancôme, From Cult Classics to Modern Marvels",
-   "url": "https://www.vogue.com/article/best-lancome-products",
-   "date": "2026-12-11T22:10:44+00:00",
-   "excerpt": "Discover the 12 best Lancôme products, from iconic Juicy Tubes and Teint Idole foundation, to beloved fragrances and innovative skin care.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "77b40886e3"
-  },
-  {
-   "title": "Behind the Blinds",
-   "url": "https://www.elle.com/promotions-all-access/a74603532/behind-the-blinds/",
-   "date": "2026-12-11T22:08:00+00:00",
-   "excerpt": "Miu Miu’s new optical frames draw attention to the eyes and add personality to every look",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "5530bccbd1"
-  },
-  {
-   "title": "Jonathan Anderson Channels Dior’s Hollywood Heritage for Cruise 2027",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHBTd2FQcmRELWZxY0hhVXJ1QXBkVnoxWHhEdlVWQnpEYi1xYms3bE9WMUd1cTNjMkl1NG1wZVY5b2tGUVFScmRwNFUtR3JPQzNDck1DRXFzaFNzdjlsbXlFNldjX3BGY2szOHZncUdOenAyNXAzY2FfdVQ3WGQ2NXA1T1pBRFNzck10YQ?oc=5",
-   "date": "2026-12-11T22:04:42+00:00",
-   "excerpt": "",
-   "source": "Elle Canada",
-   "tags": [
-    "Culture"
-   ],
-   "id": "f6b9a3582a"
-  },
-  {
-   "title": "Parfums de Marly Unveils Hot-Air Balloon Installation",
-   "url": "https://wwd.com/fashion-news/fashion-scoops/parfums-de-marly-unveils-hot-air-balloon-installation-paris-1239492425/",
-   "date": "2026-12-11T22:02:06+00:00",
-   "excerpt": "The ornate balloon towers above the central basin in Paris’ Palais-Royal garden through Jan. 3.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9f0d9f5c00"
-  },
-  {
-   "title": "Aisling Camps Reflects on Winning the 2026 Empowered Vision Award and the Impact of Support for Black Designers",
-   "url": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-winning-the-2026-empowered-vision-award-impact-of-support-black-designers-1239492017/",
-   "date": "2026-12-11T21:56:38+00:00",
-   "excerpt": "She will receive $100,000 and yearlong mentorship to grow her business, joining previous winners Rachel Scott and Daveed Baptiste.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9ccc90f946"
-  },
-  {
-   "title": "Your Holiday Outfits, Sorted: What To Wear for Christmas, New Year’s Eve, and Everything in Between",
-   "url": "https://wwd.com/shop/shop-fashion/best-new-years-eve-christmas-outfit-ideas-shop-online-1239492013/",
-   "date": "2026-12-11T21:55:54+00:00",
-   "excerpt": "A toast to impeccable party dressing, from the first festive invitation to the final Champagne pour of 2026.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "cafedd462b"
-  },
-  {
-   "title": "“Snowberry Pink” Nails Are the Unexpected Way to Embrace Bright Colors This Winter",
-   "url": "https://www.harpersbazaar.com/beauty/nails/a74681020/gillian-anderson-snowberry-pink-manicure/",
-   "date": "2026-12-11T21:52:23+00:00",
-   "excerpt": "The fresh, uplifting hue is destined for the holiday season",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8bfc559809"
-  },
-  {
-   "title": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1RwLXpadnQzSEhqakVSTU9Kdm1ITTdIZVIwWnF6c1A4cmVMYmdqQnJBMmpuRUpuNy1UdTVVRWJWREo5ZndBeDk3VnZ2Uk8tYjZ2VEM3a3BHTkNia1VlQ2pNX2wwVWVWTUZ2YTRqcTNvTklSak1Cc0UzSzhlQjd1RnZXX19tZXFGY1FzemNXMEZ5OWxvNDlWN1dkY2pKNmt6MHYwSlNWVDFNR3RpaENyZm1mZ0ZnZ1IwX280ejdFLUZQOGF0?oc=5",
-   "date": "2026-12-11T21:51:52+00:00",
-   "excerpt": "",
-   "source": "Hypebeast",
-   "tags": [
-    "Culture"
-   ],
-   "id": "4af41072cc"
-  },
-  {
-   "title": "Journeys Parent Genesco Gives Nearly 300 Nashville Elementary School Students New Shoes at Annual Event",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-cold-feet-warm-shoes-charity-event-2026-details-1239492789/",
-   "date": "2026-12-11T21:51:33+00:00",
-   "excerpt": "Each student received a fresh pair of Adidas or New Balance shoes, socks and a backpack.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "544c9f93b8"
-  },
-  {
-   "title": "Raye, Mariska Hargitay and More Lead the Style Showcase at the NBC100 Celebration",
-   "url": "https://wwd.com/pop-culture/celebrity-news/raye-mariska-hargitay-nbc100-celebration-celebrity-style-1239492675/",
-   "date": "2026-12-11T21:45:47+00:00",
-   "excerpt": "Queen Latifah, Kate Hudson and more hit the arrival carpet on Thursday night in Los Angeles.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "bf7fdd604d"
-  },
-  {
-   "title": "This Rivian Gift Guide Outfits All of Life’s Side Quests",
-   "url": "https://www.highsnobiety.com/p/rivian-gift-guide/",
-   "date": "2026-12-11T21:28:45+00:00",
-   "excerpt": "Ahead of the 2026 holiday season, Rivian is rolling out a slate of products ideal for anyone in your life who’s perpetually planning a much-needed getaway.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "c7bbadf536"
-  },
-  {
-   "title": "Can Birkenstock Get Back on Track? Analysts Weigh In",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-wall-street-analyst-reactions-innovation-risks-1239492032/",
-   "date": "2026-12-11T21:26:17+00:00",
-   "excerpt": "Wall Street is mixed about Birkenstock, agreeing that product innovation will be key but disagreeing on execution risks.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "43ab5176b4"
-  },
-  {
-   "title": "Gifts Under $100 That Look More Expensive Than They Are",
-   "url": "https://www.harpersbazaar.com/fashion/trends/g4452/gifts-under-100/",
-   "date": "2026-12-11T21:15:44+00:00",
-   "excerpt": "From cashmere beanies to luxurious hand creams, these gifts will surprise and delight",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "edb50db4b0"
-  },
-  {
-   "title": "LA-Long Beach Port Watchmen Ratify Four-Year Deal",
-   "url": "https://wwd.com/sourcing-journal/logistics/los-angeles-la-long-beach-port-watchmen-ratify-four-year-contract-pma-ilwu-1239492658/",
-   "date": "2026-12-11T21:14:16+00:00",
-   "excerpt": "The agreement brings labor peace to six terminals handling more than half of the San Pedro Bay ports' cargo, though full terms have not been released.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "9a13aa910b"
-  },
-  {
-   "title": "Why You Might Want to Think Twice About Under-Eye Filler",
-   "url": "https://www.harpersbazaar.com/beauty/skin-care/a74632073/under-eye-filler-risk-explained/",
-   "date": "2026-12-11T21:13:52+00:00",
-   "excerpt": "The popular injectable treatment has long been the solution for hollowness, but it comes at a cost. Experts break down alternative tired-eye fixes.",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8c219e6031"
-  },
-  {
-   "title": "Stuart Weitzman Teams Up With Sabrina Carpenter’s Stylist Jared Ellner on Shoe Collection",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-jared-ellner-shoe-collection-details-1239492698/",
-   "date": "2026-12-11T21:08:21+00:00",
-   "excerpt": "Ellner has also worked with Emma Chamberlain, Maddie Ziegler, Phoebe Bridgers, Molly Gordon and more.",
-   "source": "WWD",
-   "tags": [
-    "Designers"
-   ],
-   "id": "21500b94ef"
-  },
-  {
-   "title": "After Deadly Blasts in Bangladesh, German Retailer Under Pressure to Sign Safety Accord",
-   "url": "https://wwd.com/sourcing-journal/sustainability/gas-cylinder-explosions-bangladesh-worker-death-new-yorker-1239492149/",
-   "date": "2026-12-11T21:06:25+00:00",
-   "excerpt": "Labor groups say New Yorker has a \"deadly track record\" with suppliers hit by explosions that killed 10 people in under three months.",
-   "source": "WWD",
-   "tags": [
-    "Business"
-   ],
-   "id": "6743b0b8b7"
-  },
-  {
-   "title": "The Void Left by Virgil Abloh",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80Nm9TdzBYNjVYOTk2dnZRdFg4MnRJdFNaUlFUeHZnQlA2RFNaMmNRd0x0Y3IweWx2alQwOG5kNEI4ck1YYzY4b3RBTlMydWFZNktsWkJJTmpWMTBtSFZOZ3dpY2x1R1ZtNThfNDdBaEM4aUhrRklKSGNKRQ?oc=5",
-   "date": "2026-12-11T20:50:16+00:00",
-   "excerpt": "",
-   "source": "The New York Times",
-   "tags": [
-    "Culture"
-   ],
-   "id": "dbe2d1103d"
-  },
-  {
-   "title": "Pippa Middleton Makes a Rare Appearance With Her Husband and Son",
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a74680032/pippa-middleton-husband-son-arthur-appearance-together-at-christmas-carol-service-2026-photos/",
-   "date": "2026-12-11T20:50:03+00:00",
-   "excerpt": "",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "a82768138c"
-  },
-  {
-   "title": "Everything We’re Eyeing From Nordstrom’s Winter Sale",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74667086/nordstrom-winter-sale-december-2026/",
-   "date": "2026-12-11T20:32:37+00:00",
-   "excerpt": "From wardrobe upgrades to holiday gifts",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "937a4cfc1b"
-  },
-  {
-   "title": "The 47 Best Wellness Gifts for Everyone in Your Life",
-   "url": "https://www.harpersbazaar.com/beauty/health/g45271308/best-wellness-gifts/",
-   "date": "2026-12-11T20:20:00+00:00",
-   "excerpt": "Featuring soothing picks from brands like Therabody and Alo Yoga",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "3a4eb9ffd5"
-  },
-  {
-   "title": "Nancy Meyers’s Final Film Is a Rom-Com About Making a Movie—Here’s What We Know",
-   "url": "https://www.elle.com/culture/movies-tv/a74678490/nancy-meyers-final-movie-news-cast-plot-details/",
-   "date": "2026-12-11T20:19:55+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "77cd0383aa"
-  },
-  {
-   "title": "Amal Clooney Revisits Her Vatican Style 10 Years Later in Custom Gucci by Demna",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdGtwZlZyY3FsOG1tbVRSQlpLdmR4Y19IMmhlQkVVbF9fMUdMZzl4d3ZlVDVZcy1neDJaM2VtTTJuaXQwR1p2Q0dyNi1nY0NvMWxXVVhTOTVRU3lnOC0xNkdLNkZkWS16bktLREFNbjJPRmNWNklCaEN3cTJCOHN4ZjIwbXdsN25acWhwZVNMTkViNWJmb0tDQThkMWw?oc=5",
-   "date": "2026-12-11T20:17:08+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "f732d1b418"
-  },
-  {
-   "title": "Amal Clooney Is So Posh in a Pillbox Hat and Gucci Skirt Suit for a Meeting With the Pope",
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a74679832/amal-george-clooney-pope-meeting-rome-gucci-skirt-suit-pillbox-hat-photos/",
-   "date": "2026-12-11T20:16:52+00:00",
-   "excerpt": "She coordinated looks with husband George for the special occasion",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "64f2f8b35e"
-  },
-  {
-   "title": "Taylor Swift’s Bejeweled Alexander McQueen Minidress Puts a Glitzy Spin on the Holiday LBD",
-   "url": "https://www.elle.com/culture/celebrities/a74679400/taylor-swift-alexander-mcqueen-dress-chiefs-wags-christmas-party/",
-   "date": "2026-12-11T20:15:44+00:00",
-   "excerpt": "It also marks the singer’s fourth black look this week.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "efcfccb40b"
-  },
-  {
-   "title": "ELLE Escapes: San Francisco",
-   "url": "https://www.elle.com/culture/travel-food/a40232559/elle-escapes-san-francisco/",
-   "date": "2026-12-11T19:51:48+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "a5afbc35c6"
-  },
-  {
-   "title": "Safe Word: The Best Jewelry Launches of December 2026",
-   "url": "https://www.elle.com/fashion/jewelry/a74568630/best-jewelry-launches-december-2026/",
-   "date": "2026-12-11T19:42:00+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8abbcc4990"
-  },
-  {
-   "title": "How to Sneak Uggs Into a Great Outfit",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74641032/ugg-boots-outfit-ideas/",
-   "date": "2026-12-11T19:40:07+00:00",
-   "excerpt": "Take a page out of Zoë Kravitz and Gigi Hadid’s style playbook",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "b147e67929"
-  },
-  {
-   "title": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town?",
-   "url": "https://www.highsnobiety.com/p/whats-nike-acg-doing-at-an-italian-hockey-game/",
-   "date": "2026-12-11T19:29:23+00:00",
-   "excerpt": "A weekend in Cortina d'Ampezzo with the new Lava Flow Ultralight puffer.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "50f88e0b61"
-  },
-  {
-   "title": "How Princess Charlotte’s ‘Together at Christmas’ Outfit Nodded to One of Her Favorite Hobbies",
-   "url": "https://www.elle.com/culture/celebrities/a74678714/princess-charlotte-together-at-christmas-outfit-brooch-meaning/",
-   "date": "2026-12-11T19:18:19+00:00",
-   "excerpt": "The 11-year-old complemented her mother’s plaid look with a burgundy coat.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "8b00edc666"
-  },
-  {
-   "title": "Textile Mills May Already Have the Tools to Track Microfiber Pollution",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzlfRUNmNXhhbW9GWXhTWUVjSTY1WTlvdzVwbG5ua2NzaXhnTURMRmFGR2R2SUhVNU9QWU5QR2dnVjJqMHJsMVJsc2pmMHM4MzNrQlQzeGkzY2dwTE9rVzVQcnIyel9QeGFJYVYzQ0pGTUQ1djJrTTgyQnF6MlItYlZmcWYxR0hKTzJjQnFoZHJudVJsWk5QM3lqOHJ0QjFrZGc5SDViNUluMkk?oc=5",
-   "date": "2026-12-11T19:04:41+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "4616b38ec7"
-  },
-  {
-   "title": "Inside British Tennis Star Cameron Norrie and Louise Jacobi’s Christmastime Wedding at Kensington Palace",
-   "url": "https://www.vogue.com/slideshow/cameron-norrie-and-louise-jacobi-wedding",
-   "date": "2026-12-11T19:04:27+00:00",
-   "excerpt": "Seven years after a chance encounter in a New York nightclub, Cameron Norrie and Louise Jacobi celebrated their love with a sunset ceremony at Kensington Palace and a rose-strewn reception at Claridge’s.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "84f9422e3f"
-  },
-  {
-   "title": "All the Celebrities at NBC’s 100th Anniversary Celebration",
-   "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74677793/all-the-celebrities-nbc-100-anniversary-the-live-celebration-red-carpet-photos/",
-   "date": "2026-12-11T19:02:40+00:00",
-   "excerpt": "From Queen Latifah to Kate Hudson, Raye, and Simone Biles",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "2c55324f14"
-  },
-  {
-   "title": "Have We Reached Peak Method Dressing?",
-   "url": "https://www.elle.com/fashion/celebrity-style/a74639429/method-dressing-trend-2026/",
-   "date": "2026-12-11T19:00:00+00:00",
-   "excerpt": "Method dressing still has the red carpet in a chokehold.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "869a3c46d4"
-  },
-  {
-   "title": "Charlotte Lawrence Prank Calls Vince Vaughn, Elton John, Finneas, and Rachel Sennott",
-   "url": "https://www.elle.com/culture/celebrities/a74658047/charlotte-lawrence-phoning-it-in-video/",
-   "date": "2026-12-11T19:00:00+00:00",
-   "excerpt": "",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "1bbff66ea3"
-  },
-  {
-   "title": "Kate Middleton and Princess Charlotte Coordinate in Festive Coats With a Nod to Princess Diana",
-   "url": "https://www.vogue.com/article/kate-middleton-princess-charlotte-christmas-coats-12-11-2026",
-   "date": "2026-12-11T18:53:53+00:00",
-   "excerpt": "At her annual Westminster Abbey carol service, the Princess of Wales wore a bespoke Emilia Wickstead tartan coat dress that recalled a late-’80s Princess Diana favorite.",
-   "source": "Vogue",
-   "tags": [
-    "Culture"
-   ],
-   "id": "de3a28fe11"
-  },
-  {
-   "title": "“It Was Never Our Idea. It Was Virgil’s:” How an Unrealized Collab Came to Life",
-   "url": "https://www.highsnobiety.com/p/virgil-mcintosh-mt5-turntable-jim-mollica-the-codes/",
-   "date": "2026-12-11T18:50:22+00:00",
-   "excerpt": "McIntosh President Jim Mollica on transforming a letter from Virgil into a turntable.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "3b88a0cb20"
-  },
-  {
-   "title": "Shay Mitchell Dips Into Baywatch History for Her Premiere Look",
-   "url": "https://www.elle.com/fashion/celebrity-style/a74678368/shay-mitchell-getting-ready-diary-baywatch-premiere-carmen-electra-vintage-cavalli-dress-2026/",
-   "date": "2026-12-11T18:45:12+00:00",
-   "excerpt": "Her archival Cavalli dress has a famous former wearer.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "d06269ed95"
   }
  ],
  "fabric": {
-  "title": "Organza",
-  "text": "Organza is a thin, plain weave, sheer fabric traditionally made from silk. Many modern organzas are woven with synthetic filament fibers such as polyester or nylon. Silk organza is woven by a number of mills along the Yangtze River and in the province of Zhejiang in China. A coarser silk organza is woven in the Bangalore area of India.",
-  "url": "https://en.wikipedia.org/wiki/Organza",
+  "title": "Shibori",
+  "text": "Shibori (しぼり/絞り, from the verb root shiboru – \"to wring, squeeze or press\") is a Japanese manual tie-dyeing technique, which produces a number of different patterns on fabric.",
+  "url": "https://en.wikipedia.org/wiki/Shibori",
   "textLicense": "Text from Wikipedia, CC BY-SA 4.0",
   "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Organza_skirt_2.jpg/1280px-Organza_skirt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Organza_skirt_2.jpg",
-   "author": "Own work / rmkoske",
-   "license": "CC BY-SA 3.0"
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Arimatsu_Shibori%E6%89%8B%E8%9C%98%E8%9B%9B%E7%B5%9E.jpg/1280px-Arimatsu_Shibori%E6%89%8B%E8%9C%98%E8%9B%9B%E7%B5%9E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Arimatsu_Shibori%E6%89%8B%E8%9C%98%E8%9B%9B%E7%B5%9E.jpg",
+   "author": "漱石の猫",
+   "license": "CC BY-SA 4.0"
   }
  },
  "term": {
-  "title": "Ready-to-wear",
-  "text": "Ready-to-wear (RTW) – also called prêt-à-porter, or off-the-rack or off-the-peg in casual use – is the term for garments sold in finished condition in standardized sizes, as distinct from made-to-measure or bespoke clothing tailored to a particular person's frame. In other words, it is a piece of clothing that was mass produced in different sizes and sold that way instead of it being designed and sewn for one person. The term off-the-peg is sometimes used for items other than clothing, such as handbags. It is the opposite of haute couture.",
-  "url": "https://en.wikipedia.org/wiki/Ready-to-wear",
+  "title": "Cruise collection",
+  "text": "A cruise collection or resort collection or resort wear sometimes also holiday or travel collection (collection croisière in French), is an inter-season or pre-season line of ready-to-wear clothing produced by a fashion house or fashion brand in addition to the recurrent biannual seasonal collections — spring/summer and autumn (or fall)/winter — heralded at the fashion shows in New York, London, Paris, and Milan. Originally meant for wealthy customers or \"more seasoned jet-setters going on cruises (e.g. North Americans) or vacationing in the warm Mediterranean area (e.g. Europeans) during the winter months, cruise collections offer light spring or summer clothing when the weather at the points of sale actually calls for winter apparel.",
+  "url": "https://en.wikipedia.org/wiki/Cruise_collection",
   "textLicense": "Text from Wikipedia, CC BY-SA 4.0",
   "image": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/ClothingReadyWear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:ClothingReadyWear.jpg",
-   "author": "Clean Wal-Mart from United States",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Male_model_wearing_resort_wear.jpg/1280px-Male_model_wearing_resort_wear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Male_model_wearing_resort_wear.jpg",
+   "author": "Frank Kovalchek",
    "license": "CC BY 2.0"
   }
  },
@@ -996,15 +996,26 @@
     "added": "2026-12-08"
    },
    {
+    "s": "2027-02-06",
+    "e": "2027-02-06",
+    "n": "The Fashion Innovation Summit (inaugural)",
+    "t": "Conference",
+    "w": "Convene 30 Hudson Yards, New York",
+    "r": "Americas",
+    "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+    "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+    "note": "New summit by FASHION by Informa with Fashionology.",
+    "added": "2026-12-13"
+   },
+   {
     "s": "2027-02-07",
     "e": "2027-02-09",
     "n": "Coterie New York, February 2027",
     "t": "Trade fair",
     "w": "Javits Center, New York",
     "r": "Americas",
-    "src": "FashionUnited (only one source so far)",
-    "u": "https://fashionunited.com/news/fairs/trade-show-calendar-fw27-fashion-trade-fairs-for-fall-winter-2027-collections/2026110675610",
-    "prov": true,
+    "src": "FASHION by Informa (organiser), press release 9 Dec 2026; FashionUnited",
+    "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
     "added": "2026-12-08"
    },
    {
@@ -1041,6 +1052,18 @@
     "src": "Provisional; not yet confirmed by the British Fashion Council",
     "u": "https://www.britishfashioncouncil.co.uk/GLOBAL-PLATFORMS/London-Fashion-Week",
     "added": "2026-11-17"
+   },
+   {
+    "s": "2027-02-18",
+    "e": "2027-02-18",
+    "n": "MAGIC x Entreprenista Experience (inaugural)",
+    "t": "Conference",
+    "w": "Las Vegas Convention Center, Las Vegas",
+    "r": "Americas",
+    "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+    "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+    "note": "New summit with Entreprenista, held during MAGIC Las Vegas.",
+    "added": "2026-12-13"
    },
    {
     "s": "2027-02-23",
@@ -1196,6 +1219,18 @@
     "added": "2026-11-23"
    },
    {
+    "s": "2027-05-11",
+    "e": "2027-05-12",
+    "n": "MAGIC Nashville, May 2027",
+    "t": "Trade fair",
+    "w": "Music City Center, Nashville",
+    "r": "Americas",
+    "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+    "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+    "note": "Women's modern sportswear, young contemporary and trend.",
+    "added": "2026-12-13"
+   },
+   {
     "s": "2027-05-14",
     "e": "2027-05-14",
     "n": "AFC Australian Fashion Conference (inaugural)",
@@ -1300,6 +1335,30 @@
     "src": "Milano Unica (organiser)",
     "u": "https://www.milanounica.it/en/2027-and-2028-dates-confirmed",
     "added": "2026-12-01"
+   },
+   {
+    "s": "2027-08-16",
+    "e": "2027-08-18",
+    "n": "MAGIC Las Vegas, August 2027",
+    "t": "Trade fair",
+    "w": "Las Vegas Convention Center, Las Vegas",
+    "r": "Americas",
+    "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+    "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+    "note": "Las Vegas Marketplace: MAGIC, PROJECT, SOURCING and OFFPRICE.",
+    "added": "2026-12-13"
+   },
+   {
+    "s": "2027-09-12",
+    "e": "2027-09-14",
+    "n": "Coterie & MAGIC New York, September 2027",
+    "t": "Trade fair",
+    "w": "Javits Center, New York",
+    "r": "Americas",
+    "src": "FASHION by Informa (organiser), press release 9 Dec 2026",
+    "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
+    "note": "New York Marketplace: COTERIE, MAGIC and SOURCING.",
+    "added": "2026-12-13"
    },
    {
     "s": "2027-09-27",
@@ -1453,7 +1512,7 @@
     "added": "2026-11-17"
    }
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "log": {
   "ok": [
@@ -1481,13 +1540,12 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 1493",
-   "pinterest:infashion/haute-couture",
-   "pinterest:nosouvenirs/fashion-haute-couture-runway",
-   "pinterest:maryofthesoul/haute-couture-runway",
-   "pinterest:beareyes574/a-haute-couture-runway",
-   "wikipedia:Organza",
-   "wikipedia:Ready-to-wear"
+   "met: scanned 80, pool 1555",
+   "pinterest:fabricistaa/90s-runway-archive",
+   "pinterest:archivesolaire/runway-archives-90s-00s",
+   "pinterest:ash_curates/runway-archival",
+   "wikipedia:Shibori",
+   "wikipedia:Cruise collection"
   ],
   "failed": [
    "feed:The Business of Fashion: HTTPError HTTP Error 403: Forbidden"
