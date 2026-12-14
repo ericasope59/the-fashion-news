@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "types": [
     "Fashion week",
     "Runway show",
@@ -618,10 +618,9 @@
       "t": "Conference",
       "w": "Sydney (venue not yet announced)",
       "r": "Asia",
-      "src": "FashionUnited (only one source so far)",
+      "src": "FashionUnited; RUSSH",
       "u": "https://fashionunited.com/news/fashion/australian-fashion-week-expands-for-2027-with-inaugural-industry-conference/2026120776178",
       "note": "Held during Australian Fashion Week. Listed under Asia (Asia-Pacific).",
-      "prov": true,
       "added": "2026-12-10"
     },
     {
@@ -823,6 +822,30 @@
       "u": "https://www.financialcontent.com/article/gnwcq-2026-12-9-fashion-by-informa-unveils-2027-calendar-including-two-brand-new-summits-built-to-power-the-industrys-next-chapter",
       "note": "New York Marketplace: COTERIE, MAGIC and SOURCING.",
       "added": "2026-12-13"
+    },
+    {
+      "s": "2027-02-03",
+      "e": "2027-02-03",
+      "n": "Vogue Forces of Fashion 2027",
+      "t": "Conference",
+      "w": "Sydney Opera House, Sydney",
+      "r": "Asia",
+      "src": "Mediaweek; B&T",
+      "u": "https://www.bandt.com.au/vogue-australia-adds-baz-luhrmann-naomi-watts-suki-waterhouse-more-to-forces-of-fashion-line-up/",
+      "note": "Half-day summit by Vogue Australia, presented with the Sydney Opera House; followed by the Vogue Summer Ball. Listed under Asia (Asia-Pacific).",
+      "added": "2026-12-14"
+    },
+    {
+      "s": "2027-02-19",
+      "e": "2027-03-06",
+      "n": "PayPal Australian Fashion Festival 2027",
+      "t": "Fashion week",
+      "w": "Royal Exhibition Building and venues across Melbourne",
+      "r": "Asia",
+      "src": "Marie Claire Australia; Fashion Journal; Broadsheet",
+      "u": "https://www.marieclaire.com.au/fashion/fashion-news/paypal-australian-fashion-festival-2027-program-dates-tickets/",
+      "note": "Formerly Melbourne Fashion Festival. Premium Runways 1–6 March at the Royal Exhibition Building. Listed under Asia (Asia-Pacific).",
+      "added": "2026-12-14"
     }
   ]
 }
