@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "types": [
     "Fashion week",
     "Runway show",
@@ -846,6 +846,30 @@
       "u": "https://www.marieclaire.com.au/fashion/fashion-news/paypal-australian-fashion-festival-2027-program-dates-tickets/",
       "note": "Formerly Melbourne Fashion Festival. Premium Runways 1–6 March at the Royal Exhibition Building. Listed under Asia (Asia-Pacific).",
       "added": "2026-12-14"
+    },
+    {
+      "s": "2027-06-01",
+      "e": "2027-06-01",
+      "n": "Max Mara Resort 2028",
+      "t": "Runway show",
+      "w": "Vienna (venue not yet announced)",
+      "r": "Europe",
+      "src": "FashionNetwork (only one source so far for the date; WWD also reports the Vienna show)",
+      "u": "https://us.fashionnetwork.com/news/Max-mara-will-present-its-cruise-2028-collection-in-vienna-in-june,1893231.html",
+      "prov": true,
+      "added": "2026-12-15"
+    },
+    {
+      "s": "2027-06-29",
+      "e": "2028-01-02",
+      "n": "Diana. Le pouvoir de l'image (exhibition)",
+      "t": "Exhibition",
+      "w": "Musée des Arts Décoratifs (MAD), Paris",
+      "r": "Europe",
+      "src": "WWD (only one source so far for exact dates; Parade also reports a June 2027 opening)",
+      "u": "https://wwd.com/fashion-news/fashion-scoops/revenge-dress-diana-paris-exhibition-1239491292/",
+      "prov": true,
+      "added": "2026-12-15"
     }
   ]
 }
