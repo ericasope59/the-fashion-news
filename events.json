@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "types": [
     "Fashion week",
     "Runway show",
@@ -870,6 +870,30 @@
       "u": "https://wwd.com/fashion-news/fashion-scoops/revenge-dress-diana-paris-exhibition-1239491292/",
       "prov": true,
       "added": "2026-12-15"
+    },
+    {
+      "s": "2027-01-28",
+      "e": "2027-07-04",
+      "n": "Le monde de Viktor&Rolf. 30 ans de haute couture (exhibition)",
+      "t": "Exhibition",
+      "w": "Musée des Arts Décoratifs (MAD), Paris",
+      "r": "Europe",
+      "src": "MAD Paris (organiser); Ville de Paris; FashionUnited",
+      "u": "https://billetterie.madparis.fr/en/detail-activite/le-monde-de-viktor-and-rolf",
+      "note": "Retrospective of 30 years of Viktor&Rolf haute couture. Booking required.",
+      "added": "2026-12-16"
+    },
+    {
+      "s": "2027-06-02",
+      "e": "2027-06-02",
+      "n": "Hermès Women's Fall 2027, Second Chapter",
+      "t": "Runway show",
+      "w": "London (venue not yet announced)",
+      "r": "Europe",
+      "src": "The Impression; NSS Magazine",
+      "u": "https://theimpression.com/hermes-london-second-chapter-show-2027/",
+      "note": "Hermès' first show in London. Fourth stop of the travelling Second Chapter series by Nadège Vanhée.",
+      "added": "2026-12-16"
     }
   ]
 }
