@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "types": [
     "Fashion week",
     "Runway show",
@@ -854,9 +854,8 @@
       "t": "Runway show",
       "w": "Vienna (venue not yet announced)",
       "r": "Europe",
-      "src": "FashionNetwork (only one source so far for the date; WWD also reports the Vienna show)",
-      "u": "https://us.fashionnetwork.com/news/Max-mara-will-present-its-cruise-2028-collection-in-vienna-in-june,1893231.html",
-      "prov": true,
+      "src": "The Impression (reports Max Mara announcement), FashionUnited, nss magazine",
+      "u": "https://theimpression.com/max-mara-resort-2028-vienna-show/",
       "added": "2026-12-15"
     },
     {
@@ -894,6 +893,52 @@
       "u": "https://theimpression.com/hermes-london-second-chapter-show-2027/",
       "note": "Hermès' first show in London. Fourth stop of the travelling Second Chapter series by Nadège Vanhée.",
       "added": "2026-12-16"
+    },
+    {
+      "s": "2027-01-30",
+      "e": "2027-08-15",
+      "n": "Future Fashion (exhibition)",
+      "t": "Exhibition",
+      "w": "Kunstmuseum Den Haag, The Hague",
+      "r": "Europe",
+      "src": "Den Haag official tourism (denhaag.com), FashionUnited",
+      "u": "https://denhaag.com/en/calendar/future-fashion",
+      "added": "2026-12-18"
+    },
+    {
+      "s": "2027-02-27",
+      "e": "2027-09-26",
+      "n": "Catwalk: The Art of the Fashion Show (exhibition)",
+      "t": "Exhibition",
+      "w": "Modemuseum Hasselt, Hasselt",
+      "r": "Europe",
+      "src": "FashionUnited (only one source so far)",
+      "u": "https://fashionunited.com/news/culture/new-year-new-exhibitions-upcoming-fashion-exhibitions-in-2027/2026121276231",
+      "prov": true,
+      "added": "2026-12-18"
+    },
+    {
+      "s": "2027-03-20",
+      "e": "2027-07-25",
+      "n": "Azzedine Alaïa. The Eye of the Collector (exhibition)",
+      "t": "Exhibition",
+      "w": "MoMu – Fashion Museum Antwerp, Antwerp",
+      "r": "Europe",
+      "src": "MoMu (official), FashionUnited",
+      "u": "https://www.momu.be/en/exhibitions/azzedine-alaia",
+      "added": "2026-12-18"
+    },
+    {
+      "s": "2027-04-22",
+      "e": "2027-09-06",
+      "n": "Malvestir (exhibition)",
+      "t": "Exhibition",
+      "w": "MoMA PS1, New York",
+      "r": "Americas",
+      "src": "FashionUnited (only one source so far for exact dates; Hyperallergic reports an April 2027 opening)",
+      "u": "https://fashionunited.com/news/culture/new-year-new-exhibitions-upcoming-fashion-exhibitions-in-2027/2026121276231",
+      "prov": true,
+      "added": "2026-12-18"
     }
   ]
 }
