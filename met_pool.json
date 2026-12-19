@@ -20074,5 +20074,89 @@
   "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/1980.145.5a–c_F.jpg",
   "url": "https://www.metmuseum.org/art/collection/search/91997",
   "credit": "Purchase, Irene Lewisohn Bequest, 1980"
+ },
+ {
+  "id": 103185,
+  "title": "Suit",
+  "date": "1833–35",
+  "culture": "American",
+  "artist": "",
+  "medium": "wool, cotton",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/CI60.11.6_F.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/CI60.11.6_F.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/103185",
+  "credit": "Gift of M. Winifred and Beatrice F. Hyslop, 1960"
+ },
+ {
+  "id": 103302,
+  "title": "Suit",
+  "date": "1865–75",
+  "culture": "American",
+  "artist": "",
+  "medium": "[no medium available]",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/CI68.54.3ab_F.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/CI68.54.3ab_F.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/103302",
+  "credit": "Gift of George Coggill and James C. Coggill, 1968"
+ },
+ {
+  "id": 157222,
+  "title": "Suit",
+  "date": "1890–95",
+  "culture": "American",
+  "artist": "",
+  "medium": "wool, silk",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/54.77.1a-b_CP2.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/54.77.1a-b_CP2.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/157222",
+  "credit": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Charles D. Cords, 1954"
+ },
+ {
+  "id": 173324,
+  "title": "Suit",
+  "date": "1860–65",
+  "culture": "American",
+  "artist": "",
+  "medium": "Wool, cotton",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/28.219a-c_CP2.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/28.219a-c_CP2.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/173324",
+  "credit": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Mrs. Franklin W. Hopkins, 1928"
+ },
+ {
+  "id": 175830,
+  "title": "Suit",
+  "date": "ca. 1775",
+  "culture": "probably French",
+  "artist": "",
+  "medium": "Silk",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/67.269.5a-b_front_CP2.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/67.269.5a-b_front_CP2.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/175830",
+  "credit": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; H. Randolph Lever Fund, 1967"
+ },
+ {
+  "id": 82452,
+  "title": "Suit",
+  "date": "1805–10",
+  "culture": "French",
+  "artist": "",
+  "medium": "silk",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/1990.160.2ab_F.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/1990.160.2ab_F.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/82452",
+  "credit": "Gift of Lillian G. Williams, 1990"
+ },
+ {
+  "id": 84443,
+  "title": "Suit",
+  "date": "1892",
+  "culture": "American",
+  "artist": "",
+  "medium": "wool\r\nc) cotton",
+  "img": "https://images.metmuseum.org/CRDImages/ci/original/DP-20571-001.jpg",
+  "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/DP-20571-001.jpg",
+  "url": "https://www.metmuseum.org/art/collection/search/84443",
+  "credit": "Gift of Mrs. William R. Witherell, 1953"
  }
 ]
