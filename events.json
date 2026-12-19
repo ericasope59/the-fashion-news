@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "types": [
     "Fashion week",
     "Runway show",
@@ -939,6 +939,18 @@
       "u": "https://fashionunited.com/news/culture/new-year-new-exhibitions-upcoming-fashion-exhibitions-in-2027/2026121276231",
       "prov": true,
       "added": "2026-12-18"
+    },
+    {
+      "s": "2027-05-25",
+      "e": "2027-05-25",
+      "n": "Chanel Métiers d'art 2027 (Bangkok presentation)",
+      "t": "Runway show",
+      "w": "Bangkok (venue not yet announced)",
+      "r": "Asia",
+      "src": "The Impression, MF Milano Finanza (reports Chanel statement), Business Today Malaysia",
+      "u": "https://theimpression.com/chanel-metiers-dart-2027-bangkok/",
+      "note": "Second presentation of the collection first shown in Rome on 2 December 2026.",
+      "added": "2026-12-19"
     }
   ]
 }
