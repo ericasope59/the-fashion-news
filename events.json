@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "types": [
     "Fashion week",
     "Runway show",
@@ -951,6 +951,17 @@
       "u": "https://theimpression.com/chanel-metiers-dart-2027-bangkok/",
       "note": "Second presentation of the collection first shown in Rome on 2 December 2026.",
       "added": "2026-12-19"
+    },
+    {
+      "s": "2027-04-23",
+      "e": "2027-04-23",
+      "n": "Pucci Spring 2027, \"Partenope\"",
+      "t": "Runway show",
+      "w": "Naples (venue not yet announced)",
+      "r": "Europe",
+      "src": "The Impression (reports Pucci announcement); NSS Magazine",
+      "u": "https://theimpression.com/pucci-spring-2027-partenope-naples-show/",
+      "added": "2026-12-20"
     }
   ]
 }
