@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T05:40+00:00",
+ "generated": "2026-12-20T10:07+00:00",
  "date": "2026-12-20",
  "hero": {
   "kind": "pin",
-  "id": "548172585918583094",
-  "d": "",
+  "id": "548172585918583093",
+  "d": "Haute Couture ELIE SAAB",
   "b": "beareyes574/a-haute-couture-runway",
   "bn": "A - Haute couture & runway"
  },
@@ -12,7 +12,7 @@
   {
    "title": "By Malene Birger Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
-   "date": "2026-12-20T05:40:15+00:00",
+   "date": "2026-12-20T10:05:12+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +23,7 @@
   {
    "title": "Elisabetta Franchi Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
-   "date": "2026-12-20T05:40:15+00:00",
+   "date": "2026-12-20T10:05:12+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -34,7 +34,7 @@
   {
    "title": "Ermanno Scervino Resort 2027",
    "url": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
-   "date": "2026-12-20T05:40:15+00:00",
+   "date": "2026-12-20T10:05:12+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -45,7 +45,7 @@
   {
    "title": "Maria McManus Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus",
-   "date": "2026-12-20T05:40:15+00:00",
+   "date": "2026-12-20T10:05:12+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -56,13 +56,58 @@
   {
    "title": "Ferrari Pre-Fall 2027",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari",
-   "date": "2026-12-20T05:40:15+00:00",
+   "date": "2026-12-20T10:05:12+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
     "Culture"
    ],
    "id": "a94f146815"
+  },
+  {
+   "title": "Pisces Daily Horoscope",
+   "url": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+   "date": "2026-12-20T07:00:02+00:00",
+   "excerpt": "(February 19 - March 20)",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4e51e484b2"
+  },
+  {
+   "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
+   "url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805/",
+   "date": "2026-12-20T07:00:00+00:00",
+   "excerpt": "Valentina Rangoni, founder of her namesake footwear label, offered tips to FN about protecting and caring for satin shoes.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "1e1cbfbaea"
+  },
+  {
+   "title": "The Most Talked-About Shoe Moments in 2026",
+   "url": "https://wwd.com/footwear-news/shoe-trends/2026-biggest-shoe-moments-1239503329/",
+   "date": "2026-12-20T06:30:00+00:00",
+   "excerpt": "Chanel barefoot shoes, chaotic Vans releases, Converse controversy, and more.",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "150c7b51c6"
+  },
+  {
+   "title": "Meet Max Alexander: The 10-year-old American boywho became the youngest to present a collection at Paris Fashion Week; how his childhood dream of becoming a dressmaker, celebrity clients and sustainable designs made him an international fashion sen",
+   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUFoyQzlMZ1hCTFktS2VBX0tWSFVHOWhaVGxWOE1VNHlIck9QWWFsWWtFT3RLWFRST05hbXdpLVBFM3ZlRVlOSC1hTDJfcUY1ZHpLWEJWYk5LUXFGTFhzTkJSWUFXUEtMamRwMFVUTVYxOWpQbXNISUE4NG5BbHRhbXRYMjJnM2pCUHp6bjEza1VzUWRjSkdRZThLM0d0dlZ6TEphWWVYVDk3N21iazhOLVZQeUY5NzFwYWdaSEhsdnZvdS1uRjZvSzZoM0xLM1ZIbGE2X0tMcUVaMkpJUjZZbzUtR3QxV0tRaWRDeFhubVc1bWZTcUg0d0k1UVQwdGRPZU5nenBHUEFrT3c3a0pUdERMSmRZSUItVTZubEM2T1oyUFdnT2xkanFWODJUa0JJa1RPX29HYlgwSU1qWEhRRXRXd3ZMYVFUbGJfWjhHS1FFbFJOT2RKNm9PMTE4RVBhSUtqbXI1eU1kbWpvTjBsX2h6Q0ZIZGstR2RWZm1VajVoQ0VoMzc4aGtoSkJKN0tnZmwzZHBIMlN5cklkeWRnbGdPUE1xRzJPYU1vOHI3eUd0dERUTVpVUExETThoVklMQ3hOVkFnY3JOZDg5cWQ2ZkpGbW5EQQ?oc=5",
+   "date": "2026-12-20T05:31:00+00:00",
+   "excerpt": "",
+   "source": "The Times of India",
+   "tags": [
+    "Sustainability",
+    "Designers"
+   ],
+   "id": "7c1b001396"
   },
   {
    "title": "In 1827, Egypt sent a giraffe as a gift to France's King Charles X; she walked for over 40 days from Mars",
@@ -264,17 +309,6 @@
    "id": "1f0e0a6f1a"
   },
   {
-   "title": "Inside Brandix’s ‘Integrated Ecosystem’: Consumer-centric Co-creation and Agile Production",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0xqa1VkcDhMb2pJMzMxeU5RTlhUeS1nLW1ydTRwYXk0OVJHRXBFOUVEMkVsNndrTHN3Tk8tSzFncUhIQlBoMXNEUUR2c2dmOHZUV2lnazJKdHFWWW92cEhIRTN0RHpMeF9qSDdiN0daemxvVDVXSTYwejZvNDIzS1Y2QW1YMzRiTXBrSE90cE1iN3VsRHAzVkNJd2ZWM0dNU0hPNG9Ja3V4V1Bjem1WX1JQTzk1MU9WUDNQUQ?oc=5",
-   "date": "2026-12-19T18:01:53+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "777117a729"
-  },
-  {
    "title": "Charli XCX is Wrapped Up Like a Christmas Present in Dsquared2 Bow Mini Dress in New York",
    "url": "https://wwd.com/pop-culture/celebrity-news/charli-xcx-dsquared2-bow-mini-dress-new-york-1239506734/",
    "date": "2026-12-19T17:58:29+00:00",
@@ -396,6 +430,17 @@
    "id": "1dfdcb33d0"
   },
   {
+   "title": "The Coat by Katya Silchenko - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2019 - kiev",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWNnSlQwSlhtRWlaQWdNNFVDSW5qMEFqTkZ3R0NiQ1BISFA1YWJfdTZPTVpieTB5Mk9KbV9Vd0tjU3VUczc1ZGRlUXZYMURhajZ4UDV4cnpFWnJQY1o1QkpITVVRODNzLUJzTGlnaEExbEJhUC0yS0t2LUM4RDNuS2VHQ2M3X3BzajBSRXNGQTM2bkVl?oc=5",
+   "date": "2026-12-19T16:03:08+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "13fbffe07d"
+  },
+  {
    "title": "A’ja Wilson Is Pregnant and Engaged to Bam Adebayo: ‘It Was a Speechless Moment’",
    "url": "https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive",
    "date": "2026-12-19T16:00:00+00:00",
@@ -405,17 +450,6 @@
     "Culture"
    ],
    "id": "3d9edce265"
-  },
-  {
-   "title": "Anya Taylor-Joy Forgoes Method Dressing in Favor of Comfort in Satin Blazer Paired with a Dior Toujours Hobo Bag in New York",
-   "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-satin-blazer-dior-hobo-bag-new-york-1239506682/",
-   "date": "2026-12-19T15:35:36+00:00",
-   "excerpt": "The actress has been working alongside stylist Law Roach to curate looks for her \"Dune: Part Three\" press tour.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "c388230a5b"
   },
   {
    "title": "The Paris Fashion Week Men’s Fall/Winter 2027 Calendar Is Here",
@@ -627,17 +661,6 @@
    "id": "bdd7d9d4e2"
   },
   {
-   "title": "Pisces Daily Horoscope",
-   "url": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
-   "date": "2026-12-19T07:00:03+00:00",
-   "excerpt": "(February 19 - March 20)",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "4e51e484b2"
-  },
-  {
    "title": "Meet the Dutch designer changing the textile industry",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mSFJFX2pqdkdXamFMVnNYWTVadlpnemRwTExqbGlqX21iVGF1YXJkSVBLelhhQXMzblUxVW5lekFBR0JCUVJyVVNsQ0NyQ1B5X1E0alg5VUpXLWFLWHJ4YnNWdlhJSmRVV01ISG53QVhMbHFrbmc?oc=5",
    "date": "2026-12-19T07:00:00+00:00",
@@ -647,28 +670,6 @@
     "Designers"
    ],
    "id": "332b91bcbf"
-  },
-  {
-   "title": "Paolo Carzana - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2027 - London",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lZklPc3o1U2czZkRnQU9QUzJZaEJTeWgxRTlWMDhJWmhnWEN2dkVIQTlGTFR5NW8yZVpuV3FBWUhkMlZXclZqM2EzUHREX1hGSUxuVWYtQmc1dmhXSENHVmlrcnJLNmw0Ti1TbjhIRzJqUXJRUGluR2VR?oc=5",
-   "date": "2026-12-19T06:44:40+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork Deutschland",
-   "tags": [
-    "Culture"
-   ],
-   "id": "fbbe7eea53"
-  },
-  {
-   "title": "Mugler - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2027 - Paris",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MmpBeDhxRmUtMXdXdlR6dndfcVBYTkFadHhKRHlMaUFGOXc4NVQ2R1hLUEh4eVR1RjNkLVJ2YTBaclFPQUFER1NsNHlxU1JYSmNJamhGdzFQalZsVzhWSWwxd1FqaXBNUTFlc2JxdTE?oc=5",
-   "date": "2026-12-19T06:27:45+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork Deutschland",
-   "tags": [
-    "Culture"
-   ],
-   "id": "5bb472726f"
   }
  ],
  "fabric": {
@@ -1668,7 +1669,6 @@
    "feed:Fashionista",
    "feed:Highsnobiety",
    "feed:Hypebeast",
-   "gnews:fashion industry",
    "gnews:fashion creative director",
    "gnews:luxury fashion house",
    "gnews:fashion week",
@@ -1680,7 +1680,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 1702",
+   "met: scanned 80, pool 1709",
    "pinterest:infashion/haute-couture",
    "pinterest:nosouvenirs/fashion-haute-couture-runway",
    "pinterest:maryofthesoul/haute-couture-runway",
@@ -1689,7 +1689,8 @@
    "wikipedia:Bespoke tailoring"
   ],
   "failed": [
-   "feed:The Business of Fashion: HTTPError HTTP Error 403: Forbidden"
+   "feed:The Business of Fashion: HTTPError HTTP Error 403: Forbidden",
+   "gnews:fashion industry: HTTPError HTTP Error 429: Too Many Requests"
   ]
  }
 }
