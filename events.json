@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "types": [
     "Fashion week",
     "Runway show",
@@ -962,6 +962,30 @@
       "src": "The Impression (reports Pucci announcement); NSS Magazine",
       "u": "https://theimpression.com/pucci-spring-2027-partenope-naples-show/",
       "added": "2026-12-20"
+    },
+    {
+      "s": "2027-02-26",
+      "e": "2027-06-27",
+      "n": "Modern Fashion. Wiener Werkstätte & Paris (exhibition)",
+      "t": "Exhibition",
+      "w": "Leopold Museum, Vienna",
+      "r": "Europe",
+      "src": "Leopold Museum (official); fashion.at",
+      "u": "https://www.leopoldmuseum.org/en/exhibitions/154/modern-fashion",
+      "note": "Viennese fashion c. 1900–1930: the Wiener Werkstätte fashion department and its exchange with Paris.",
+      "added": "2026-12-21"
+    },
+    {
+      "s": "2027-01-13",
+      "e": "2027-01-14",
+      "n": "Luxury Outlook Summit 2027",
+      "t": "Conference",
+      "w": "New York (venue not stated)",
+      "r": "Americas",
+      "src": "Luxury Roundtable (organiser)",
+      "u": "https://luxuryroundtable.com/2026/12/announcing-luxury-outlook-summit-2027-new-york-jan-13-14/",
+      "note": "Year-ahead luxury outlook and AI in luxury conference, by Luxury Roundtable and Luxury Marketer.",
+      "added": "2026-12-21"
     }
   ]
 }
