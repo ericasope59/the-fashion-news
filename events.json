@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "types": [
     "Fashion week",
     "Runway show",
@@ -986,6 +986,45 @@
       "u": "https://luxuryroundtable.com/2026/12/announcing-luxury-outlook-summit-2027-new-york-jan-13-14/",
       "note": "Year-ahead luxury outlook and AI in luxury conference, by Luxury Roundtable and Luxury Marketer.",
       "added": "2026-12-21"
+    },
+    {
+      "s": "2027-02-26",
+      "e": "2027-06-27",
+      "n": "Wearing Modernism (exhibition)",
+      "t": "Exhibition",
+      "w": "Leopold Museum, Vienna",
+      "r": "Europe",
+      "src": "fashion.at (only one source so far)",
+      "u": "https://www.fashion.at/culture/2026/leopold-museum-vienna-2027-fashion-art-akris20-12-2026.htm",
+      "note": "Twelve Akris looks by Albert Kriemler (2005, 2018, 2024) shown alongside the museum's permanent collection.",
+      "prov": true,
+      "added": "2026-12-23"
+    },
+    {
+      "s": "2027-02-26",
+      "e": "2027-06-27",
+      "n": "Fashioning Art: Martha Jungwirth and Akris (exhibition)",
+      "t": "Exhibition",
+      "w": "Leopold Museum, Vienna",
+      "r": "Europe",
+      "src": "fashion.at (only one source so far)",
+      "u": "https://www.fashion.at/culture/2026/leopold-museum-vienna-2027-fashion-art-akris20-12-2026.htm",
+      "note": "Five large-format paintings by Martha Jungwirth with nine Akris runway looks.",
+      "prov": true,
+      "added": "2026-12-23"
+    },
+    {
+      "s": "2027-02-18",
+      "e": "2027-02-18",
+      "n": "Wax-prints Worldwide (exhibition opens)",
+      "t": "Exhibition",
+      "w": "Wereldmuseum Leiden, Leiden",
+      "r": "Europe",
+      "src": "FashionUnited (only one source so far)",
+      "u": "https://fashionunited.com/news/culture/new-year-new-exhibitions-upcoming-fashion-exhibitions-in-2027/2026121276231",
+      "note": "Opening day. Closing date not yet announced.",
+      "prov": true,
+      "added": "2026-12-23"
     }
   ]
 }
