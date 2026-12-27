@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "types": [
     "Fashion week",
     "Runway show",
@@ -1038,6 +1038,18 @@
       "note": "Messe Frankfurt's Texworld, Apparel Sourcing and Texprocess run within ASFW Nairobi from 2027.",
       "prov": true,
       "added": "2026-12-25"
+    },
+    {
+      "s": "2027-06-30",
+      "e": "2027-07-02",
+      "n": "FACTUM 27 Conference: Fashion communication in the digital age",
+      "t": "Conference",
+      "w": "Communication University of China, Chaoyang District, Beijing",
+      "r": "Asia",
+      "src": "FACTUM / USI Università della Svizzera italiana (organiser)",
+      "u": "https://digitalfashion.ch/factum27/",
+      "note": "Academic conference on fashion communication; in person only.",
+      "added": "2026-12-27"
     }
   ]
 }
