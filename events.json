@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "types": [
     "Fashion week",
     "Runway show",
@@ -912,9 +912,8 @@
       "t": "Exhibition",
       "w": "Modemuseum Hasselt, Hasselt",
       "r": "Europe",
-      "src": "FashionUnited (only one source so far)",
-      "u": "https://fashionunited.com/news/culture/new-year-new-exhibitions-upcoming-fashion-exhibitions-in-2027/2026121276231",
-      "prov": true,
+      "src": "Modemuseum Hasselt (organiser); FashionUnited",
+      "u": "https://www.modemuseumhasselt.be/Home-NL/Tentoonstellingen/Verwacht/Catwalk.html",
       "added": "2026-12-18"
     },
     {
@@ -1014,16 +1013,15 @@
       "added": "2026-12-23"
     },
     {
-      "s": "2027-02-18",
-      "e": "2027-02-18",
-      "n": "Wax-prints Worldwide (exhibition opens)",
+      "s": "2027-02-19",
+      "e": "2027-02-19",
+      "n": "Wax Prints Worldwide (exhibition opens)",
       "t": "Exhibition",
       "w": "Wereldmuseum Leiden, Leiden",
       "r": "Europe",
-      "src": "FashionUnited (only one source so far)",
-      "u": "https://fashionunited.com/news/culture/new-year-new-exhibitions-upcoming-fashion-exhibitions-in-2027/2026121276231",
+      "src": "Wereldmuseum Leiden (organiser)",
+      "u": "https://leiden.wereldmuseum.nl/en/whats-on/exhibitions/wax-prints-worldwide",
       "note": "Opening day. Closing date not yet announced.",
-      "prov": true,
       "added": "2026-12-23"
     },
     {
@@ -1050,6 +1048,17 @@
       "u": "https://digitalfashion.ch/factum27/",
       "note": "Academic conference on fashion communication; in person only.",
       "added": "2026-12-27"
+    },
+    {
+      "s": "2026-05-14",
+      "e": "2027-01-31",
+      "n": "Memory is Home. Mode, herinnering & verbondenheid (exhibition)",
+      "t": "Exhibition",
+      "w": "Modemuseum Hasselt, Hasselt",
+      "r": "Europe",
+      "src": "Modemuseum Hasselt (organiser); ELLE Belgium",
+      "u": "https://www.modemuseumhasselt.be/modemuseum/Bezoek/Activiteiten.html",
+      "added": "2026-12-28"
     }
   ]
 }
