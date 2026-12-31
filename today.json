@@ -1,18 +1,29 @@
 {
- "generated": "2026-12-31T05:35+00:00",
+ "generated": "2026-12-31T12:18+00:00",
  "date": "2026-12-31",
  "hero": {
   "kind": "pin",
-  "id": "687573068155315087",
+  "id": "687573068155315074",
   "d": "",
   "b": "archivesolaire/runway-archives-90s-00s",
   "bn": "Runway Archives - 90s & 00s"
  },
  "news": [
   {
+   "title": "Balenciaga Fall 1999 Ready-to-Wear",
+   "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
+   "date": "2026-12-31T12:13:37+00:00",
+   "excerpt": "",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "5bcfcd5636"
+  },
+  {
    "title": "Ralph Lauren Fall 1999 Ready-to-Wear",
    "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
-   "date": "2026-12-31T05:30:13+00:00",
+   "date": "2026-12-31T12:13:37+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -23,7 +34,7 @@
   {
    "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
    "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
-   "date": "2026-12-31T05:30:13+00:00",
+   "date": "2026-12-31T12:13:37+00:00",
    "excerpt": "",
    "source": "Vogue",
    "tags": [
@@ -32,15 +43,213 @@
    "id": "1478b73d8f"
   },
   {
+   "title": "Lagos Concert Deaths: Police take Seyi Vibez into custody",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2dac3ZOdlg5ZThKaS1VSjF4dWdiTEk0Ml9tYldUVXYzMFZ0NWhoLU1BeHdxTXBZZzlTdjQyNHJpWG54VXl5dUwzX1pOVmFvd0dhZTh5VmtKeHBlTkhDcHgtSW9JR1JWTV9QbHFMNkMxdWc5V1AzSkVMc1BWNnNNak5OOEF6dmZBd2h5TVhCeDZQQlF5NUhpbGc3b3Vfblg1WDJlQkxyYVpaVGROZ3Y5QkVqTGo0S0JSdU55TnRhV053NV9qcGc?oc=5",
+   "date": "2026-12-31T12:03:01+00:00",
+   "excerpt": "",
+   "source": "Premium Times Nigeria",
+   "tags": [
+    "Africa"
+   ],
+   "id": "af83737636"
+  },
+  {
+   "title": "Fashion in 2026: the year clothes had to be felt",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEJOQTlYRUwxT3MwZ0ttdUE4bzJFaGdxcWx6WHV3aTZSTEFBZFFPQi1DWEdieXVzQXJ3LWJmZEdOd2lwcmNOeUxwZktHZjlvYmNQVk1SZWRZUXhxT1ZPb25OZndUR2RzeFhVRHd4cDhOMVJISHdCdHJtVk9KN0dUdTYxOXdjS1JnaEtsaXkwQjZUS0k1SG5oc2xOSkJnb0pa?oc=5",
+   "date": "2026-12-31T11:00:14+00:00",
+   "excerpt": "",
+   "source": "FashionUnited",
+   "tags": [
+    "Culture"
+   ],
+   "id": "1d6e5bc18d"
+  },
+  {
+   "title": "In Defense of Dressing Up For New Year’s (Even If You Hate It)",
+   "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
+   "date": "2026-12-31T11:00:00+00:00",
+   "excerpt": "“It feels almost ceremonial, auspicious,” writes Laura Antonia Jordan of getting all dressed up on New Year’s Eve with nowhere to go. “Both the year ahead, and we ourselves, deserve more respect than a ratty old knit and…",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "06f91e9b0a"
+  },
+  {
+   "title": "2027 Was Hunter Schafer’s Best Red Carpet Year Yet",
+   "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year",
+   "date": "2026-12-31T11:00:00+00:00",
+   "excerpt": "The star’s 'Blade Runner' press tour delivered one of the best celebrity wardrobes of the year.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "aff1155b3c"
+  },
+  {
+   "title": "What the Vogue Beauty Board Bought and Loved This Year",
+   "url": "https://www.vogue.com/article/vogue-beauty-board-favorite-purchase-2026",
+   "date": "2026-12-31T11:00:00+00:00",
+   "excerpt": "What were the Vogue Beauty Board’s top beauty purchases of the year? From a red light panel and depuffing roller to a peptide serum, these were our favorite beauty buys of 2026.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f6b473fa45"
+  },
+  {
+   "title": "30+ Best Pajama Brands for Slumbering in Style",
+   "url": "https://www.vogue.com/article/best-sleepwear-brands",
+   "date": "2026-12-31T11:00:00+00:00",
+   "excerpt": "Shop Vogue’s edit of the best pajama brands, including popular styles from Lunya, Eberjey, Cuyana, Lake, J. Crew, Olivia Von Halle, and more.",
+   "source": "Vogue",
+   "tags": [
+    "Culture"
+   ],
+   "id": "5904edcb19"
+  },
+  {
+   "title": "Beyond the evictions, Dunusa’s thrift culture refuses to die",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMEtrLTVrZEFORVB1ai0zU1drZXhTRnNrd1VPbHY2S1FGeHNNZXJFQ2Y2dy1WOW5lTnNoT1dfcmczYmRYZXc0bS1iTnN4OHd0S3dLdXQwX2ZJM1lBQmlBanc1YklscTdvTGxrTVZiVVVVbXEzb2ptLU85Z3JmRGFXaG9BRG1oUEpCQ1lmb3hJcWhtaVNDb21VYlhfcGFxWlE4bEsya3otWGh4RFVVZHlWTGkwUVQzTjVScEsxSWpNQ1Y?oc=5",
+   "date": "2026-12-31T10:34:23+00:00",
+   "excerpt": "",
+   "source": "Daily Maverick",
+   "tags": [
+    "Culture"
+   ],
+   "id": "fcfadadf0d"
+  },
+  {
+   "title": "How Hollywood mythologised the tech bro",
+   "url": "https://www.dazeddigital.com/film-tv/article/71590/1/tech-bro-cinema-film-tv-technocrat-social-reckoning-nathan-fielder-artificial?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hollywood-mythologised-the-tech-bro",
+   "date": "2026-12-31T10:00:00+00:00",
+   "excerpt": "From The Social Reckoning to You Can See Everything, from Artificial to The Altruists, 2026 has been a landmark year for Big Tech on the big screen",
+   "source": "Dazed",
+   "tags": [
+    "Culture"
+   ],
+   "id": "986bfde75b"
+  },
+  {
+   "title": "Weekly Round-Up: Pop Culture and Fashion Moments On Our Radar | Grazia India",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMllvZ2xkaGZ5U01PT2MxXzNBeWYwMGE3LVFOcTdHbTIyV2Znd3l0bFlYeEhod2xlV3dENTlLN3RHTnhzUjBHM1JEaXdJMnRqRlY0SXN0VHFacTBjXzdyV016a3pwREtKek83QUNDSmpDZEhwNEJoRWc4UndOVkcxVXdKbDdxc3Y4cWJGLVJUOHlGbEs1dDB2RzVfNFR1dGZZLV9XVC1aQdIBpgFBVV95cUxPYmtidEdTeklWNUdBa3FicmxvcVhXRmVTMzJzMktWVHV2OG1obGtEdW1DaGY0U0ZWSG9RUEpvbkpyZ2xEWXRnVUg3TnBvSzYxZl8ySG1yR1NReldWVWpvblExRWQ1b2pzSjAzdXM3REQwRjAtak5UUjhLVi1mU29qajdBbzFBM3IzUmIxSUNzazgyTDRBc2NvWmYxV1N4aVE0UUYtVmtn?oc=5",
+   "date": "2026-12-31T09:38:14+00:00",
+   "excerpt": "",
+   "source": "Grazia India",
+   "tags": [
+    "Culture"
+   ],
+   "id": "d83edc229e"
+  },
+  {
+   "title": "Nights at the museum: When did galleries become the new clubs?",
+   "url": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
+   "date": "2026-12-31T09:00:00+00:00",
+   "excerpt": "From the Tate and VA’s late-night sessions to club nights at the Barbican and the new London Museum, we explore how gallery lates are filling a growing hole in UK nightlife",
+   "source": "Dazed",
+   "tags": [
+    "Culture"
+   ],
+   "id": "6d50363499"
+  },
+  {
+   "title": "In pictures: The best dressed club nights of 2026",
+   "url": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-the-best-dressed-club-nights-of-2026",
+   "date": "2026-12-31T08:05:00+00:00",
+   "excerpt": "To get you in the mood for NYE, we’re looking back at the best dance floor fashion, from Shanghai club kids to New York queer raves",
+   "source": "Dazed",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4e28247186"
+  },
+  {
+   "title": "‘We miss her every day’: anger grows in Cameroon over soaring femicide rates",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkZ3WUJKa29FeEtqQmxNSmRhUnExUUV2WmVXdXNUWlhtYVdQUFpyd2hBWHJPT19vaDVWMjQ3cnpOcHRVVFQ0RHc0OUJQVmt3SEFEQnJ1SDNpOHozTG9LNXlXMTl4R2czaXZZVW1mZHFnekVpdThnQ2I4MkRXXzJRX2ItX0xJZ3kyZjdfRnF0cTQtWk10YmZMcHdvazJpb3V5UVFld25JNm5YZ3RNSDZQcHhKRk9hN0pH?oc=5",
+   "date": "2026-12-31T08:03:00+00:00",
+   "excerpt": "",
+   "source": "The Guardian",
+   "tags": [
+    "Culture"
+   ],
+   "id": "36317e463f"
+  },
+  {
+   "title": "Why Coward should be your first watch of 2027",
+   "url": "https://www.dazeddigital.com/film-tv/article/71550/1/coward-queer-soldiers-of-world-war-i-lukas-dhont-interview-film-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=why-coward-should-be-your-first-watch-of-2027",
+   "date": "2026-12-31T08:00:00+00:00",
+   "excerpt": "Set during WW1, Lukas Dhont’s latest feature follows a pair of Belgian soldiers who begin performing in drag to entertain their fellow troops – only to fall head over heels for one another",
+   "source": "Dazed",
+   "tags": [
+    "Culture"
+   ],
+   "id": "79872ebabb"
+  },
+  {
+   "title": "Pisces Daily Horoscope",
+   "url": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+   "date": "2026-12-31T07:00:02+00:00",
+   "excerpt": "(February 19 - March 20)",
+   "source": "Elle",
+   "tags": [
+    "Culture"
+   ],
+   "id": "4e51e484b2"
+  },
+  {
    "title": "WWD’s Best Photos of the Year for 2026 [PHOTOS]",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzVhQ3E0dGxycFI3dmRkR3NyaUw5Y2hZZnZuSGhSbHpnSmpmWWhGTU85VHFJQThUU1h1SG9OVUsyWE55Z2k0LXBRQmNwNzJwMXZ3cTZyck1lNUhHcERxNmVBbUVLQnBrLUhMdjdMVE9XS2gxNUdQVDlxYlRadzNoSllycWlndks5dHF3eA?oc=5",
-   "date": "2026-12-31T05:16:11+00:00",
+   "date": "2026-12-31T06:34:26+00:00",
    "excerpt": "",
    "source": "WWD",
    "tags": [
     "Culture"
    ],
    "id": "98a9bedd01"
+  },
+  {
+   "title": "From Gucci to Abercrombie, corporate bosses' remarks that backfired",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5",
+   "date": "2026-12-31T06:23:19+00:00",
+   "excerpt": "",
+   "source": "Reuters",
+   "tags": [
+    "Culture"
+   ],
+   "id": "40385fa7fd"
+  },
+  {
+   "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies'",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+   "date": "2026-12-31T06:20:52+00:00",
+   "excerpt": "",
+   "source": "Reuters",
+   "tags": [
+    "Business"
+   ],
+   "id": "624ed0882d"
+  },
+  {
+   "title": "The Most Memorable ’90s Golden Globes Beauty: Drew Barrymore, Angelina Jolie and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/golden-globes-90s-best-beauty-hair-makeup-looks-1239503151/",
+   "date": "2026-12-31T06:00:00+00:00",
+   "excerpt": "A look back at the beauty trends that defined a decade of red carpet glamour, including skinny brows, brown lip liner and intricate updos.",
+   "source": "WWD",
+   "tags": [
+    "Trends"
+   ],
+   "id": "55ce85ae51"
+  },
+  {
+   "title": "From the Archive: Designing New Year’s Goals",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2JXeFByYXY1ZnFYOTR4dzkxM0hvQnNuQWZ4UE16ckZCd2dHdUF5akVnVmxIUndKTXJJTEJLWUhOQ1R1VnRlRlhmUGp2bmZPZXB0SkpSTExhUTI2YkhGZHdDZGI2dWVnelNxQ0VYSEZoT00zSmVLaEktenFMaWFtNmN3SHNUQlZOa3pzUzFlM0cwb1E?oc=5",
+   "date": "2026-12-31T05:01:41+00:00",
+   "excerpt": "",
+   "source": "WWD",
+   "tags": [
+    "Culture"
+   ],
+   "id": "078dbf63c5"
   },
   {
    "title": "WWD to Debut Red Carpet on Rodeo Drive Pop-Up Ahead of Golden Globes Weekend",
@@ -63,17 +272,6 @@
     "Culture"
    ],
    "id": "13aee41951"
-  },
-  {
-   "title": "From the Archive: Designing New Year’s Goals",
-   "url": "https://wwd.com/fashion-news/fashion-scoops/designing-new-years-goals-archive-1239515159/",
-   "date": "2026-12-31T05:00:00+00:00",
-   "excerpt": "From fitness goals to learning Japanese, revisit designers' New Year's resolutions from 2010 with less screen time top of mind.",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "d4f91598d9"
   },
   {
    "title": "‘Let’s Dance’: Why brands from NikeSkims to Nordstrom embraced dance in 2026",
@@ -109,15 +307,15 @@
    "id": "5ce7e7da6a"
   },
   {
-   "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies'",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
-   "date": "2026-12-31T03:44:56+00:00",
+   "title": "Ukrainian Fashion Week - Modeshows - Backstage - Dameskleding - Herfst/Winter 2023/2024 - Londen",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2d5YzlVXzJfbFZIRHhMVWowUG9aSnlMRWd5TDNVWDlsWTdSYXNsb005d01ybGZtUGZYY2VLUjROU3Nuc3FNMU43Y1VuVHZvVk5tRlpxWGRSaFQ2MEJWSzJiQk5EZHhkc3FwV1ZYVEIzN0dVbWxlUGhIVU9MT1JIX0U5RExYc0wtU2Q0?oc=5",
+   "date": "2026-12-31T03:55:05+00:00",
    "excerpt": "",
-   "source": "Reuters",
+   "source": "FashionNetwork France",
    "tags": [
-    "Business"
+    "Culture"
    ],
-   "id": "624ed0882d"
+   "id": "e8433e9f65"
   },
   {
    "title": "Jeff Bezos’ Designer Sunglasses Have an Amazon Alternative (Of Course) and They’re On Sale for $8",
@@ -197,6 +395,17 @@
    "id": "644e123456"
   },
   {
+   "title": "Angel Schlesser",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUllndWtfay11MVlWek4xZ3lFc0xrLWdtSl9QV3RXcFYwcEgzdXRSZ0hBa0NWblRQODdDa0tSRXRmRnppTVlTZ2JFOGhJMDYwVVFCTWphdlREeUg3NXctZkFtX0IzM19MUGEwcWx6eVlLN2c2b0dxX01vQ2xtVmVlOXlB?oc=5",
+   "date": "2026-12-30T21:26:54+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "b966147203"
+  },
+  {
    "title": "The Biggest Celebrity Engagements of 2026",
    "url": "https://www.vogue.com/article/celebrity-engagements-2026",
    "date": "2026-12-30T21:25:19+00:00",
@@ -230,15 +439,15 @@
    "id": "c901c16b3d"
   },
   {
-   "title": "Luigi Bianchi",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LY19xYzh4YXIzOVh1Tko1TklCYUVxVVgyNGdVRGI1OG5qWm9kZlBnbUlUZGVHTXR1V2cwaXpYdzlxcGxnMktxOGJtUXBNd2dOQ1luaDR6c1VHSDN3VVFDMl9nU0RYR0N2bi1yWmNPM1Z0a3hwMGNMWllMOGJ1eFk?oc=5",
-   "date": "2026-12-30T20:44:55+00:00",
+   "title": "Ph Mode X Tyo By Manila Fashion Festival",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3RFQnpDRE1FZTRJMDlNSV83QV9fN0hJcElVby1VcTkwbktxSkJOcFptVmpMc0V3bGhyLXc0bVZ6TWNjZ1Z0N2JyZjdrT1Z6S25NTDFvWTNOcHFXZzVSanJtLWlCTTZIY2tPV05GbXJzNnk2Vkdmc2x2TEd0RThuWkxUZFJ0TlNNR1lleVdfWGNFRkg1bHZtY3gyS0lhTW83UzJZ?oc=5",
+   "date": "2026-12-30T20:47:24+00:00",
    "excerpt": "",
    "source": "FashionNetwork France",
    "tags": [
     "Culture"
    ],
-   "id": "656c84405d"
+   "id": "6f652c52b1"
   },
   {
    "title": "The Best Perfume Trends to Keep on Your Radar in 2027",
@@ -252,15 +461,15 @@
    "id": "63852b1964"
   },
   {
-   "title": "Thom Browne and Teyana Taylor: Designer and Muse",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6b2E2YjZJTEEzQkJMNU4xOEljRFF5SmdjQmF1NW5yRWlGeDg3RGEwamw3YXdJSFViemtNUFRFMUt4Ri0tR0JldGFCUWZvLTkxZUpZNjhFby1kcW1DdDJmaTBOY3IxVExJeWhnNGRsczdDaExrbWdXNFh3?oc=5",
-   "date": "2026-12-30T20:23:52+00:00",
+   "title": "Ottolinger",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EbXFzSFowTDR0dWpXT2FXT1hqVXJwVUJ0aVozVVNQMmx1dGhKZ0lWSEhtYURUREFjZUVLWDhJcE1hcGlCOGVyUl9UeUljWVJxWUpmUjRIT3hpOXpCQmVLVjQ5Y21BYXRLQ2xQdW9vZjVmdlUtWElFMUNNYw?oc=5",
+   "date": "2026-12-30T20:22:26+00:00",
    "excerpt": "",
-   "source": "WWD",
+   "source": "FashionNetwork France",
    "tags": [
-    "Designers"
+    "Culture"
    ],
-   "id": "d8a6d6b6b7"
+   "id": "f390e2cd7a"
   },
   {
    "title": "Kylie Jenner and Timothée Chalamet’s Complete Relationship Timeline",
@@ -294,6 +503,17 @@
     "Culture"
    ],
    "id": "5012461d42"
+  },
+  {
+   "title": "032c",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfcjMzbmlreHhybHZmWnIzWi1tMHphd2M1Mkwzb04zTXdmRE9nclBPcXozajhyQkZOeHZMOUNsdllqNkJQQmplWmVIOUFacUEwelk0bGRzWi1CTDB3Y1pjWDVRa1FTdkx3YzJWckJ5RVk5a2M?oc=5",
+   "date": "2026-12-30T20:11:24+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "2b239fb635"
   },
   {
    "title": "Some Meditations On Getting Dressed In 2027",
@@ -362,6 +582,17 @@
    "id": "62bfa423a4"
   },
   {
+   "title": "Holy Number 7 - Fashion Week - Defileler - Womenswear - İlkbahar/Yaz 2021 - Seoul",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53YXdKLWItVEppRnpkc0NhRUl6dnFyZUNzdENXUDZNVThaOWMwV2FLUktFMGN1X3hYRUg5YjhtOWxYR1ZLdlJsb2kwbkRvTnVRTjVOOXhlT01wZHM1eXR0dnB4X3JpSlByX3JUOG5LZnFtNmpRd3c3S1MtZ0pUTmM?oc=5",
+   "date": "2026-12-30T19:02:01+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "94a4789896"
+  },
+  {
    "title": "The Blonds",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtbGhlQU8xQnNNQ1RfLURqT2pFSW5IOXA5OVc4VzlWNHVzQWFiOENjSDFOWU1kMmM3UGZDc2lnd0lCb0QyUEstUE9vNTNReUE4WEtwc1FRc1Q2RU8xY243ZW05MlZFTXM2aGNBWlRfemdON3cwQjBLQkEtdw?oc=5",
    "date": "2026-12-30T18:54:09+00:00",
@@ -384,15 +615,37 @@
    "id": "85b646bfc8"
   },
   {
-   "title": "Rita Ora Does Dalmatian Print in New York City Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Hosting Stint",
-   "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-tom-ford-coat-new-years-eve-prep-new-york-city-1239516220/",
-   "date": "2026-12-30T18:44:09+00:00",
-   "excerpt": "The singer and actress bundled up in a look from Tom Ford's fall 2026 ready-to-wear collection.",
-   "source": "WWD",
+   "title": "Piquadro",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CZk1WZVVFZG9NQ1BNeE9mN2Z4VXZCdHF4aWJaZjhURUs4OTFyOXlyOWJQOXd6RHRDeXJHNy1hby1oMDdmMEFEM1FJM0RQOXU1eEtXTHBjWmxNeTlKaGZ5QU1oOHZuN2tLV0ZuN3lvY1RBdWt2a0JIQg?oc=5",
+   "date": "2026-12-30T18:33:56+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
    "tags": [
-    "Designers"
+    "Culture"
    ],
-   "id": "6c6ff841be"
+   "id": "8e8bd6bc07"
+  },
+  {
+   "title": "Champion",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xbDhKeTdrT0dSSUxwUlFZeXZsOC1UQjdkWlIzSEJKUkRveG00ZG9XeU9TdnAxZzlBOG0zdDY1Zmo3TzEySk5fV05XRGVabGx0NnRzbG45NGdWd1lOZVVodGp2LVIydERITlUxWERTR1BiOU9PTjBrQw?oc=5",
+   "date": "2026-12-30T18:29:46+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "e8cf050919"
+  },
+  {
+   "title": "Kakan",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FcmotdkFxc2hnSDZJeTk1MUhVc2ZIRm1GZktsX1AwOHVvM2tFSXRXUlNJUUdZRDhwUzlwby1uYm1NSWtyaHhqeEZJN3VxQ0VtWHdCaGpCelJyNERqWWlDUFRLRVpOZzBTNFZsRGM4dGtRcW5B?oc=5",
+   "date": "2026-12-30T18:15:36+00:00",
+   "excerpt": "",
+   "source": "FashionNetwork France",
+   "tags": [
+    "Culture"
+   ],
+   "id": "f2e3db6391"
   },
   {
    "title": "Results fashion week",
@@ -415,259 +668,6 @@
     "Trends"
    ],
    "id": "1f0973379d"
-  },
-  {
-   "title": "From Gucci to Abercrombie, corporate bosses' remarks that backfired",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5",
-   "date": "2026-12-30T17:16:53+00:00",
-   "excerpt": "",
-   "source": "Reuters",
-   "tags": [
-    "Culture"
-   ],
-   "id": "40385fa7fd"
-  },
-  {
-   "title": "The 4 Perfume Trends That Will Define 2027",
-   "url": "https://www.elle.com/beauty/makeup-skin-care/a74805788/perfume-trends-2027/",
-   "date": "2026-12-30T17:00:00+00:00",
-   "excerpt": "A fragrance expert predicts scents will get more textured, nuanced, and unexpected.",
-   "source": "Elle",
-   "tags": [
-    "Trends"
-   ],
-   "id": "5e6850d36c"
-  },
-  {
-   "title": "Sweaters and Jeans Are a Classic Pairing—Here’s How to Style Them in 2027",
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74723466/how-to-style-sweaters-with-jeans/",
-   "date": "2026-12-30T16:50:54+00:00",
-   "excerpt": "8 outfit ideas that you can wear throughout the winter season and beyond",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "804acf077c"
-  },
-  {
-   "title": "Five Designers to Watch Ahead of London’s Upcoming Fashion Week",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObC1NcVpJQUJDTzFpcVotWkNzTEhCWDlwNlJtVWJJY2tNMnU4VHFnVWF1UmVyc3d1dHpzTGsxNDBUZHhlWklPTkxvZl9jZzdRQjdiZjNUb3VzeFhLcFp6UTU3OVQ2TUdFaXBtZXhUWXYyQThCNjlJTEpGSWswc3VxaWE0bTZZZ3MwV0JBbmZvXzlpVGRzZ1BGTWpZQjg0U1oxVjB0LWVJQUVMajhGR0E?oc=5",
-   "date": "2026-12-30T16:31:30+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "0eb9c920c0"
-  },
-  {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBscnNaUFNkM09YcUZ3VWtUMlkwN0hKRVprdzdKbEp6Wm0yRXVCbFd5OUJta1MtQVpkZU83UTFhOFlLOHFNcnVmZUxPZ2E2cks3UGlKRk1kY2VKc28?oc=5",
-   "date": "2026-12-30T16:27:31+00:00",
-   "excerpt": "",
-   "source": "BBC",
-   "tags": [
-    "Culture"
-   ],
-   "id": "305ebf535b"
-  },
-  {
-   "title": "Roksanda",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Sd0ttUjFjMTlxR2ROYklJeHB2WXNhV0Zyc0stVTd3dTZNd09qRFJpUlVxaGZfM1NiVk1idlRyY2FSUHpuc010SWFzN0NCU1FUOGlEdVRhWFlzNE5ESk81YklXWmp4Wlc5ZVdqbE5EYVh6cjhCMzYwTQ?oc=5",
-   "date": "2026-12-30T16:27:27+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork France",
-   "tags": [
-    "Culture"
-   ],
-   "id": "4fb75b16d1"
-  },
-  {
-   "title": "Lauren Sánchez Bezos Adds a Fluffy, Feathery Statement Coat to Her Collection",
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a74817663/lauren-sanchez-bezos-statement-coat-aspen-dinner-date-jeff-bezos-photos/",
-   "date": "2026-12-30T16:13:27+00:00",
-   "excerpt": "She stepped out for dinner in Aspen with Jeff Bezos",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Designers"
-   ],
-   "id": "089b5d53b4"
-  },
-  {
-   "title": "How to Layer Necklines This Winter, According to the Runways",
-   "url": "https://www.elle.com/fashion/trend-reports/a74804719/how-to-style-layered-necklines-outfits/",
-   "date": "2026-12-30T16:00:00+00:00",
-   "excerpt": "From scarf tops to textured layers, these runway ideas refresh cold-weather dressing.",
-   "source": "Elle",
-   "tags": [
-    "Designers"
-   ],
-   "id": "291fc7e897"
-  },
-  {
-   "title": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
-   "url": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
-   "date": "2026-12-30T16:00:00+00:00",
-   "excerpt": "As stars like Megan Thee Stallion and Ice Spice enter the fragrance space, today's beauty consumers want more from celebrity-led scents.",
-   "source": "Fashionista",
-   "tags": [
-    "Culture"
-   ],
-   "id": "62ccb43504"
-  },
-  {
-   "title": "Model’s Own: This London Chef Goes Through 8 or 9 Black T-Shirts A Week",
-   "url": "https://www.highsnobiety.com/p/sertac-dirik-models-own/",
-   "date": "2026-12-30T15:37:22+00:00",
-   "excerpt": "Chef and Kid co-founder Sertaç Dirik shares his personal style diary.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Business"
-   ],
-   "id": "71e7cb6c1a"
-  },
-  {
-   "title": "Joli Poli - Fashion Week - Défilés - Wedding - Printemps/été 2027 - Barcelone",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CMVZDSm9nYTc5Q1dudkNOTmppUWRGX0xoRDZaUVlPVi1vRUh0Tk5IckJaQzRTbjBQNEh6VkZYSV9vR29ieThJWi1TM0FQOW51UjJiNzJ5SE5sQ3N6U0VKVm5HblpPa01tRWo0eFNmMnBIQXkxaHZnQVRB?oc=5",
-   "date": "2026-12-30T15:36:07+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork France",
-   "tags": [
-    "Culture"
-   ],
-   "id": "f4b46e57c0"
-  },
-  {
-   "title": "SkinBerry: A Berry-Powered Skin-Care Brand for Tweens and Teens",
-   "url": "https://fashionista.com/2026/12/skinberry-skin-care-brand",
-   "date": "2026-12-30T15:30:00+00:00",
-   "excerpt": "Founder Sarah LaGreca created gentle formulas specifically designed for 8- to 18-year-olds.",
-   "source": "Fashionista",
-   "tags": [
-    "Culture"
-   ],
-   "id": "e0c907646d"
-  },
-  {
-   "title": "Anne Hathaway Performances in 2026, Ranked",
-   "url": "https://www.harpersbazaar.com/culture/film-tv/a74466007/anne-hathaway-2026-performances-ranked/",
-   "date": "2026-12-30T15:19:22+00:00",
-   "excerpt": "With roles that range from prehistoric times and Greek antiquity to today’s struggling publishing industry, the actress kept us going to the theater all year",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "7d28fa5cbe"
-  },
-  {
-   "title": "Kylie Jenner and Timothée Chalamet Spend a Day on the Slopes in Matching Pink Ski Outfits",
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a74817305/kylie-jenner-timothee-chalamet-matching-pink-ski-suits-aspen-colorado-photos/",
-   "date": "2026-12-30T15:12:07+00:00",
-   "excerpt": "Aspen style done right",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "2f727064ca"
-  },
-  {
-   "title": "Destination XL shareholders reject proposed FullBeauty merger",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkh1OTVvaUVWcy1YcS1pVjBXZDlRWUlVR0l4RVc4VS1ib2JDclFGOG0waTFyajFMWElYaXY1elp1T0xiVjVJV0pxYWRDZW1PQXlzUWw1UVhvX1dMcFloWEFWYk9Da2wxQngtVWIyUEI1c3ZSdmNhZXZ5Ty0waUJIRVdiUU5NZHhWUnRvZWpnaVBWeHZSTXgyaHN1N2lfcmtRdW5DV2VfSHhkUGI0Z0tVRDZ1UzA?oc=5",
-   "date": "2026-12-30T15:09:51+00:00",
-   "excerpt": "",
-   "source": "FashionUnited UK",
-   "tags": [
-    "Culture"
-   ],
-   "id": "28ba938c7c"
-  },
-  {
-   "title": "Greater Lagos Countdown at 10: Burna Boy, 2Baba, Kizz Daniel to perform Dec 31",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWkQ2bkNVTWRlX1dKeVd4Z2xoeU82bjAxaWczdVZTWG9tNGhJUjM1ZElzRkZoMGFES1lwelFZQkQwNDMzYi1rWVpaams0RnBCZkZPeTBUNDlIUEowOXdvZGV0Tmk4a1A5Z1dad2U2X2tGekFobEhIeWJKbGFLRF9VMUcxTHFneUNMa2tUTkRaY1laZERrYnVYRGluNjlLaUZjYTZqQnVMYUFJYjdX?oc=5",
-   "date": "2026-12-30T15:05:00+00:00",
-   "excerpt": "",
-   "source": "The Guardian Nigeria News",
-   "tags": [
-    "Africa"
-   ],
-   "id": "da18f1b1c2"
-  },
-  {
-   "title": "What California’s New Packaging Rules Mean for Fashion",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0JjbG5RWS1BbzNSVGJrTV9OLWFtSklXRXpDVS0zOWY3S2QzV0lfbGd2Q0hBVk94UEhObnVzV3J3cHVEQmlwY2RlMTBQeXJLXzhOUXloeEFucFl2Uy1JNjkyVy1xaTFBWmh3WldVaUlqOUQzTWxmRnFlU2k0U08yRGllbExxV3VMWE9UeWlaSW9xZ21KMVlQRjgwTmVmT1pQalpSY2ZB?oc=5",
-   "date": "2026-12-30T15:04:37+00:00",
-   "excerpt": "",
-   "source": "WWD",
-   "tags": [
-    "Culture"
-   ],
-   "id": "02b50b8da0"
-  },
-  {
-   "title": "Clothing recycling in France: new government guidelines from January 1",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY29zUkJNME1rR0pvM3Z6WnhRVDQyMUtnVnJraVFpeFZfRTJoM19FRUhHaVloTWVnb1I0a0V2NGlzSkRLbnZVNkRpUjhjRTR5bGtKOThoenBYT0szSW85LXNhcHhFR2RZRFl1RWZZd1dMQjYwbjRUS0lGbkU1WWVTcXBzVUJXeWJqV2J5WThBSEFYczFRSW0xVUtMLXRpUHJOWlh2RFNBMDZzTExCU1puZGZKbVhiVTQw?oc=5",
-   "date": "2026-12-30T15:00:14+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork France",
-   "tags": [
-    "Sustainability"
-   ],
-   "id": "2e2d5b22c9"
-  },
-  {
-   "title": "Dior’s Festive Metallic Accessories for Holiday and New Year’s Eve",
-   "url": "https://www.harpersbazaar.com/promotions-all-access/a74564612/diors-festive-metallic-accessories-for-holiday-and-new-years-eve/",
-   "date": "2026-12-30T15:00:00+00:00",
-   "excerpt": "A little shine goes a long way",
-   "source": "Harper's Bazaar",
-   "tags": [
-    "Culture"
-   ],
-   "id": "a534de42ed"
-  },
-  {
-   "title": "What Does PDRN Do for Hair? The K-Beauty Ingredient, Explained",
-   "url": "https://www.elle.com/beauty/a74814409/pdrn-hair-care-explained/",
-   "date": "2026-12-30T15:00:00+00:00",
-   "excerpt": "The buzzy “salmon DNA” ingredient is moving from skin care to scalp care—here’s what it can do.",
-   "source": "Elle",
-   "tags": [
-    "Culture"
-   ],
-   "id": "b54bbc1d1f"
-  },
-  {
-   "title": "This Air Max Pair Welcomes a Clean New Chapter for R9's Legacy",
-   "url": "https://www.highsnobiety.com/p/nike-air-max-joga-bonito-white-gold/",
-   "date": "2026-12-30T14:36:01+00:00",
-   "excerpt": "The Nike Air Max Joga Bonito White/Metallic Gold continues Nike’s push to make archive football silhouettes ready for lifestyle rotations.",
-   "source": "Highsnobiety",
-   "tags": [
-    "Culture"
-   ],
-   "id": "2d73f9b69a"
-  },
-  {
-   "title": "Angel Schlesser appoints Rubén Molina as creative director showing confidence in in-house talent - FashionNetwork",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRjJGN2hjVWVjQ0dZOXFBMGhlMl9KaWRreVBPbmxxcWhLYlJ1dWxjYTdZTy1EZnBKeEEwWUFTUHZPN3JGM2MzTDNaRnZNbWJCaHVuT1oydy1FVGhKT1JTVmdyZS1rZkxyVkgtMm9ZNkdob2FoRnVuWk15T2ROWXAtSXF6QXBoVXd5RldoYktzb2IyaDdmZFM3UnM2S1dJQ1o1em9JZjBrR3l2ZEZWWWxMd3ZiMENfam5rNEx6S0kzU3BDWDJhMUY4YkRiVFhQemprMXgxWHMxZ0ZMMUpT?oc=5",
-   "date": "2026-12-30T14:31:57+00:00",
-   "excerpt": "",
-   "source": "FashionNetwork - The World's Fashion Business News",
-   "tags": [
-    "Designers"
-   ],
-   "id": "b49ba347ad"
-  },
-  {
-   "title": "Kering CEO Luca de Meo Apologizes Following Leaked Videos",
-   "url": "https://www.vogue.com/article/kering-ceo-luca-de-meo-apologizes-following-leaked-videos",
-   "date": "2026-12-30T14:19:01+00:00",
-   "excerpt": "On Wednesday, Kering CEO Luca de Meo posted a video on his social media, apologizing for his comments, particularly those about clients and the Gucci teams.",
-   "source": "Vogue",
-   "tags": [
-    "Business"
-   ],
-   "id": "7e1015938b"
   }
  ],
  "fabric": {
@@ -1829,7 +1829,7 @@
    "gnews:textile industry",
    "gnews:fashion sustainability law",
    "gnews:fashion retail sales",
-   "met: scanned 80, pool 2142",
+   "met: scanned 80, pool 2171",
    "pinterest:fabricistaa/90s-runway-archive",
    "pinterest:archivesolaire/runway-archives-90s-00s",
    "pinterest:ash_curates/runway-archival",
