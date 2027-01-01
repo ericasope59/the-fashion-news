@@ -1,6 +1,6 @@
 {
   "note": "Curated list, checked daily. An event is added only when the organiser or brand confirms it, or two credible outlets report the same dates; anything with a single source is marked Provisional. Past events move to 'Recently held' automatically.",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "types": [
     "Fashion week",
     "Runway show",
@@ -859,14 +859,14 @@
       "added": "2026-12-15"
     },
     {
-      "s": "2027-06-29",
+      "s": "2027-06-30",
       "e": "2028-01-02",
       "n": "Diana. Le pouvoir de l'image (exhibition)",
       "t": "Exhibition",
       "w": "Musée des Arts Décoratifs (MAD), Paris",
       "r": "Europe",
-      "src": "WWD (only one source so far for exact dates; Parade also reports a June 2027 opening)",
-      "u": "https://wwd.com/fashion-news/fashion-scoops/revenge-dress-diana-paris-exhibition-1239491292/",
+      "src": "Paris.fr (City of Paris events listing) and Sortiraparis give 30 June 2027 – 2 January 2028; WWD gave 29 June. Awaiting MAD confirmation",
+      "u": "https://www.paris.fr/evenements/diana-le-pouvoir-de-l-image-130282",
       "prov": true,
       "added": "2026-12-15"
     },
@@ -1117,6 +1117,18 @@
       "u": "https://t2online.in/goodlife/fashion-beauty/lakm--fashion-week-x-fdci-unveils-dates-and-venue-for-march-2027-mumbai-showcase/2009873",
       "prov": true,
       "added": "2026-12-31"
+    },
+    {
+      "s": "2027-10-14",
+      "e": "2027-10-14",
+      "n": "Brand Forward 2027",
+      "t": "Conference",
+      "w": "New York (venue not yet announced)",
+      "r": "Americas",
+      "src": "The Fashion Law (TFL), organiser",
+      "u": "https://www.thefashionlaw.com/brand-forward-2027/",
+      "note": "Invitation-only conference by The Fashion Law.",
+      "added": "2027-01-01"
     }
   ]
 }
